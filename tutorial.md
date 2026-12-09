@@ -94,9 +94,9 @@ Skip any that are already installed, tell me the reason if any fail, and finally
 
 ---
 
-## 02 Antigravity Commands & Built-in Skills
+## 01 Supplement Antigravity Commands & Built-in Skills
 
-Folder: `02-ai-workshop-agy-commands/`
+Folder: `01b-ai-workshop-agy-commands/`
 
 **Step 1: Attach a File with `+`** (click `+` → Files and choose `example/lab_meeting_notes.md` first)
 
@@ -149,9 +149,9 @@ Which Skills did you use in this case?
 
 ---
 
-## 03 Frontend Design
+## 02 Frontend Design
 
-Folder: `03-ai-workshop-frontend-design/`
+Folder: `02-ai-workshop-frontend-design/`
 Before starting, install the skill in the terminal and reopen the AI chat (see the unit README for commands).
 
 **Example 1: Brand Product Landing Page**
@@ -180,9 +180,9 @@ Which Skills did you use in this case?
 
 ---
 
-## 04 Office Document Processing
+## 03 Office Document Processing
 
-Folder: `04-ai-workshop-office-skills/`
+Folder: `03-ai-workshop-office-skills/`
 Before starting, install the `docx`, `pdf`, `pptx`, and `xlsx` skills in the terminal (see the unit README for commands). Complete the four examples in order—the output of each step is the input to the next.
 
 **Example 1 (xlsx): CSV → Excel**
@@ -223,9 +223,9 @@ Add page numbers at the bottom of every page and a light gray "Course Handout" (
 
 ---
 
-## 05 Voucher OCR to Excel: Build Your Own Skill
+## 04 Voucher OCR to Excel: Build Your Own Skill
 
-Folder: `05-ai-workshop-voucher-ocr/`
+Folder: `04-ai-workshop-voucher-ocr/`
 To experience Steps 1–5 from scratch, move `.claude/skills/voucher-to-excel` elsewhere first, or prepend "Do not use any skill yet" to each prompt.
 
 **Step 1: Let AI Understand the Task First**
@@ -296,7 +296,7 @@ I have extracted the invoice contents from SKM_650i25101515330_deid.pdf, SKM_650
 
 ---
 
-## 06 `/swarm` and GitHub Pages
+## 05 `/swarm` and GitHub Pages
 
 Folder: a new empty folder `my-snake-game` outside the course folder
 
@@ -350,9 +350,9 @@ Please publish the Snake game in this folder as a public GitHub Pages site so I 
 
 ---
 
-## 07 Filling Web Forms with `/browser`
+## 06 Filling Web Forms with `/browser`
 
-Folder: `07-ai-workshop-browser-forms/` (first turn on remote debugging at `chrome://inspect/#remote-debugging` in Chrome 144 or later)
+Folder: `06-ai-workshop-browser-forms/` (first turn on remote debugging at `chrome://inspect/#remote-debugging` in Chrome 144 or later)
 
 **Step 1: Connect the AI to Your Chrome** (click Allow in Chrome within 60 seconds)
 
@@ -395,7 +395,7 @@ I've checked it. Please click Submit and tell me what the result page shows.
 
 ---
 
-## 08 Using Someone Else's Code
+## 07 Using Someone Else's Code
 
 Folder: a new empty folder `codebase-practice` outside the course folder
 
@@ -444,9 +444,9 @@ Following the markitdown project's own settings, run the tests that come with pa
 
 ---
 
-## 09 Make Animated Videos with Code
+## 08 Make Animated Videos with Code
 
-Folder: `09-ai-workshop-remotion/`
+Folder: `08-ai-workshop-remotion/`
 
 **Before You Start: Check the Tools** (on your own computer, use the install prompt under "Tools You Need" in the README for anything missing)
 
@@ -471,7 +471,7 @@ Use Remotion to create a new video project in video/ inside this folder (blank t
 ```text
 Use Remotion to make a 10-second intro, 1920×1080 at 30 frames per second:
 1. A dark background with a slowly shifting gradient.
-2. The title "Put AI Agents to Work" appears one word at a time, and at 3 seconds the subtitle "Unit 09: Make Animated Videos with Code" appears.
+2. The title "Put AI Agents to Work" appears one word at a time, and at 3 seconds the subtitle "Unit 08: Make Animated Videos with Code" appears.
 3. The whole picture fades out in the last 2 seconds.
 Text must be clear and easy to read. Preview it for me in Remotion Studio when it is done.
 ```
@@ -519,9 +519,9 @@ Use csv-to-video to make a 20-second video from example/臺灣採購經理人指
 
 ---
 
-## 10 Team Project: Locate a Sound
+## 09 Team Project: Locate a Sound
 
-Folder: `10-ai-workshop-sound-localization/` (an open-ended project; adapt these prompts to your team before using them)
+Folder: `09-ai-workshop-sound-localization/` (an open-ended project; adapt these prompts to your team before using them)
 
 **Understand the Paper**
 

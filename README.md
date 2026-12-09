@@ -15,7 +15,7 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 ```
 
 > [!IMPORTANT]
-> **For every unit, use Antigravity's `Open Folder` to open that specific unit's folder** (e.g., `05-ai-workshop-voucher-ocr`). **Do NOT open the outer `ai-workshop-antigravity` folder.**
+> **For every unit, use Antigravity's `Open Folder` to open that specific unit's folder** (e.g., `04-ai-workshop-voucher-ocr`). **Do NOT open the outer `ai-workshop-antigravity` folder.**
 > The AI Agent only reads the skills and configuration inside the folder currently opened as the workspace; opening the root folder will prevent it from finding unit-specific skills.
 
 ## Units
@@ -24,53 +24,51 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | --- | --- | --- |
 | [00 Cloud vs. Local](00-ai-workshop-openai/) | Give the same paper and the same three questions to ChatGPT Web and a local AI IDE, then cross-check with Gemini | Local AI Agents can read/write files directly in your folder and cross-check across models |
 | [01 Getting Started with Antigravity](01-ai-workshop-agy/) | Install Antigravity and tools, build your first web page and a Memory Match card game | Chat with an AI Agent and ask AI to install development tools |
-| [02 Antigravity Commands & Built-in Skills](02-ai-workshop-agy-commands/) | `+` `@` `/`, `/plan` `/grill-me` `/goal` `/learn`, and the skills built into Antigravity | Everyday commands that make the AI plan first, ask questions, and finish on its own |
-| [03 Frontend Design](03-ai-workshop-frontend-design/) | Install the `frontend-design` skill, build a brand landing page, and remake the Memory Match game | What a skill is, how to install it, and the difference with vs. without a skill |
-| [04 Office Document Processing](04-ai-workshop-office-skills/) | CSV → Excel → Animated Slides, Word Report → PDF Handout | Produce polished documents using `docx`, `pdf`, `pptx`, and `xlsx` skills |
-| [05 Voucher OCR to Excel](05-ai-workshop-voucher-ocr/) | Read scanned invoice PDFs → fill in Excel → save the workflow as a skill | **Build your own Skill** for one-sentence reuse; cross-check with a second AI Agent |
-| [06 `/swarm` and GitHub Pages](06-ai-workshop-swarm-pages/) | Build a Snake game with a team of AI helpers, then publish it to GitHub Pages with `gh` | Split work among AI helpers that each own their own files; put your work online |
-| [07 Filling Web Forms with `/browser`](07-ai-workshop-browser-forms/) | Let the AI open Chrome and fill in a practice form from a data file, stopping before Submit; book a practice flight (optional) | Let the AI work on web pages safely: you sign in, it fills in, you check and submit |
-| [08 Using Someone Else's Code](08-ai-workshop-codebase/) | Download Microsoft's MarkItDown, understand it, install it, convert files, and build a batch converter | Read an open-source project with the AI's help and turn it into a tool of your own |
-| [09 Make Animated Videos with Code](09-ai-workshop-remotion/) | Install the Remotion skill, make an intro, turn a CSV into a data animation, and export MP4 | Videos made with code: exact numbers, changes in one sentence, a new video from new data |
-| [10 Team Project: Locate a Sound](10-ai-workshop-sound-localization/) | Teams use a few phones to build a sound-source locator that finds which pen a coughing pig is in | Find a method in a paper, agree on interfaces before splitting work; the AI writes the code, you verify it by experiment |
+| [01 Supplement Antigravity Commands & Built-in Skills](01b-ai-workshop-agy-commands/) | `+` `@` `/`, `/plan` `/grill-me` `/goal` `/learn`, and the skills built into Antigravity | Everyday commands that make the AI plan first, ask questions, and finish on its own |
+| [02 Frontend Design](02-ai-workshop-frontend-design/) | Install the `frontend-design` skill, build a brand landing page, and remake the Memory Match game | What a skill is, how to install it, and the difference with vs. without a skill |
+| [03 Office Document Processing](03-ai-workshop-office-skills/) | CSV → Excel → Animated Slides, Word Report → PDF Handout | Produce polished documents using `docx`, `pdf`, `pptx`, and `xlsx` skills |
+| [04 Voucher OCR to Excel](04-ai-workshop-voucher-ocr/) | Read scanned invoice PDFs → fill in Excel → save the workflow as a skill | **Build your own Skill** for one-sentence reuse; cross-check with a second AI Agent |
+| [05 `/swarm` and GitHub Pages](05-ai-workshop-swarm-pages/) | Build a Snake game with a team of AI helpers, then publish it to GitHub Pages with `gh` | Split work among AI helpers that each own their own files; put your work online |
+| [06 Filling Web Forms with `/browser`](06-ai-workshop-browser-forms/) | Let the AI open Chrome and fill in a practice form from a data file, stopping before Submit; book a practice flight (optional) | Let the AI work on web pages safely: you sign in, it fills in, you check and submit |
+| [07 Using Someone Else's Code](07-ai-workshop-codebase/) | Download Microsoft's MarkItDown, understand it, install it, convert files, and build a batch converter | Read an open-source project with the AI's help and turn it into a tool of your own |
+| [08 Make Animated Videos with Code](08-ai-workshop-remotion/) | Install the Remotion skill, make an intro, turn a CSV into a data animation, and export MP4 | Videos made with code: exact numbers, changes in one sentence, a new video from new data |
+| [09 Team Project: Locate a Sound](09-ai-workshop-sound-localization/) | Teams use a few phones to build a sound-source locator that finds which pen a coughing pig is in | Find a method in a paper, agree on interfaces before splitting work; the AI writes the code, you verify it by experiment |
 
 
 > 📋 **Prompt Cheat Sheet**: All prompts used across the eleven units are collected in [`tutorial.md`](tutorial.md) so you can copy and paste them in order during the workshop.
 
 ## Slides & Tutorial Videos
 
-Units 00, 01 and 03–05 have **English and Traditional Chinese versions** of their slide decks (with speaker notes) and narrated tutorial videos. Units 02 and 06–10 have a Traditional Chinese slide deck (with speaker notes) but no English deck or video yet. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
+Units 00–04 have **English and Traditional Chinese versions** of their slide decks (with speaker notes) and narrated tutorial videos. The Unit 01 Supplement and Units 05–09 have a Traditional Chinese slide deck (with speaker notes) but no English deck or video yet. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
 
 | Unit | Slides | Video |
 | --- | --- | --- |
 | 00 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.pptx) | [English](https://youtu.be/sLCBtmZAz2c) (2:00, English subtitles) · [中文](https://youtu.be/QkUmEnTtMl4) |
 | 01 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.pptx) | [English](https://youtu.be/72oCyg8MDLg) (3:59, English subtitles) · [中文](https://youtu.be/PQEkjWiNC5o) |
-| 02 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-agy-commands.pptx) (Chinese only) | — |
-| 03 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.pptx) | [English](https://youtu.be/86bsVsh2tXw) (3:02, English subtitles) · [中文](https://youtu.be/qVPdYf5CD2A) |
-| 04 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.pptx) | [English](https://youtu.be/sOIg3osiPU4) (3:34, English subtitles) · [中文](https://youtu.be/FwIpKAJ2-vk) |
-| 05 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.pptx) | [English](https://youtu.be/Kq0HLK2kIQg) (4:45, English subtitles) · [中文](https://youtu.be/XOs_Pf7QyjA) |
-| 06 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-swarm-pages.pptx) (Chinese only) | — |
-| 07 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-browser-forms.pptx) (Chinese only) | — |
-| 08 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-codebase.pptx) (Chinese only) | — |
-| 09 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-remotion.pptx) (Chinese only) | — |
-| 10 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/10-sound-localization.pptx) (Chinese only) | — |
-
-The decks for Units 02 and 06–10 are new, so their file names and on-screen unit numbers match the current numbering. The slides and videos for Units 03–05 were made before the units were renumbered, so their file names and on-screen unit numbers are one lower (for example, Unit 03's deck is `02-frontend-design.pptx` and its video says "Unit 02").
+| 01 Supplement | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01b-agy-commands.pptx) (Chinese only) | — |
+| 02 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.pptx) | [English](https://youtu.be/86bsVsh2tXw) (3:02, English subtitles) · [中文](https://youtu.be/qVPdYf5CD2A) |
+| 03 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.pptx) | [English](https://youtu.be/sOIg3osiPU4) (3:34, English subtitles) · [中文](https://youtu.be/FwIpKAJ2-vk) |
+| 04 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.pptx) | [English](https://youtu.be/Kq0HLK2kIQg) (4:45, English subtitles) · [中文](https://youtu.be/XOs_Pf7QyjA) |
+| 05 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/05-swarm-pages.pptx) (Chinese only) | — |
+| 06 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-browser-forms.pptx) (Chinese only) | — |
+| 07 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-codebase.pptx) (Chinese only) | — |
+| 08 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx) (Chinese only) | — |
+| 09 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-sound-localization.pptx) (Chinese only) | — |
 
 English videos have English narration and English subtitles. Screen recordings and screenshots in them show the original Chinese demo, with English captions. Chinese videos have Traditional Chinese subtitles.
 
 ## Prerequisites
 
 - Classroom computers already have Antigravity and required tools installed (Git, Node.js, uv, LibreOffice, ffmpeg). On your own computer, follow the steps in Unit 01 to install them.
-- **Unit 06** requires a free GitHub account.
-- **Unit 07** requires Google Chrome 144 or later.
-- **Unit 09** requires Node.js 20.19 or later, and each video project takes about 700 MB. Check Remotion's license before using it at work.
-- **Unit 10** needs, per team, 3–5 phones with a microphone and speaker (everyone's own phone is fine), one laptop, a tape measure, and masking tape.
+- **Unit 05** requires a free GitHub account.
+- **Unit 06** requires Google Chrome 144 or later.
+- **Unit 08** requires Node.js 20.19 or later, and each video project takes about 700 MB. Check Remotion's license before using it at work.
+- **Unit 09** needs, per team, 3–5 phones with a microphone and speaker (everyone's own phone is fine), one laptop, a tape measure, and masking tape.
 
 ## Notes
 
 - AI-generated output varies slightly between runs; it is normal if your results differ slightly from the examples.
-- **AI can make mistakes.** Always check numbers the AI writes into reports or spreadsheets against the original files (see Unit 05).
-- In Unit 07, `/browser` controls your own Chrome: close unrelated tabs before you practice, and turn remote debugging off when you're done.
-- Unit 05's public repository only includes de-identified sample vouchers; real vouchers and accounting records are never stored on GitHub.
-- Unit 10 records sound with phone microphones: record only the clips you need, don't upload them to outside services, and delete them after practice. Don't visit a real pig barn to record sound either; pig farms have strict biosecurity rules.
+- **AI can make mistakes.** Always check numbers the AI writes into reports or spreadsheets against the original files (see Unit 04).
+- In Unit 06, `/browser` controls your own Chrome: close unrelated tabs before you practice, and turn remote debugging off when you're done.
+- Unit 04's public repository only includes de-identified sample vouchers; real vouchers and accounting records are never stored on GitHub.
+- Unit 09 records sound with phone microphones: record only the clips you need, don't upload them to outside services, and delete them after practice. Don't visit a real pig barn to record sound either; pig farms have strict biosecurity rules.

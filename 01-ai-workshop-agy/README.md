@@ -89,7 +89,7 @@ Before running commands, the AI will ask for permission—click **Accept / Run**
 | Tool | Purpose | Category |
 | :--- | :--- | :---: |
 | **Git** | Track version history of your projects | Essential |
-| **GitHub CLI (gh)** | Sign in to GitHub, create repos, and publish work (used in Unit 06 to publish a game to GitHub Pages) | Recommended |
+| **GitHub CLI (gh)** | Sign in to GitHub, create repos, and publish work (used in Unit 05 to publish a game to GitHub Pages) | Recommended |
 | **Node.js** (with npm) | Run web apps and install Skills | Essential |
 | **uv** | Run Python scripts and manage environments | Essential |
 | **LibreOffice** | Process Word, Excel, and PowerPoint files, and convert slides to images so AI can inspect layouts | Recommended |
@@ -153,7 +153,7 @@ The AI will scaffold the project, install packages, and start a **development se
 > On Windows, if a "Windows Defender Firewall" dialog pops up, click **"Allow"**. Keep the dev server running in the terminal while playing; when finished, simply tell the AI "Stop the dev server."
 
 > [!TIP]
-> Keep this game project around! In Unit 03, we will install the `frontend-design` skill and run nearly the exact same prompt again so you can compare the visual difference side by side.
+> Keep this game project around! In Unit 02, we will install the `frontend-design` skill and run nearly the exact same prompt again so you can compare the visual difference side by side.
 
 If you want to customize the game further, just ask the AI in one sentence—for example: "Change the card faces to fruit icons," "Add a best score record," or "Change it to 20 cards"—and refresh the browser to see the changes.
 
@@ -168,7 +168,7 @@ If you want to customize the game further, just ask the AI in one sentence—for
 
 ## Next Step
 
-In Unit 02, you will learn the Antigravity commands you will use every day—the `+` `@` `/` symbols and slash commands such as `/plan` and `/goal`—and the skills built into Antigravity.
+In the Unit 01 Supplement, you will learn the Antigravity commands you will use every day—the `+` `@` `/` symbols and slash commands such as `/plan` and `/goal`—and the skills built into Antigravity.
 
 ---
 

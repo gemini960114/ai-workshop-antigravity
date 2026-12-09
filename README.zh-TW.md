@@ -15,7 +15,7 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 ```
 
 > [!IMPORTANT]
-> **每個單元都要用 Antigravity 的 Open Folder 打開「該單元的資料夾」**，例如 `05-ai-workshop-voucher-ocr`，**不要打開外層的 `ai-workshop-antigravity`**。
+> **每個單元都要用 Antigravity 的 Open Folder 打開「該單元的資料夾」**，例如 `04-ai-workshop-voucher-ocr`，**不要打開外層的 `ai-workshop-antigravity`**。
 > AI Agent 只會讀取打開的那個資料夾裡的 skill 和設定，打開外層會找不到。
 
 ## 單元
@@ -24,15 +24,15 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | --- | --- | --- |
 | [00 雲端 vs 地端](00-ai-workshop-openai/README.zh-TW.md) | 同一篇論文、同樣三個問題，交給 ChatGPT 網頁和地端 AI 編輯器，再換 Gemini 檢核 | 地端 AI Agent 能直接讀寫你的檔案、換模型互相檢核 |
 | [01 Antigravity 入門](01-ai-workshop-agy/README.zh-TW.md) | 安裝 Antigravity 與工具，做第一個網頁和記憶翻牌遊戲 | 跟 AI Agent 對話、請 AI 安裝工具 |
-| [02 Antigravity 常用指令與內建 Skills](02-ai-workshop-agy-commands/README.zh-TW.md) | `+` `@` `/` 三個符號、`/plan` `/grill-me` `/goal` `/learn`、Antigravity 內建的 skill | 讓 AI 先規劃、先發問、自己做到完的日常指令 |
-| [03 前端設計](03-ai-workshop-frontend-design/README.zh-TW.md) | 安裝 frontend-design skill，做品牌網頁，再做一次記憶翻牌 | 什麼是 skill、怎麼安裝；比較有無 skill 的差別 |
-| [04 Office 文件處理](04-ai-workshop-office-skills/README.zh-TW.md) | CSV → Excel → 簡報、Word 報告 → PDF 講義 | 用 docx、pdf、pptx、xlsx skill 產出可用的文件 |
-| [05 核銷憑證登錄 Excel](05-ai-workshop-voucher-ocr/README.zh-TW.md) | 看懂掃描發票 PDF → 填進 Excel → 把做法存成 skill | **建立自己的 Skill**，一句話重複使用；換另一家 AI 互相覆核 |
-| [06 `/swarm` 與 GitHub Pages](06-ai-workshop-swarm-pages/README.zh-TW.md) | 派一組 AI 小幫手分工做貪食蛇，再用 `gh` 發布到 GitHub Pages | 讓 AI 小幫手各管各的檔案分工；把作品放上網 |
-| [07 用 `/browser` 填網頁表單](07-ai-workshop-browser-forms/README.zh-TW.md) | 讓 AI 打開 Chrome，照資料檔填練習表單並停在送出前；選做：模擬訂機票 | 讓 AI 安全地操作網頁：你登入、它填寫、你核對後送出 |
-| [08 讀懂並使用別人的程式碼](08-ai-workshop-codebase/README.zh-TW.md) | 下載 Microsoft 的 MarkItDown，看懂、安裝、轉檔，再寫一支批次轉檔工具 | 請 AI 帶你讀懂開源專案，變成自己的工具 |
-| [09 用程式做動畫影片](09-ai-workshop-remotion/README.zh-TW.md) | 安裝 Remotion skill，做片頭、把 CSV 做成數據動畫，輸出 MP4 | 用程式做影片：數字精準、說一句就改、換資料就是新影片 |
-| [10 分組專題：聽聲辨位](10-ai-workshop-sound-localization/README.zh-TW.md) | 分組用幾支手機做一套聲源定位系統，找出豬舍裡是哪一欄的豬在咳嗽 | 讀論文找方法、先約定介面再分工；AI 寫程式，人用實驗驗證 |
+| [01 補充 Antigravity 常用指令與內建 Skills](01b-ai-workshop-agy-commands/README.zh-TW.md) | `+` `@` `/` 三個符號、`/plan` `/grill-me` `/goal` `/learn`、Antigravity 內建的 skill | 讓 AI 先規劃、先發問、自己做到完的日常指令 |
+| [02 前端設計](02-ai-workshop-frontend-design/README.zh-TW.md) | 安裝 frontend-design skill，做品牌網頁，再做一次記憶翻牌 | 什麼是 skill、怎麼安裝；比較有無 skill 的差別 |
+| [03 Office 文件處理](03-ai-workshop-office-skills/README.zh-TW.md) | CSV → Excel → 簡報、Word 報告 → PDF 講義 | 用 docx、pdf、pptx、xlsx skill 產出可用的文件 |
+| [04 核銷憑證登錄 Excel](04-ai-workshop-voucher-ocr/README.zh-TW.md) | 看懂掃描發票 PDF → 填進 Excel → 把做法存成 skill | **建立自己的 Skill**，一句話重複使用；換另一家 AI 互相覆核 |
+| [05 `/swarm` 與 GitHub Pages](05-ai-workshop-swarm-pages/README.zh-TW.md) | 派一組 AI 小幫手分工做貪食蛇，再用 `gh` 發布到 GitHub Pages | 讓 AI 小幫手各管各的檔案分工；把作品放上網 |
+| [06 用 `/browser` 填網頁表單](06-ai-workshop-browser-forms/README.zh-TW.md) | 讓 AI 打開 Chrome，照資料檔填練習表單並停在送出前；選做：模擬訂機票 | 讓 AI 安全地操作網頁：你登入、它填寫、你核對後送出 |
+| [07 讀懂並使用別人的程式碼](07-ai-workshop-codebase/README.zh-TW.md) | 下載 Microsoft 的 MarkItDown，看懂、安裝、轉檔，再寫一支批次轉檔工具 | 請 AI 帶你讀懂開源專案，變成自己的工具 |
+| [08 用程式做動畫影片](08-ai-workshop-remotion/README.zh-TW.md) | 安裝 Remotion skill，做片頭、把 CSV 做成數據動畫，輸出 MP4 | 用程式做影片：數字精準、說一句就改、換資料就是新影片 |
+| [09 分組專題：聽聲辨位](09-ai-workshop-sound-localization/README.zh-TW.md) | 分組用幾支手機做一套聲源定位系統，找出豬舍裡是哪一欄的豬在咳嗽 | 讀論文找方法、先約定介面再分工；AI 寫程式，人用實驗驗證 |
 
 
 > 📋 **提示詞速查表**：十一個單元會用到的 prompt 都整理在 [`tutorial.zh-TW.md`](tutorial.zh-TW.md)，上課時照順序複製貼上即可。
@@ -45,17 +45,17 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | --- | --- | --- |
 | 00 | [00-cloud-vs-local.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.pptx) | [YouTube](https://youtu.be/QkUmEnTtMl4) |
 | 01 | [01-antigravity.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.pptx) | [YouTube](https://youtu.be/PQEkjWiNC5o) |
-| 02 | [02-agy-commands.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-agy-commands.pptx) | — |
-| 03 | [02-frontend-design.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.pptx) | [YouTube](https://youtu.be/qVPdYf5CD2A) |
-| 04 | [03-office-skills.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.pptx) | [YouTube](https://youtu.be/FwIpKAJ2-vk) |
-| 05 | [04-voucher-ocr.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.pptx) | [YouTube](https://youtu.be/XOs_Pf7QyjA) |
-| 06 | [06-swarm-pages.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-swarm-pages.pptx) | — |
-| 07 | [07-browser-forms.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-browser-forms.pptx) | — |
-| 08 | [08-codebase.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-codebase.pptx) | — |
-| 09 | [09-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-remotion.pptx) | — |
-| 10 | [10-sound-localization.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/10-sound-localization.pptx) | — |
+| 01 補充 | [01b-agy-commands.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01b-agy-commands.pptx) | — |
+| 02 | [02-frontend-design.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.pptx) | [YouTube](https://youtu.be/qVPdYf5CD2A) |
+| 03 | [03-office-skills.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.pptx) | [YouTube](https://youtu.be/FwIpKAJ2-vk) |
+| 04 | [04-voucher-ocr.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.pptx) | [YouTube](https://youtu.be/XOs_Pf7QyjA) |
+| 05 | [05-swarm-pages.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/05-swarm-pages.pptx) | — |
+| 06 | [06-browser-forms.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-browser-forms.pptx) | — |
+| 07 | [07-codebase.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-codebase.pptx) | — |
+| 08 | [08-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx) | — |
+| 09 | [09-sound-localization.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-sound-localization.pptx) | — |
 
-單元 02、06–10 的簡報是新做的，檔名和投影片上的單元編號都和現在一致；這幾個單元目前還沒有影片。單元 03–05 的簡報和影片是在單元重新編號之前做的，所以檔名和畫面上的單元編號都少 1（例如單元 03 的簡報是 `02-frontend-design.pptx`，影片裡顯示「單元 02」）。
+單元 01 補充和單元 05–09 的簡報只有中文版，目前還沒有影片。
 
 
 ## 事前準備

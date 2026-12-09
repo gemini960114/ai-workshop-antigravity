@@ -11,25 +11,31 @@ const REPO = 'https://github.com/gemini960114/ai-workshop-antigravity'
 const CHAPTERS = {
   '00-ai-workshop-openai': '00_cloud_vs_local',
   '01-ai-workshop-agy': '01_antigravity',
-  '02-ai-workshop-agy-commands': '02_agy_commands',
-  '03-ai-workshop-frontend-design': '03_frontend_design',
-  '04-ai-workshop-office-skills': '04_office_skills',
-  '05-ai-workshop-voucher-ocr': '05_voucher_ocr',
-  '06-ai-workshop-swarm-pages': '06_swarm_pages',
-  '07-ai-workshop-browser-forms': '07_browser_forms',
-  '08-ai-workshop-codebase': '08_codebase',
-  '09-ai-workshop-remotion': '09_remotion',
-  '10-ai-workshop-sound-localization': '10_sound_localization',
+  '01b-ai-workshop-agy-commands': '01b_agy_commands',
+  '02-ai-workshop-frontend-design': '02_frontend_design',
+  '03-ai-workshop-office-skills': '03_office_skills',
+  '04-ai-workshop-voucher-ocr': '04_voucher_ocr',
+  '05-ai-workshop-swarm-pages': '05_swarm_pages',
+  '06-ai-workshop-browser-forms': '06_browser_forms',
+  '07-ai-workshop-codebase': '07_codebase',
+  '08-ai-workshop-remotion': '08_remotion',
+  '09-ai-workshop-sound-localization': '09_sound_localization',
 }
 
 // Page names from before the units were renumbered (when Antigravity
-// Commands became Unit 02 and Frontend Design moved to Unit 03). Each
-// gets a stub page that redirects to the renumbered page, so links already
-// published elsewhere (YouTube descriptions, other guides) keep working.
+// Commands became the Unit 01 Supplement and every later unit moved down
+// one number). Each gets a stub page that redirects to the renumbered page,
+// so links already published elsewhere keep working.
 const MOVED = {
-  '02_frontend_design': '03_frontend_design',
-  '03_office_skills': '04_office_skills',
-  '04_voucher_ocr': '05_voucher_ocr',
+  '02_agy_commands': '01b_agy_commands',
+  '03_frontend_design': '02_frontend_design',
+  '04_office_skills': '03_office_skills',
+  '05_voucher_ocr': '04_voucher_ocr',
+  '06_swarm_pages': '05_swarm_pages',
+  '07_browser_forms': '06_browser_forms',
+  '08_codebase': '07_codebase',
+  '09_remotion': '08_remotion',
+  '10_sound_localization': '09_sound_localization',
 }
 
 mkdirSync(join(ROOT, 'docs', 'guide'), { recursive: true })

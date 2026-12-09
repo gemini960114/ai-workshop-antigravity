@@ -28,48 +28,48 @@ features:
     link: /guide/01_antigravity
     linkText: Go to Unit 01
   - icon: ⌨️
-    title: 02. Antigravity Commands & Built-in Skills
+    title: 01 Supplement. Antigravity Commands & Built-in Skills
     details: Use + @ / and the /plan, /grill-me, /goal, and /learn commands, and try the skills built into Antigravity—no installation needed.
-    link: /guide/02_agy_commands
-    linkText: Go to Unit 02
+    link: /guide/01b_agy_commands
+    linkText: Go to Unit 01 Supplement
   - icon: 🎨
-    title: 03. Frontend Design Skill
+    title: 02. Frontend Design Skill
     details: Learn what a Skill is and how to install it, build a brand website using the frontend-design skill, and compare the result with Unit 01.
-    link: /guide/03_frontend_design
-    linkText: Go to Unit 03
+    link: /guide/02_frontend_design
+    linkText: Go to Unit 02
   - icon: 📄
-    title: 04. Office Document Processing
+    title: 03. Office Document Processing
     details: Use the four official skills—docx, pdf, pptx, and xlsx—to turn a CSV file into an Excel workbook, animated slides, a Word report, and a PDF handout.
-    link: /guide/04_office_skills
-    linkText: Go to Unit 04
+    link: /guide/03_office_skills
+    linkText: Go to Unit 03
   - icon: 🧾
-    title: 05. Build Your Own Skill
+    title: 04. Build Your Own Skill
     details: Ask AI to read scanned invoice PDFs, populate an Excel sheet, and save the verified workflow as a reusable skill you can trigger with a single sentence.
-    link: /guide/05_voucher_ocr
-    linkText: Go to Unit 05
+    link: /guide/04_voucher_ocr
+    linkText: Go to Unit 04
   - icon: 🐍
-    title: 06. /swarm and GitHub Pages
+    title: 05. /swarm and GitHub Pages
     details: Send a team of AI helpers to build a Snake game with /swarm, then publish it to GitHub Pages with gh so anyone can play it from a link.
-    link: /guide/06_swarm_pages
-    linkText: Go to Unit 06
+    link: /guide/05_swarm_pages
+    linkText: Go to Unit 05
   - icon: 🖱️
-    title: 07. Filling Web Forms with /browser
+    title: 06. Filling Web Forms with /browser
     details: Let the AI open your Chrome and fill in a practice form from a data file, stopping before Submit so you can check it first.
-    link: /guide/07_browser_forms
-    linkText: Go to Unit 07
+    link: /guide/06_browser_forms
+    linkText: Go to Unit 06
   - icon: 📦
-    title: 08. Using Someone Else's Code
+    title: 07. Using Someone Else's Code
     details: Download Microsoft's MarkItDown with the AI, understand it, install it, convert files, and build a batch converter of your own.
-    link: /guide/08_codebase
-    linkText: Go to Unit 08
+    link: /guide/07_codebase
+    linkText: Go to Unit 07
   - icon: 🎬
-    title: 09. Make Animated Videos with Remotion
+    title: 08. Make Animated Videos with Remotion
     details: Install the official Remotion skill, have the AI make an intro and turn a CSV into a data animation, then export MP4 videos with exact numbers.
-    link: /guide/09_remotion
-    linkText: Go to Unit 09
+    link: /guide/08_remotion
+    linkText: Go to Unit 08
   - icon: 🐷
-    title: "10. Team Project: Locate a Sound"
+    title: "09. Team Project: Locate a Sound"
     details: Teams turn a few phones into a microphone array and build a system that finds which pen a coughing pig is in, starting from a paper and a set of clues.
-    link: /guide/10_sound_localization
-    linkText: Go to Unit 10
+    link: /guide/09_sound_localization
+    linkText: Go to Unit 09
 ---

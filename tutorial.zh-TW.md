@@ -94,9 +94,9 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 
 ---
 
-## 02 Antigravity 常用指令與內建 Skills
+## 01 補充 Antigravity 常用指令與內建 Skills
 
-資料夾：`02-ai-workshop-agy-commands/`
+資料夾：`01b-ai-workshop-agy-commands/`
 
 **Step 1：用 `+` 附加檔案**（先點 `+` → Files，選 `example/lab_meeting_notes.zh-TW.md`）
 
@@ -149,9 +149,9 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 
 ---
 
-## 03 前端設計
+## 02 前端設計
 
-資料夾：`03-ai-workshop-frontend-design/`
+資料夾：`02-ai-workshop-frontend-design/`
 開始前先在終端機安裝 skill，裝好後重新開啟 AI 對話（指令見單元 README）。
 
 **範例 1：品牌產品頁**
@@ -180,9 +180,9 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 
 ---
 
-## 04 Office 文件處理
+## 03 Office 文件處理
 
-資料夾：`04-ai-workshop-office-skills/`
+資料夾：`03-ai-workshop-office-skills/`
 開始前先在終端機安裝 docx、pdf、pptx、xlsx 四個 skill（指令見單元 README）。四個範例要依序做，前一個的產出是下一個的輸入。
 
 **範例 1（xlsx）：CSV → Excel**
@@ -223,9 +223,9 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 
 ---
 
-## 05 核銷憑證登錄 Excel：建立自己的 Skill
+## 04 核銷憑證登錄 Excel：建立自己的 Skill
 
-資料夾：`05-ai-workshop-voucher-ocr/`
+資料夾：`04-ai-workshop-voucher-ocr/`
 想從頭體驗 Step 1–5，先把 `.claude/skills/voucher-to-excel` 移到別處，或在每句話前加「先不要使用任何 skill」。
 
 **Step 1：先讓 AI 看懂要做什麼**
@@ -296,7 +296,7 @@ Claude 負責審：
 
 ---
 
-## 06 `/swarm` 與 GitHub Pages
+## 05 `/swarm` 與 GitHub Pages
 
 資料夾：課程資料夾以外的新空資料夾 `my-snake-game`
 
@@ -350,9 +350,9 @@ Claude 負責審：
 
 ---
 
-## 07 用 `/browser` 填網頁表單
+## 06 用 `/browser` 填網頁表單
 
-資料夾：`07-ai-workshop-browser-forms/`（先在 Chrome 144 以上的 `chrome://inspect/#remote-debugging` 開啟遠端除錯）
+資料夾：`06-ai-workshop-browser-forms/`（先在 Chrome 144 以上的 `chrome://inspect/#remote-debugging` 開啟遠端除錯）
 
 **Step 1：讓 AI 連上你的 Chrome**（60 秒內在 Chrome 按 Allow）
 
@@ -395,7 +395,7 @@ Claude 負責審：
 
 ---
 
-## 08 讀懂並使用別人的程式碼
+## 07 讀懂並使用別人的程式碼
 
 資料夾：課程資料夾以外的新空資料夾 `codebase-practice`
 
@@ -444,9 +444,9 @@ markitdown 是怎麼把 PDF 轉成文字的？請找出負責轉換 PDF 的程�
 
 ---
 
-## 09 用程式做動畫影片
+## 08 用程式做動畫影片
 
-資料夾：`09-ai-workshop-remotion/`
+資料夾：`08-ai-workshop-remotion/`
 
 **開始之前：確認工具**（自己的電腦缺工具時，改用 README〈需要的工具〉的安裝 prompt）
 
@@ -471,7 +471,7 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 ```text
 用 Remotion 做一支 10 秒的片頭，1920×1080、每秒 30 格：
 1. 深色背景，加上慢慢變化的漸層。
-2. 標題「讓 AI Agent 動手幫你做事」一個字一個字出現，第 3 秒出現副標題「單元 09：用程式做動畫影片」。
+2. 標題「讓 AI Agent 動手幫你做事」一個字一個字出現，第 3 秒出現副標題「單元 08：用程式做動畫影片」。
 3. 最後 2 秒整個畫面淡出。
 中文要清楚好讀，不能出現方框。做好後在 Remotion Studio 讓我預覽。
 ```
@@ -519,9 +519,9 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 
 ---
 
-## 10 分組專題：聽聲辨位
+## 09 分組專題：聽聲辨位
 
-資料夾：`10-ai-workshop-sound-localization/`（開放式專題，下面的 prompt 要改成你們這組的情況再用）
+資料夾：`09-ai-workshop-sound-localization/`（開放式專題，下面的 prompt 要改成你們這組的情況再用）
 
 **讀懂論文**
 

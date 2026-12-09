@@ -1,0 +1,220 @@
+# 單元 08：用程式做動畫影片 — Remotion
+
+> 🌐 **語言**：[English](README.md) | 繁體中文
+
+前面的單元做出了網頁、Excel 和簡報。這個單元再往前一步：請 AI 用 **[Remotion](https://www.remotion.dev/)** 把文字和資料做成動畫影片。Remotion 用寫網頁的方式做影片，每一格畫面都是程式畫出來的，所以數字精準、文字隨時可以改，換一份資料就能做出一支新影片。
+
+> 📥 **本單元上課簡報**：[下載 08-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx)（16 頁，含講者備註）
+
+> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
+
+| 步驟 | 內容 | 預估時間 |
+| :--- | :--- | :---: |
+| **Step 1** | [安裝 Remotion 官方 skill](#step-1安裝-remotion-官方-skill) | 3 分鐘 |
+| **Step 2** | [建立影片專案、打開預覽](#step-2建立影片專案打開預覽) | 10 分鐘 |
+| **Step 3** | [做一支 10 秒片頭](#step-3做一支-10-秒片頭) | 10 分鐘 |
+| **Step 4** | [把 CSV 做成數據動畫](#step-4把-csv-做成數據動畫) | 15 分鐘 |
+| **Step 5** | [輸出 MP4](#step-5輸出-mp4) | 5 分鐘 |
+| **挑戰 A** | [把簡報做成影片（選做）](#挑戰-a把簡報做成影片選做) | 20 分鐘 |
+| **挑戰 B** | [存成自己的 skill（選做）](#挑戰-b存成自己的-skill選做) | 10 分鐘 |
+
+> [!IMPORTANT]
+> 請用 Antigravity 的 **Open Folder** 開啟 `08-ai-workshop-remotion` 這個資料夾，不要開外層的 `ai-workshop-antigravity`。
+
+## 開始之前
+
+- **Node.js 20.19 以上**（或 22.13 以上）。不確定的話問 AI：「請告訴我 node 的版本，Remotion 需要 20.19 以上」。版本太舊時，請 AI 照單元 01 的方式更新。
+- **網路和硬碟空間**：每個影片專案裝好約 700 MB。安裝套件約 400 MB；第一次輸出影片時，還會下載一個算圖用的瀏覽器，約 280 MB。全班同時下載會很慢，課堂電腦最好事先建好一次專案。
+
+### 需要的工具
+
+| 工具 | 用途 | 什麼時候需要 |
+| :--- | :--- | :--- |
+| **Node.js 20.19 以上**（含 npm） | 執行 Remotion、安裝 skill | 必要 |
+| **Remotion 套件**（`remotion`、`@remotion/cli` 等） | 做動畫、開預覽、輸出影片 | **不用自己裝**：Step 2 建立專案時，AI 用 npm 裝在 `video/` 裡 |
+| **算圖用的瀏覽器**（Chrome Headless Shell） | 把每一格畫面畫出來 | **不用自己裝**：第一次輸出時自動下載 |
+| **ffmpeg**（含 ffprobe） | 查影片長度和大小、把幾支影片接起來、轉檔 | 建議（Step 5）。Remotion 輸出 MP4 不需要它 |
+| **中文字型**（Noto Sans TC） | 畫面上的中文 | 建議。沒有的話，請 AI 用 `@remotion/google-fonts` 載入 |
+| **LibreOffice** | 把簡報轉成 PDF | 挑戰 A |
+| **Poppler**（`pdftoppm`） | 把 PDF 每一頁轉成圖片 | 挑戰 A。裝不起來時，AI 可以改用 uv 安裝 PyMuPDF 轉圖 |
+| **uv** | 執行 Python 程式，例如讀出簡報的講者備註 | 挑戰 A |
+
+和單元 01 一樣，不用自己查安裝方法，直接請 AI 處理。
+
+**課堂電腦**：工具已經裝好，只要確認：
+
+```text
+請告訴我這台電腦上 node、npm、ffmpeg、ffprobe、LibreOffice（soffice）、pdftoppm 和 uv 的版本，也確認有沒有安裝 Noto Sans TC 中文字型。Remotion 需要 Node.js 20.19 以上。找不到的請列出來，先不要安裝。
+```
+
+**自己的電腦**：缺什麼就請 AI 補裝：
+
+```text
+這個單元要用 Remotion 做影片。請幫我安裝缺少的工具：ffmpeg、LibreOffice、Poppler（pdftoppm）和 Noto Sans TC 中文字型；Node.js 低於 20.19 的話也幫我更新。已經裝好的就跳過，執行每個指令前先用白話說明用途，有失敗的告訴我原因，最後列出每個工具的版本。
+```
+
+- 裝完請**關掉 Antigravity 再重新打開**，剛裝好的工具才找得到。
+- Remotion 套件和算圖用的瀏覽器不用在這裡裝，做專案時會自動裝進專案資料夾。
+- AI 配音（挑戰 A 的選做）另外需要語音服務的 API 金鑰和 Python 套件，本單元不要求。
+
+> [!WARNING]
+> **Remotion 不是一般的免費開源授權。** 個人、3 人以下的公司、非營利組織可以免費使用，評估是否適用（還沒用在商業用途）時也可以免費試用；4 人以上的公司要購買授權，政府機關、公部門和教育機構需要先取得 Remotion 的書面同意。回到工作上使用前，請先看[授權說明](https://www.remotion.dev/license)和[常見問題](https://www.remotion.dev/docs/license/faq)，也可以在裝好 skill 後問 AI：「我的單位使用 Remotion 需要付費嗎？」
+
+## 為什麼用程式做影片
+
+現在也有 AI 可以從一句話直接生成影片。兩者適合的用途不同：
+
+| | AI 直接生成影片 | Remotion（AI 寫程式做影片） |
+| --- | --- | --- |
+| 數字和文字 | 不保證正確，中文字可能變形 | 照資料呈現，數字精準 |
+| 修改 | 重新生成，每次結果都不一樣 | 只改要改的地方，其他不變 |
+| 換一份資料 | 從頭再來 | 同一個範本，換資料就是新影片 |
+| 適合 | 意境畫面、真實場景 | 數據、教學、簡報、片頭 |
+
+---
+
+## Step 1：安裝 Remotion 官方 skill
+
+在 Antigravity 開啟終端機（確認目前位置是本資料夾），執行：
+
+```bash
+npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a claude-code --copy -y
+```
+
+- **用途**：Remotion 官方維護的 skill，教 AI 怎麼建立 Remotion 專案、排版文字、做動畫、開預覽和輸出影片。`remotion-best-practices` 是總入口，裡面已經附上其他 Remotion skill 的說明，裝這一個就夠了。
+- 裝好後**重新開啟 AI Agent 的對話**，skill 才會生效。
+
+> [!TIP]
+> 這個 skill 的說明只有一句「Router for all Remotion skills」，所以 prompt 裡要寫出「Remotion」，AI 才比較容易想到要載入它。
+
+---
+
+## Step 2：建立影片專案、打開預覽
+
+```text
+請用 Remotion 在這個資料夾的 video/ 建立一個新的影片專案（空白範本，不要 Tailwind）。裝好後啟動 Remotion Studio，給我預覽的網址。
+```
+
+- **預期行為**：AI 執行 `npx create-video@latest --yes --blank --no-tailwind video` 建立專案並安裝套件，需要 30 秒到幾分鐘；接著執行 `npx remotion studio` 啟動預覽，網址通常是 `http://localhost:3000`。
+- **Remotion Studio** 是瀏覽器裡的影片預覽工具。下方的時間軸可以拖到任何一格畫面；AI 改了程式，畫面會立刻更新。現在還是空白的影片，下一步才開始做內容。
+- **Studio 關掉了**：請 AI「再啟動一次 Remotion Studio」。
+
+---
+
+## Step 3：做一支 10 秒片頭
+
+```text
+用 Remotion 做一支 10 秒的片頭，1920×1080、每秒 30 格：
+1. 深色背景，加上慢慢變化的漸層。
+2. 標題「讓 AI Agent 動手幫你做事」一個字一個字出現，第 3 秒出現副標題「單元 08：用程式做動畫影片」。
+3. 最後 2 秒整個畫面淡出。
+中文要清楚好讀，不能出現方框。做好後在 Remotion Studio 讓我預覽。
+```
+
+- **預期行為**：Studio 左側多出一支新的影片，按播放就能看到標題逐字出現、副標題接著出現、最後淡出。
+- 不滿意就直接用說的，例如：
+
+  ```text
+  標題再大一點，出現的速度慢一點；副標題改成從下往上滑入。
+  ```
+
+  改完畫面立刻更新，不必重新開預覽。
+- **檢查重點**：把時間軸拖到第 0、3、9 秒，看畫面是不是照 prompt 的順序出現。
+- **中文變成方框**：代表電腦上缺少中文字型，請 AI「用 @remotion/google-fonts 載入 Noto Sans TC」。
+
+---
+
+## Step 4：把 CSV 做成數據動畫
+
+`example/` 裡的資料和單元 03 一樣：2012/07–2026/09 每月的臺灣採購經理人指數（PMI）與非製造業經理人指數（NMI）。
+
+```text
+用 Remotion 把 example/臺灣採購經理人指數(pmi及nmi).csv 做成一支 30 秒的數據動畫，1920×1080：
+1. 先用程式從 CSV 算出每年的 PMI、NMI 平均。NMI 是「-」的月份當成沒有資料，不要當成 0；2012 和 2026 不是完整年度，要標註。算好後先把年度平均表格給我看，我確認後再做影片。
+2. 兩條折線從左到右慢慢畫出來，在 50 的地方畫一條虛線，標上「榮枯線」。
+3. 標出 PMI 最高和最低的年份，並顯示數值。
+4. 最後 5 秒用一句話總結近年的走勢。
+影片裡的數字要從 CSV 讀出來，不要寫死在程式裡。做好後在 Remotion Studio 讓我預覽。
+```
+
+- **預期行為**：AI 先給你年度平均表，等你確認後才做影片。它可能會把 CSV 複製到 `video/public/`，讓影片讀得到資料。
+- **檢查重點**：
+  - 抽兩個年份，用 Excel 打開 CSV 自己算平均（或對照單元 03 的 `pmi.xlsx`），數字要對得上。**影片裡的數字也會錯**，和單元 04 一樣要回到原始資料核對。
+  - NMI 的線從 2014 年才開始，不是從 0 往上衝。
+  - 2012、2026 有標註不完整年度。
+  - 問 AI：「影片裡的數字是從 CSV 讀出來的，還是寫死在程式裡？」數字從資料檔讀取，下次換一份 CSV 才能直接做出新影片。
+
+---
+
+## Step 5：輸出 MP4
+
+```text
+把片頭和數據動畫各輸出成 MP4，存到 output/（例如 output/intro.mp4、output/pmi.mp4）。輸出完告訴我每支影片的長度和檔案大小。
+```
+
+- **預期行為**：AI 對每支影片執行 `npx remotion render <影片名稱> <輸出路徑>`。第一次輸出會先下載算圖用的瀏覽器，之後就快了；一支 30 秒的影片，依電腦速度大約需要一到數分鐘。
+- **檢查重點**：用播放器打開 MP4，確認長度正確、中文正常、動畫和 Studio 預覽一樣。
+
+> [!TIP]
+> 想接成一支完整的影片？請 AI「把片頭接在數據動畫前面，輸出成 output/full.mp4」。
+
+---
+
+## 挑戰 A：把簡報做成影片（選做）
+
+把單元 03 做的 `output/pmi.pptx`（或你自己的簡報）複製到本資料夾的 `example/slides.pptx`，再說：
+
+```text
+/plan 請用 Remotion 把 example/slides.pptx 做成影片：
+1. 用 LibreOffice 把簡報轉成 PDF，再把每一頁轉成圖片。
+2. 每頁停 6 秒，換頁用淡入淡出。
+3. 把每頁的講者備註當成畫面下方的字幕。
+先給我看計畫，我同意後再做。最後輸出成 output/slides.mp4。
+```
+
+- **預期行為**：AI 先交計畫；你同意後，它用 LibreOffice 轉 PDF、把每頁轉成圖片、讀出講者備註，再做成有字幕的影片。
+- **檢查重點**：簡報裡「按一下才出現」的動畫，轉成圖片後只剩最後的畫面，這是正常的。想要卡片逐一出現，可以請 AI 改用 Remotion 重新做出那一頁的動畫。
+- **配音**：用 AI 語音朗讀講者備註，需要另外申請語音服務的 API 金鑰，也可能產生費用，本單元不要求。
+
+## 挑戰 B：存成自己的 skill（選做）
+
+照單元 04 的做法，把 Step 4 的流程存成 skill，下次一句話就能做出數據動畫：
+
+```text
+請把剛剛「CSV 做成數據動畫影片」的做法，整理成這個資料夾裡的 skill，名稱叫 csv-to-video。規則要包含：先算好數字給我確認再做影片、數字一定要從資料檔讀取不能寫死、缺值不能當成 0、影片輸出到 output/。也請給我幾個平常可以怎麼跟你說的使用範例。
+```
+
+開一個新的對話，試試看：
+
+```text
+請用 csv-to-video，把 example/臺灣採購經理人指數(pmi及nmi).csv 只取 2020 年以後的資料，做一支 20 秒的影片。
+```
+
+---
+
+## 遇到問題怎麼辦
+
+先把錯誤訊息整段貼給 AI，請它用白話說明原因再修。幾個常見狀況：
+
+| 狀況 | 請 AI 這樣做 |
+| :--- | :--- |
+| 中文變成方框 | 「用 @remotion/google-fonts 載入 Noto Sans TC」 |
+| Remotion Studio 關掉了 | 「再啟動一次 Remotion Studio」 |
+| 出現 remotion 套件版本不一致的警告 | 「把 video/ 裡所有 remotion 和 @remotion/ 開頭的套件改成同一個版本」 |
+| `npx remotion` 出現 Permission denied | 「改用 node node_modules/@remotion/cli/remotion-cli.js 執行同一個指令」 |
+| 第一次輸出很久 | 正常：第一次要先下載算圖用的瀏覽器（約 280 MB） |
+| Linux 上放進影片片段時，出現 `GLIBC_2.35 not found` | 「先用 ffmpeg 把影片片段轉成一張張圖片，再放進 Remotion」 |
+| 找不到 ffmpeg、soffice 或 pdftoppm | 照〈[需要的工具](#需要的工具)〉請 AI 安裝，裝完重開 Antigravity |
+
+---
+
+## 學到的事
+
+- Remotion 用程式畫出每一格畫面：數字精準、文字可以改，換一份資料就是一支新影片。
+- Remotion Studio 可以即時預覽，直接用說的請 AI 修改，畫面馬上更新。
+- 影片裡的數字也要核對：從資料檔讀取、不寫死，並抽查幾個數字。
+- 用在工作上之前，先確認 Remotion 的授權。
+
+## 下一步
+
+單元 09 是分組專題：用幾支手機做一套「聽聲辨位」系統。目標情境是豬舍：聽到咳嗽聲時，找出是哪一欄的豬在咳嗽。

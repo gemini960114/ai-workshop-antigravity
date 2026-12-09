@@ -1,0 +1,220 @@
+# Unit 08: Make Animated Videos with Code — Remotion
+
+> 🌐 **Language**: English | [繁體中文](README.zh-TW.md)
+
+Earlier units produced web pages, Excel workbooks, and slides. This unit goes one step further: you ask the AI to turn text and data into animated videos with **[Remotion](https://www.remotion.dev/)**. Remotion makes videos the way you build web pages. Every frame is drawn by code, so numbers are exact, text can be changed at any time, and a new data file gives you a new video.
+
+> 📥 **Unit Slides**: [Download 08-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx) (16 slides, with speaker notes; Chinese only, no English version yet)
+
+> 📝 This unit has no tutorial video yet; follow this page step by step.
+
+| Step | Content | Est. Time |
+| :--- | :--- | :---: |
+| **Step 1** | [Install the official Remotion skill](#step-1-install-the-official-remotion-skill) | 3 min |
+| **Step 2** | [Create a video project and open the preview](#step-2-create-a-video-project-and-open-the-preview) | 10 min |
+| **Step 3** | [Make a 10-second intro](#step-3-make-a-10-second-intro) | 10 min |
+| **Step 4** | [Turn the CSV into a data animation](#step-4-turn-the-csv-into-a-data-animation) | 15 min |
+| **Step 5** | [Export MP4](#step-5-export-mp4) | 5 min |
+| **Challenge A** | [Turn slides into a video (optional)](#challenge-a-turn-slides-into-a-video-optional) | 20 min |
+| **Challenge B** | [Save it as your own skill (optional)](#challenge-b-save-it-as-your-own-skill-optional) | 10 min |
+
+> [!IMPORTANT]
+> Use Antigravity's **Open Folder** to open the `08-ai-workshop-remotion` folder. Do not open the outer `ai-workshop-antigravity` folder.
+
+## Before You Start
+
+- **Node.js 20.19 or later** (or 22.13 or later). If you are not sure, ask the AI: "Tell me my node version. Remotion needs 20.19 or later." If it is too old, ask the AI to update it the same way as in Unit 01.
+- **Network and disk space**: each video project takes about 700 MB once installed. The packages are about 400 MB, and the first time you export a video Remotion also downloads a browser it uses for rendering, about 280 MB. Downloads are slow when the whole class does this at once, so classroom computers should create a project once in advance.
+
+### Tools You Need
+
+| Tool | What it does | When you need it |
+| :--- | :--- | :--- |
+| **Node.js 20.19 or later** (with npm) | Runs Remotion and installs skills | Required |
+| **Remotion packages** (`remotion`, `@remotion/cli`, and others) | Animation, preview, and export | **No need to install yourself**: in Step 2 the AI installs them with npm inside `video/` |
+| **Rendering browser** (Chrome Headless Shell) | Draws every frame | **No need to install yourself**: downloaded automatically the first time you export |
+| **ffmpeg** (with ffprobe) | Checks video length and size, joins videos, converts files | Recommended (Step 5). Remotion does not need it to export MP4 |
+| **Chinese font** (Noto Sans TC) | Chinese text on screen | Recommended if you use Chinese text. Otherwise ask the AI to load it with `@remotion/google-fonts` |
+| **LibreOffice** | Converts slides to PDF | Challenge A |
+| **Poppler** (`pdftoppm`) | Turns each PDF page into an image | Challenge A. If it will not install, the AI can use uv to install PyMuPDF instead |
+| **uv** | Runs Python programs, such as reading the speaker notes from slides | Challenge A |
+
+As in Unit 01, you do not need to look up how to install them. Just ask the AI.
+
+**Classroom computers** already have the tools; just check:
+
+```text
+Tell me the versions of node, npm, ffmpeg, ffprobe, LibreOffice (soffice), pdftoppm, and uv on this computer, and check whether the Noto Sans TC font is installed. Remotion needs Node.js 20.19 or later. List anything that is missing, but do not install anything yet.
+```
+
+**Your own computer**: ask the AI to install what is missing:
+
+```text
+In this unit I will make videos with Remotion. Please install the tools I am missing: ffmpeg, LibreOffice, Poppler (pdftoppm), and the Noto Sans TC font; if Node.js is older than 20.19, update it too. Skip anything already installed, explain each command in plain language before running it, tell me why anything fails, and list the version of each tool at the end.
+```
+
+- When the installs finish, **close Antigravity and open it again** so it can find the new tools.
+- You do not install the Remotion packages or the rendering browser here; they go into the project folder automatically when you make a project.
+- AI voice-over (optional in Challenge A) also needs an API key for a speech service and Python packages; this unit does not require it.
+
+> [!WARNING]
+> **Remotion does not use a typical free open-source license.** Individuals, companies of up to 3 people, and non-profit organizations can use it for free, and you can also try it for free while evaluating whether it fits (before using it commercially). Companies with 4 or more people need to buy a license, and government bodies, public-sector organizations, and educational institutions need written permission from Remotion first. Before using it at work, read the [license](https://www.remotion.dev/license) and the [license FAQ](https://www.remotion.dev/docs/license/faq). After installing the skill, you can also ask the AI: "Does my organization need to pay to use Remotion?"
+
+## Why Make Videos with Code
+
+Some AI tools can now generate a video straight from a sentence. The two approaches suit different jobs:
+
+| | AI-generated video | Remotion (the AI writes code that makes the video) |
+| --- | --- | --- |
+| Numbers and text | Not guaranteed to be correct; text may be distorted | Shown exactly as in the data |
+| Changes | Regenerate, and you get a different result each time | Change only what you want; everything else stays |
+| New data | Start over | Same template, new data, new video |
+| Good for | Atmospheric shots, real-world scenes | Data, teaching, slides, intros |
+
+---
+
+## Step 1: Install the Official Remotion Skill
+
+Open a terminal in Antigravity (make sure you are in this unit's folder) and run:
+
+```bash
+npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a claude-code --copy -y
+```
+
+- **Purpose**: An official skill maintained by Remotion. It teaches the AI how to create a Remotion project, lay out text, animate, open the preview, and export the video. `remotion-best-practices` is the entry point and already includes the instructions of the other Remotion skills, so this one is enough.
+- After installing, **start a new AI Agent conversation** so the skill takes effect.
+
+> [!TIP]
+> This skill's description is only "Router for all Remotion skills", so write "Remotion" in your prompt to help the AI think of loading it.
+
+---
+
+## Step 2: Create a Video Project and Open the Preview
+
+```text
+Use Remotion to create a new video project in video/ inside this folder (blank template, no Tailwind). When it is installed, start Remotion Studio and give me the preview URL.
+```
+
+- **Expected Behavior**: The AI runs `npx create-video@latest --yes --blank --no-tailwind video` to create the project and install its packages, which takes from 30 seconds to a few minutes. It then runs `npx remotion studio` to start the preview, usually at `http://localhost:3000`.
+- **Remotion Studio** is a video preview tool in your browser. You can drag the timeline at the bottom to any frame, and when the AI changes the code, the picture updates right away. The video is still empty; you add content in the next step.
+- **Studio was closed**: ask the AI to "start Remotion Studio again".
+
+---
+
+## Step 3: Make a 10-Second Intro
+
+```text
+Use Remotion to make a 10-second intro, 1920×1080 at 30 frames per second:
+1. A dark background with a slowly shifting gradient.
+2. The title "Put AI Agents to Work" appears one word at a time, and at 3 seconds the subtitle "Unit 08: Make Animated Videos with Code" appears.
+3. The whole picture fades out in the last 2 seconds.
+Text must be clear and easy to read. Preview it for me in Remotion Studio when it is done.
+```
+
+- **Expected Behavior**: A new video appears on the left of Studio. Press play to see the title appear word by word, then the subtitle, then the fade-out.
+- If you don't like something, just say so, for example:
+
+  ```text
+  Make the title a bit larger and slower to appear, and have the subtitle slide in from below.
+  ```
+
+  The picture updates as soon as the change is made; you don't need to reopen the preview.
+- **What to Check**: Drag the timeline to 0, 3, and 9 seconds and confirm things appear in the order the prompt asked for.
+- **Chinese text shows as boxes** (if you use Chinese titles): the computer is missing a Chinese font. Ask the AI to "load Noto Sans TC with @remotion/google-fonts".
+
+---
+
+## Step 4: Turn the CSV into a Data Animation
+
+The data in `example/` is the same as in Unit 03: monthly Taiwan Purchasing Managers' Index (PMI) and Non-Manufacturing Index (NMI) from 2012/07 to 2026/09.
+
+```text
+Use Remotion to turn example/臺灣採購經理人指數(pmi及nmi).csv into a 30-second data animation, 1920×1080:
+1. First compute the annual average PMI and NMI from the CSV with code. Treat months where NMI is "-" as missing, not 0. 2012 and 2026 are partial years and must be labeled as such. Show me the table of annual averages first, and make the video only after I confirm it.
+2. Draw the two lines slowly from left to right, with a dashed line at 50 labeled "Expansion/contraction line".
+3. Mark the years with the highest and lowest PMI and show their values.
+4. In the last 5 seconds, summarize the recent trend in one sentence.
+Read the numbers in the video from the CSV; do not hard-code them. Preview it for me in Remotion Studio when it is done.
+```
+
+- **Expected Behavior**: The AI shows you the annual averages first and makes the video only after you confirm. It may copy the CSV into `video/public/` so the video can read the data.
+- **What to Check**:
+  - Pick two years, open the CSV in Excel and compute the averages yourself (or compare with `pmi.xlsx` from Unit 03). The numbers must match. **Numbers in a video can be wrong too**, so check them against the source data, just as in Unit 04.
+  - The NMI line starts in 2014; it does not shoot up from 0.
+  - 2012 and 2026 are labeled as partial years.
+  - Ask the AI: "Are the numbers in the video read from the CSV, or hard-coded in the program?" Reading them from the data file is what lets you make a new video from a new CSV.
+
+---
+
+## Step 5: Export MP4
+
+```text
+Export the intro and the data animation as separate MP4 files in output/ (for example output/intro.mp4 and output/pmi.mp4). When done, tell me the length and file size of each video.
+```
+
+- **Expected Behavior**: The AI runs `npx remotion render <video name> <output path>` for each video. The first export downloads the rendering browser first; after that it is faster. A 30-second video takes roughly one to several minutes, depending on the computer.
+- **What to Check**: Open the MP4 files in a player and confirm the length is right, the text displays correctly, and the animation matches the Studio preview.
+
+> [!TIP]
+> Want one complete video? Ask the AI to "put the intro in front of the data animation and export it as output/full.mp4".
+
+---
+
+## Challenge A: Turn Slides into a Video (Optional)
+
+Copy `output/pmi.pptx` from Unit 03 (or your own slides) into this folder as `example/slides.pptx`, then say:
+
+```text
+/plan Use Remotion to turn example/slides.pptx into a video:
+1. Convert the slides to PDF with LibreOffice, then turn each page into an image.
+2. Show each page for 6 seconds, with a crossfade between pages.
+3. Use each slide's speaker notes as captions at the bottom of the picture.
+Show me the plan first and start only after I approve it. Export the result as output/slides.mp4.
+```
+
+- **Expected Behavior**: The AI shows a plan first. After you approve, it converts the slides to PDF with LibreOffice, turns each page into an image, reads the speaker notes, and builds a captioned video.
+- **What to Check**: Click-to-appear animations in the slides are lost when pages become images; only the final state remains. This is expected. If you want cards to appear one by one, ask the AI to rebuild that page's animation in Remotion.
+- **Narration**: Reading the speaker notes aloud with an AI voice needs an API key for a speech service and may cost money, so this unit does not require it.
+
+## Challenge B: Save It as Your Own Skill (Optional)
+
+Following Unit 04, save the Step 4 workflow as a skill so one sentence makes a data animation next time:
+
+```text
+Turn the workflow we just used, "CSV to data animation video", into a skill in this folder named csv-to-video. The rules must include: compute the numbers and have me confirm them before making the video, always read numbers from the data file and never hard-code them, never treat missing values as 0, and export videos to output/. Also give me a few examples of how I can ask you to use it.
+```
+
+Start a new conversation and try it:
+
+```text
+Use csv-to-video to make a 20-second video from example/臺灣採購經理人指數(pmi及nmi).csv using only data from 2020 onward.
+```
+
+---
+
+## Troubleshooting
+
+First paste the whole error message to the AI and ask it to explain the cause in plain language and fix it. Some common cases:
+
+| Problem | Ask the AI to |
+| :--- | :--- |
+| Chinese text shows as boxes | "Load Noto Sans TC with @remotion/google-fonts" |
+| Remotion Studio was closed | "Start Remotion Studio again" |
+| A warning that Remotion package versions do not match | "Set every remotion and @remotion/ package in video/ to the same version" |
+| `npx remotion` says Permission denied | "Run the same command with node node_modules/@remotion/cli/remotion-cli.js instead" |
+| The first export takes a long time | Normal: the first export downloads the rendering browser (about 280 MB) |
+| On Linux, `GLIBC_2.35 not found` when using video clips | "Turn the video clip into a sequence of images with ffmpeg first, then use them in Remotion" |
+| ffmpeg, soffice, or pdftoppm not found | Ask the AI to install them as in [Tools You Need](#tools-you-need), then restart Antigravity |
+
+---
+
+## What You Learned
+
+- Remotion draws every frame with code: numbers are exact, text can be changed, and a new data file makes a new video.
+- Remotion Studio previews instantly, so you can ask the AI for changes in plain words and see them right away.
+- Numbers in a video need checking too: read them from the data file instead of hard-coding them, and spot-check a few.
+- Check Remotion's license before using it at work.
+
+## Next Step
+
+Unit 09 is a team project: build a system that "hears where a sound came from" using a few phones. The target scenario is a pig barn: when a cough is heard, find which pen the coughing pig is in.

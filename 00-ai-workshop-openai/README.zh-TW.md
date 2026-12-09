@@ -89,7 +89,7 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 - **問題二**：BioBasicsBench 五大領域的題數表（蛋白質方法 25、影像與流式細胞術 23、定量與檢測 19、核酸方法 17、分子選殖 16），以及給 AI 看的資料類型（膠片與墨點、實驗流程與筆記、表格與儀器匯出檔…）。
 - **問題三**：研究生安全使用 AI 檢查實驗數據的建議。
 
-> 💡 docx skill 的安裝與用法在單元 04〈Office 文件處理〉。
+> 💡 docx skill 的安裝與用法在單元 03〈Office 文件處理〉。
 
 ---
 

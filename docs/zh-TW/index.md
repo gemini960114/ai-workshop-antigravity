@@ -28,48 +28,48 @@ features:
     link: /zh-TW/guide/01_antigravity
     linkText: 進入單元 01
   - icon: ⌨️
-    title: 02. Antigravity 常用指令與內建 Skills
+    title: 01 補充. Antigravity 常用指令與內建 Skills
     details: 學會 + @ / 三個符號與 /plan、/grill-me、/goal、/learn 指令，認識 Antigravity 內建、不用安裝的 skill。
-    link: /zh-TW/guide/02_agy_commands
-    linkText: 進入單元 02
+    link: /zh-TW/guide/01b_agy_commands
+    linkText: 進入單元 01 補充
   - icon: 🎨
-    title: 03. 前端設計 skill
+    title: 02. 前端設計 skill
     details: 認識 Skill 是什麼、怎麼安裝，用 frontend-design skill 做品牌網頁，和單元 01 比一比差別。
-    link: /zh-TW/guide/03_frontend_design
-    linkText: 進入單元 03
+    link: /zh-TW/guide/02_frontend_design
+    linkText: 進入單元 02
   - icon: 📄
-    title: 04. Office 文件處理
+    title: 03. Office 文件處理
     details: 用 docx、pdf、pptx、xlsx 四個官方 skill，把一份 CSV 一路做成 Excel、簡報、Word 報告和 PDF 講義。
-    link: /zh-TW/guide/04_office_skills
-    linkText: 進入單元 04
+    link: /zh-TW/guide/03_office_skills
+    linkText: 進入單元 03
   - icon: 🧾
-    title: 05. 建立自己的 Skill
+    title: 04. 建立自己的 Skill
     details: 請 AI 看懂掃描發票、填進 Excel，再把做對的流程存成 skill，下次一句話就能重複使用。
-    link: /zh-TW/guide/05_voucher_ocr
-    linkText: 進入單元 05
+    link: /zh-TW/guide/04_voucher_ocr
+    linkText: 進入單元 04
   - icon: 🐍
-    title: 06. /swarm 與 GitHub Pages
+    title: 05. /swarm 與 GitHub Pages
     details: 用 /swarm 派一組 AI 小幫手分工做出貪食蛇，再用 gh 發布到 GitHub Pages，給朋友一個網址就能玩。
-    link: /zh-TW/guide/06_swarm_pages
-    linkText: 進入單元 06
+    link: /zh-TW/guide/05_swarm_pages
+    linkText: 進入單元 05
   - icon: 🖱️
-    title: 07. 用 /browser 填網頁表單
+    title: 06. 用 /browser 填網頁表單
     details: 讓 AI 打開你的 Chrome，照資料檔填好練習表單，停在送出前讓你先核對。
-    link: /zh-TW/guide/07_browser_forms
-    linkText: 進入單元 07
+    link: /zh-TW/guide/06_browser_forms
+    linkText: 進入單元 06
   - icon: 📦
-    title: 08. 讀懂並使用別人的程式碼
+    title: 07. 讀懂並使用別人的程式碼
     details: 請 AI 下載 Microsoft 的 MarkItDown，看懂、安裝、轉檔，再寫一支自己的批次轉檔工具。
-    link: /zh-TW/guide/08_codebase
-    linkText: 進入單元 08
+    link: /zh-TW/guide/07_codebase
+    linkText: 進入單元 07
   - icon: 🎬
-    title: 09. 用 Remotion 做動畫影片
+    title: 08. 用 Remotion 做動畫影片
     details: 安裝 Remotion 官方 skill，請 AI 做片頭、把 CSV 做成數據動畫，輸出數字精準的 MP4 影片。
-    link: /zh-TW/guide/09_remotion
-    linkText: 進入單元 09
+    link: /zh-TW/guide/08_remotion
+    linkText: 進入單元 08
   - icon: 🐷
-    title: 10. 分組專題：聽聲辨位
+    title: 09. 分組專題：聽聲辨位
     details: 分組把幾支手機變成麥克風陣列，從一篇論文和一組線索出發，做出找得到「哪一欄的豬在咳嗽」的系統。
-    link: /zh-TW/guide/10_sound_localization
-    linkText: 進入單元 10
+    link: /zh-TW/guide/09_sound_localization
+    linkText: 進入單元 09
 ---

@@ -89,7 +89,7 @@ Please revise the report according to your suggestions and save it under a new f
 - **Question 2**: A breakdown table of BioBasicsBench's five domains (Protein Methods: 25, Imaging & Flow Cytometry: 23, Quantification & Assays: 19, Nucleic Acid Methods: 17, Molecular Cloning: 16) and the input modalities given to AI (gels & blots, protocols & lab notes, tables & instrument exports, etc.).
 - **Question 3**: Practical safety guidelines for graduate students using AI to check experimental data.
 
-> 💡 Installation and usage of the `docx` skill are covered in Unit 04 (*Office Document Processing*).
+> 💡 Installation and usage of the `docx` skill are covered in Unit 03 (*Office Document Processing*).
 
 ---
 
