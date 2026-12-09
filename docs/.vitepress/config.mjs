@@ -26,8 +26,8 @@ const zhUnits = [
 ]
 
 export default defineConfig({
-  title: 'AI Research Workshop',
-  description: 'Do Research with AI Agents: From Your First Conversation to Building Your Own Skills',
+  title: 'AI Agent Workshop',
+  description: 'Put AI Agents to Work: From Your First Conversation to Skills, AI Teams, and Web Automation',
   head: [['meta', { name: 'theme-color', content: '#7c3aed' }]],
   base: '/ai-workshop-antigravity/',
   ignoreDeadLinks: true,
@@ -40,8 +40,8 @@ export default defineConfig({
     root: {
       label: 'English',
       lang: 'en-US',
-      title: 'AI Research Workshop',
-      description: 'Do Research with AI Agents: From Your First Conversation to Building Your Own Skills',
+      title: 'AI Agent Workshop',
+      description: 'Put AI Agents to Work: From Your First Conversation to Skills, AI Teams, and Web Automation',
       themeConfig: {
         nav: [
           { text: 'Home', link: '/' },
@@ -55,8 +55,8 @@ export default defineConfig({
           { text: 'Appendix', items: [{ text: 'Prompt Cheat Sheet (All Units)', link: '/guide/prompts' }] },
         ],
         footer: {
-          message: 'Do Research with AI Agents',
-          copyright: 'Copyright © 2026 AI Research Workshop',
+          message: 'Put AI Agents to Work',
+          copyright: 'Copyright © 2026 AI Agent Workshop',
         },
       },
     },
@@ -64,8 +64,8 @@ export default defineConfig({
       label: '繁體中文',
       lang: 'zh-TW',
       link: '/zh-TW/',
-      title: 'AI 研究工作坊',
-      description: '讓 AI Agent 和你一起做研究：從第一次對話，到建立自己的 Skill',
+      title: 'AI Agent 工作坊',
+      description: '讓 AI Agent 動手幫你做事：從第一次對話，到建立 Skill、分工協作與操作網頁',
       themeConfig: {
         nav: [
           { text: '首頁', link: '/zh-TW/' },
@@ -79,8 +79,8 @@ export default defineConfig({
           { text: '附錄', items: [{ text: '提示詞速查表（各單元 prompt）', link: '/zh-TW/guide/prompts' }] },
         ],
         footer: {
-          message: '讓 AI Agent 和你一起做研究',
-          copyright: 'Copyright © 2026 AI 研究工作坊',
+          message: '讓 AI Agent 動手幫你做事',
+          copyright: 'Copyright © 2026 AI Agent 工作坊',
         },
       },
     },

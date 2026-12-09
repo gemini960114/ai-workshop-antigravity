@@ -1,10 +1,10 @@
-# Do Research with AI Agents
+# Put AI Agents to Work
 
 > 🌐 **Language**: English | [繁體中文](README.zh-TW.md)
 
-**From your first conversation to building your own Skills.**
+**From your first conversation to Skills, AI teams, and web automation.**
 
-Bring an AI Agent into your computer and project folders: chat in natural language to ask it to read papers, build web pages, and turn data into Office documents, and finally save your verified workflow as a custom Skill you can reuse with a single sentence.
+Bring an AI Agent into your computer and project folders. Chat with it in natural language in Antigravity to have it read papers, build web pages, and turn data into Office documents, and save a verified workflow as your own Skill that you can reuse with a single sentence. Then go further: have a team of AI helpers split the work, let the AI fill in web forms for you, and have it explain and use open-source code written by others.
 
 > 📖 **Online Course Website**: <https://gemini960114.github.io/ai-workshop-antigravity/> (includes slide downloads and tutorial videos for each unit)
 
