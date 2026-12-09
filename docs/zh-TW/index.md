@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "讓 AI Agent 動手幫你做事"
   text: "從第一次對話，到建立 Skill、分工協作與操作網頁"
-  tagline: 在 Antigravity 用中文對話，請 AI Agent 讀論文、做網頁和 Office 文件，把做對的流程存成 Skill，再讓它分工、填網頁表單、讀懂開源程式
+  tagline: 在 Antigravity 用中文對話，請 AI Agent 讀論文、做網頁與 Office 文件、建立 Skill、分工協作、操作網頁、讀懂開源程式、做動畫影片，最後完成聽聲辨位專題
   actions:
     - theme: brand
       text: 開始課程（單元 00）

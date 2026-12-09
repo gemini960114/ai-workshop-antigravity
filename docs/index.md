@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "Put AI Agents to Work"
   text: "From Your First Conversation to Skills, AI Teams, and Web Automation"
-  tagline: Chat in natural language in Antigravity to have AI Agents read papers, build web pages and Office documents, and save verified workflows as Skills, then split work among AI helpers, fill in web forms, and use open-source code
+  tagline: Chat in natural language in Antigravity to have AI Agents read papers, build web pages and Office documents, save Skills, work in teams, automate web forms, use open-source code, make animated videos, and build a sound-localization project
   actions:
     - theme: brand
       text: Start Course (Unit 00)

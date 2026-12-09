@@ -7,3 +7,6 @@ skills-lock.json
 video/
 output/
 *.py
+
+# 挑戰 A 學員自行複製的簡報
+example/slides.pptx

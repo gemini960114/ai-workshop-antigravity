@@ -74,7 +74,7 @@ Respiratory disease is a common problem on pig farms, and coughing is one of its
 | Locating | Turning time differences or loudness into a position, then into a pen |
 | Display and experiments | The pen map, the result display, measuring positions, keeping the experiment log |
 
-Each person uses their own AI to build their own part. **Before anyone builds, the whole team agrees on the messages that pass between the phones and the server** and writes them in `docs/protocol.md`. Everyone builds to the same agreement, so the parts fit together at the end. To have several people change the same project at once, put it on GitHub as in Unit 06: one person creates the repo, the others clone it, and each person changes only the folder they own.
+Each person uses their own AI to build their own part. **Before anyone builds, the whole team agrees on the messages that pass between the phones and the server** and writes them in `docs/protocol.md`. Everyone builds to the same agreement, so the parts fit together at the end. To have several people change the same project at once, put it on GitHub as in Unit 06 (initialize git inside `project/` or in a new folder outside the course folder so this folder's `.gitignore` doesn't ignore your files): one person creates the repo, the others clone it, and each person changes only the folder they own.
 
 ---
 
@@ -210,7 +210,7 @@ A beeps first, then B, and both phones record the whole time. Each phone looks o
 
 - A measures ΔA: the gap from hearing its own beep to hearing B's beep.
 - B measures ΔB: the gap from hearing A's beep to hearing its own beep.
-- **Distance ≈ speed of sound × (ΔA − ΔB) ÷ 2**, plus each phone's own speaker-to-microphone distance (a few cm).
+- **Distance ≈ speed of sound × (ΔA − ΔB) ÷ 2**, plus the average of the two phones' speaker-to-microphone distances (a few cm).
 
 The difference between the two clocks and the playback delays cancel out. This is Equation 7 in the paper.
 

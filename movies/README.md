@@ -15,4 +15,4 @@
 | 05 | [04-voucher-ocr.mp4](04-voucher-ocr.mp4) | [zh-TW](04-voucher-ocr.zh-TW.srt) | 4:26 |
 | 05 (English) | [04-voucher-ocr.en.mp4](04-voucher-ocr.en.mp4) | [en](04-voucher-ocr.en.srt) | 4:45 |
 
-> ℹ️ File names use the unit numbers from when the videos were made. Units 02 (Antigravity Commands & Built-in Skills), 06 (`/swarm` and GitHub Pages), 07 (Filling Web Forms with `/browser`), and 08 (Using Someone Else's Code) were added later and have no video, so files 02–04 here belong to Units 03–05.
+> ℹ️ File names use the unit numbers from when the videos were made. Units 02 (Antigravity Commands & Built-in Skills) and 06–10 (`/swarm` and GitHub Pages, Filling Web Forms with `/browser`, Using Someone Else's Code, Make Animated Videos with Code, and Team Project: Locate a Sound) were added later and have no video, so files 02–04 here belong to Units 03–05.
