@@ -2,7 +2,7 @@
 
 > 🌐 **Language**: English | [繁體中文](tutorial.zh-TW.md)
 
-Natural language prompts used across all nine units, arranged in workshop order so you can copy and paste them directly to your AI Agent.
+Natural language prompts used across all eleven units, arranged in workshop order so you can copy and paste them directly to your AI Agent.
 See each unit's README for detailed instructions and expected results.
 
 > For every unit, use **Open Folder** to open that specific unit's folder—do not open the outer `ai-workshop-antigravity` folder.
@@ -440,4 +440,124 @@ Show me the plan first and write it only after I agree. When it's written, run i
 
 ```text
 Following the markitdown project's own settings, run the tests that come with packages/markitdown, and tell me how many passed, failed, and were skipped. For any failures, only explain the cause; don't change any file in the project.
+```
+
+---
+
+## 09 Make Animated Videos with Code
+
+Folder: `09-ai-workshop-remotion/`
+
+**Step 1: Install the Official Remotion Skill** (run in the terminal, then start a new AI Agent conversation)
+
+```bash
+npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a claude-code --copy -y
+```
+
+**Step 2: Create a Video Project and Open the Preview**
+
+```text
+Use Remotion to create a new video project in video/ inside this folder (blank template, no Tailwind). When it is installed, start Remotion Studio and give me the preview URL.
+```
+
+**Step 3: Make a 10-Second Intro**
+
+```text
+Use Remotion to make a 10-second intro, 1920×1080 at 30 frames per second:
+1. A dark background with a slowly shifting gradient.
+2. The title "Put AI Agents to Work" appears one word at a time, and at 3 seconds the subtitle "Unit 09: Make Animated Videos with Code" appears.
+3. The whole picture fades out in the last 2 seconds.
+Text must be clear and easy to read. Preview it for me in Remotion Studio when it is done.
+```
+
+```text
+Make the title a bit larger and slower to appear, and have the subtitle slide in from below.
+```
+
+**Step 4: Turn the CSV into a Data Animation**
+
+```text
+Use Remotion to turn example/臺灣採購經理人指數(pmi及nmi).csv into a 30-second data animation, 1920×1080:
+1. First compute the annual average PMI and NMI from the CSV with code. Treat months where NMI is "-" as missing, not 0. 2012 and 2026 are partial years and must be labeled as such. Show me the table of annual averages first, and make the video only after I confirm it.
+2. Draw the two lines slowly from left to right, with a dashed line at 50 labeled "Expansion/contraction line".
+3. Mark the years with the highest and lowest PMI and show their values.
+4. In the last 5 seconds, summarize the recent trend in one sentence.
+Read the numbers in the video from the CSV; do not hard-code them. Preview it for me in Remotion Studio when it is done.
+```
+
+**Step 5: Export MP4**
+
+```text
+Export the intro and the data animation as separate MP4 files in output/ (for example output/intro.mp4 and output/pmi.mp4). When done, tell me the length and file size of each video.
+```
+
+**Challenge A (Optional): Turn Slides into a Video** (first copy your slides to `example/slides.pptx`)
+
+```text
+/plan Use Remotion to turn example/slides.pptx into a video:
+1. Convert the slides to PDF with LibreOffice, then turn each page into an image.
+2. Show each page for 6 seconds, with a crossfade between pages.
+3. Use each slide's speaker notes as captions at the bottom of the picture.
+Show me the plan first and start only after I approve it. Export the result as output/slides.mp4.
+```
+
+**Challenge B (Optional): Save It as Your Own Skill**
+
+```text
+Turn the workflow we just used, "CSV to data animation video", into a skill in this folder named csv-to-video. The rules must include: compute the numbers and have me confirm them before making the video, always read numbers from the data file and never hard-code them, never treat missing values as 0, and export videos to output/. Also give me a few examples of how I can ask you to use it.
+```
+
+```text
+Use csv-to-video to make a 20-second video from example/臺灣採購經理人指數(pmi及nmi).csv using only data from 2020 onward.
+```
+
+---
+
+## 10 Team Project: Locate a Sound
+
+Folder: `10-ai-workshop-sound-localization/` (an open-ended project; adapt these prompts to your team before using them)
+
+**Understand the Paper**
+
+```text
+Download https://www.cs.purdue.edu/homes/chunyi/pubs/sensys106-beepbeep.pdf into papers/, read it, and explain in plain words:
+1. Why can two phones that are not time-synchronized still measure the distance between them? Draw a timeline that explains its formula.
+2. If we want to "find which pen a cough came from", which parts of this method can we use as is, and which must change?
+Don't write any code yet.
+```
+
+**Understand the Reference Implementation**
+
+```text
+Use git clone to download https://github.com/simonw/beep-locator into reference/, but don't install or run it. After reading it, explain in plain words how it works out each phone's position, how it locates a beep, and how it rejects unreasonable results. Which parts could we use in our pig-pen project, and which must change?
+```
+
+**Pin Down the Requirements**
+
+```text
+/grill-me Our team wants to use 4 phones and a laptop to build a system that finds "which pen is coughing": 6 pig pens are taped on the classroom floor, one phone plays a cough, and the other phones are microphones. Ask me questions one at a time to clarify our requirements and constraints, then write them up as docs/requirements.md. Don't write any code yet.
+```
+
+**Agree on Interfaces and Split the Work**
+
+```text
+/plan Based on docs/requirements.md, propose a system architecture: what the phone web page, the server, and the locating program each do, and what messages they send each other. Write the message format (with JSON examples) as docs/protocol.md, and list the work each person can do separately. Show me the plan first and write the document only after I approve it. Don't write any code yet.
+```
+
+**Build Your Own Part** (the phone app as an example)
+
+```text
+Following docs/protocol.md, build only the phone app: after the web page turns on the microphone it keeps listening, and when it detects a sound event it reports the sample number in this phone's own recording and the loudness. Put the code in project/phone/ and don't change any other folder. When done, tell me how to test it on a phone.
+```
+
+**Simulate First, Then Test for Real**
+
+```text
+Without phones for now: use Python and pyroomacoustics to simulate a 6 m × 4 m classroom, with the 6 pens and 4 microphones placed as in docs/requirements.md. Play one cough in each pen, run our locating program to compute the pen, and list whether each pen came out right.
+```
+
+**Analyze the Experiment Log**
+
+```text
+Here is the log of our 10 tests (actual pen, system answer, microphone positions, conditions at the time). Put it in a table, compute the accuracy, analyze which pens are wrong most often and why, and suggest the single thing to change next.
 ```

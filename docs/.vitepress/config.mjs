@@ -11,6 +11,8 @@ const enUnits = [
   { text: '06. /swarm and GitHub Pages', link: '/guide/06_swarm_pages' },
   { text: '07. Filling Web Forms with /browser', link: '/guide/07_browser_forms' },
   { text: "08. Using Someone Else's Code", link: '/guide/08_codebase' },
+  { text: '09. Make Animated Videos with Remotion', link: '/guide/09_remotion' },
+  { text: '10. Team Project: Locate a Sound', link: '/guide/10_sound_localization' },
 ]
 
 const zhUnits = [
@@ -23,6 +25,8 @@ const zhUnits = [
   { text: '06. /swarm 與 GitHub Pages', link: '/zh-TW/guide/06_swarm_pages' },
   { text: '07. 用 /browser 填網頁表單', link: '/zh-TW/guide/07_browser_forms' },
   { text: '08. 讀懂並使用別人的程式碼', link: '/zh-TW/guide/08_codebase' },
+  { text: '09. 用 Remotion 做動畫影片', link: '/zh-TW/guide/09_remotion' },
+  { text: '10. 分組專題：聽聲辨位', link: '/zh-TW/guide/10_sound_localization' },
 ]
 
 export default defineConfig({
@@ -46,7 +50,7 @@ export default defineConfig({
         nav: [
           { text: 'Home', link: '/' },
           { text: 'Overview', link: '/guide/overview' },
-          { text: '9 Units', items: enUnits },
+          { text: '11 Units', items: enUnits },
           { text: 'Appendix: Prompt Cheat Sheet', link: '/guide/prompts' },
         ],
         sidebar: [
@@ -70,7 +74,7 @@ export default defineConfig({
         nav: [
           { text: '首頁', link: '/zh-TW/' },
           { text: '課程總覽', link: '/zh-TW/guide/overview' },
-          { text: '九個單元', items: zhUnits },
+          { text: '十一個單元', items: zhUnits },
           { text: '附錄：提示詞速查表', link: '/zh-TW/guide/prompts' },
         ],
         sidebar: [

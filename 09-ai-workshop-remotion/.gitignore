@@ -1,0 +1,9 @@
+# 學員自行安裝的 skill
+.agents/
+.claude/
+skills-lock.json
+
+# 影片專案與產出（學員自己跑出來；video/ 裝好套件約 700 MB）
+video/
+output/
+*.py

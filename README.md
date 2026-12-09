@@ -4,7 +4,7 @@
 
 **From your first conversation to Skills, AI teams, and web automation.**
 
-Bring an AI Agent into your computer and project folders. Chat with it in natural language in Antigravity to have it read papers, build web pages, and turn data into Office documents, and save a verified workflow as your own Skill that you can reuse with a single sentence. Then go further: have a team of AI helpers split the work, let the AI fill in web forms for you, and have it explain and use open-source code written by others.
+Bring an AI Agent into your computer and project folders. Chat with it in natural language in Antigravity to have it read papers, build web pages, and turn data into Office documents, and save a verified workflow as your own Skill that you can reuse with a single sentence. Then go further: have a team of AI helpers split the work, let the AI fill in web forms for you, and have it explain and use open-source code written by others. Finally, make animated videos with code, and build a team system that uses phones to hear where a sound came from.
 
 > 📖 **Online Course Website**: <https://gemini960114.github.io/ai-workshop-antigravity/> (includes slide downloads and tutorial videos for each unit)
 
@@ -31,13 +31,15 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | [06 `/swarm` and GitHub Pages](06-ai-workshop-swarm-pages/) | Build a Snake game with a team of AI helpers, then publish it to GitHub Pages with `gh` | Split work among AI helpers that each own their own files; put your work online |
 | [07 Filling Web Forms with `/browser`](07-ai-workshop-browser-forms/) | Let the AI open Chrome and fill in a practice form from a data file, stopping before Submit; book a practice flight (optional) | Let the AI work on web pages safely: you sign in, it fills in, you check and submit |
 | [08 Using Someone Else's Code](08-ai-workshop-codebase/) | Download Microsoft's MarkItDown, understand it, install it, convert files, and build a batch converter | Read an open-source project with the AI's help and turn it into a tool of your own |
+| [09 Make Animated Videos with Code](09-ai-workshop-remotion/) | Install the Remotion skill, make an intro, turn a CSV into a data animation, and export MP4 | Videos made with code: exact numbers, changes in one sentence, a new video from new data |
+| [10 Team Project: Locate a Sound](10-ai-workshop-sound-localization/) | Teams use a few phones to build a sound-source locator that finds which pen a coughing pig is in | Find a method in a paper, agree on interfaces before splitting work; the AI writes the code, you verify it by experiment |
 
 
-> 📋 **Prompt Cheat Sheet**: All prompts used across the nine units are collected in [`tutorial.md`](tutorial.md) so you can copy and paste them in order during the workshop.
+> 📋 **Prompt Cheat Sheet**: All prompts used across the eleven units are collected in [`tutorial.md`](tutorial.md) so you can copy and paste them in order during the workshop.
 
 ## Slides & Tutorial Videos
 
-Every unit except Units 02, 06, 07, and 08 has **English and Traditional Chinese versions** of its slide deck (with speaker notes) and its narrated tutorial video. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
+Every unit except Units 02 and 06–10 has **English and Traditional Chinese versions** of its slide deck (with speaker notes) and its narrated tutorial video. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
 
 | Unit | Slides | Video |
 | --- | --- | --- |
@@ -50,8 +52,10 @@ Every unit except Units 02, 06, 07, and 08 has **English and Traditional Chinese
 | 06 | — | — |
 | 07 | — | — |
 | 08 | — | — |
+| 09 | — | — |
+| 10 | — | — |
 
-Units 02, 06, 07, and 08 have no slides or video yet; follow their READMEs. The slides and videos for Units 03–05 were made before the units were renumbered, so their file names and on-screen unit numbers are one lower (for example, Unit 03's deck is `02-frontend-design.pptx` and its video says "Unit 02").
+Units 02 and 06–10 have no slides or video yet; follow their READMEs. The slides and videos for Units 03–05 were made before the units were renumbered, so their file names and on-screen unit numbers are one lower (for example, Unit 03's deck is `02-frontend-design.pptx` and its video says "Unit 02").
 
 English videos have English narration and English subtitles. Screen recordings and screenshots in them show the original Chinese demo, with English captions. Chinese videos have Traditional Chinese subtitles.
 
@@ -60,6 +64,8 @@ English videos have English narration and English subtitles. Screen recordings a
 - Classroom computers already have Antigravity and required tools installed (Git, Node.js, uv, LibreOffice, ffmpeg). On your own computer, follow the steps in Unit 01 to install them.
 - **Unit 06** requires a free GitHub account.
 - **Unit 07** requires Google Chrome 144 or later.
+- **Unit 09** requires Node.js 20.19 or later, and each video project takes about 700 MB. Check Remotion's license before using it at work.
+- **Unit 10** needs, per team, 3–5 phones with a microphone and speaker (everyone's own phone is fine), one laptop, a tape measure, and masking tape.
 
 ## Notes
 
@@ -67,3 +73,4 @@ English videos have English narration and English subtitles. Screen recordings a
 - **AI can make mistakes.** Always check numbers the AI writes into reports or spreadsheets against the original files (see Unit 05).
 - In Unit 07, `/browser` controls your own Chrome: close unrelated tabs before you practice, and turn remote debugging off when you're done.
 - Unit 05's public repository only includes de-identified sample vouchers; real vouchers and accounting records are never stored on GitHub.
+- Unit 10 records sound with phone microphones: record only the clips you need, don't upload them to outside services, and delete them after practice. Don't visit a real pig barn to record sound either; pig farms have strict biosecurity rules.

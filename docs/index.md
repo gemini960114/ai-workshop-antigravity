@@ -62,4 +62,14 @@ features:
     details: Download Microsoft's MarkItDown with the AI, understand it, install it, convert files, and build a batch converter of your own.
     link: /guide/08_codebase
     linkText: Go to Unit 08
+  - icon: 🎬
+    title: 09. Make Animated Videos with Remotion
+    details: Install the official Remotion skill, have the AI make an intro and turn a CSV into a data animation, then export MP4 videos with exact numbers.
+    link: /guide/09_remotion
+    linkText: Go to Unit 09
+  - icon: 🐷
+    title: "10. Team Project: Locate a Sound"
+    details: Teams turn a few phones into a microphone array and build a system that finds which pen a coughing pig is in, starting from a paper and a set of clues.
+    link: /guide/10_sound_localization
+    linkText: Go to Unit 10
 ---

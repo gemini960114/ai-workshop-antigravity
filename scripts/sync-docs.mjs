@@ -18,6 +18,8 @@ const CHAPTERS = {
   '06-ai-workshop-swarm-pages': '06_swarm_pages',
   '07-ai-workshop-browser-forms': '07_browser_forms',
   '08-ai-workshop-codebase': '08_codebase',
+  '09-ai-workshop-remotion': '09_remotion',
+  '10-ai-workshop-sound-localization': '10_sound_localization',
 }
 
 // Page names from before the units were renumbered (when Antigravity

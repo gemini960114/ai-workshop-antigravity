@@ -62,4 +62,14 @@ features:
     details: 請 AI 下載 Microsoft 的 MarkItDown，看懂、安裝、轉檔，再寫一支自己的批次轉檔工具。
     link: /zh-TW/guide/08_codebase
     linkText: 進入單元 08
+  - icon: 🎬
+    title: 09. 用 Remotion 做動畫影片
+    details: 安裝 Remotion 官方 skill，請 AI 做片頭、把 CSV 做成數據動畫，輸出數字精準的 MP4 影片。
+    link: /zh-TW/guide/09_remotion
+    linkText: 進入單元 09
+  - icon: 🐷
+    title: 10. 分組專題：聽聲辨位
+    details: 分組把幾支手機變成麥克風陣列，從一篇論文和一組線索出發，做出找得到「哪一欄的豬在咳嗽」的系統。
+    link: /zh-TW/guide/10_sound_localization
+    linkText: 進入單元 10
 ---
