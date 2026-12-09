@@ -23,10 +23,6 @@ __pycache__/
 *.out
 *.synctex.gz
 
-# 根目錄的 skill 副本（各單元資料夾內已各自附帶，避免打開外層時混淆）
-/.agents/
-/.claude/
-
 # 05 核銷憑證：真實憑證與帳務資料只放本機（公開版只用 example_deid/ 去識別化樣本）
 05-ai-workshop-voucher-ocr/SKM_*.pdf
 05-ai-workshop-voucher-ocr/record.xlsx
