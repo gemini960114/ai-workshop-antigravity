@@ -6,17 +6,28 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
-const REPO = 'https://github.com/gemini960114/ai-workshop-research'
+const REPO = 'https://github.com/gemini960114/ai-workshop-antigravity'
 
 const CHAPTERS = {
   '00-ai-workshop-openai': '00_cloud_vs_local',
   '01-ai-workshop-agy': '01_antigravity',
-  '02-ai-workshop-frontend-design': '02_frontend_design',
-  '03-ai-workshop-office-skills': '03_office_skills',
-  '04-ai-workshop-voucher-ocr': '04_voucher_ocr',
-  '05-ai-workshop-qiime2-analysis': '05_qiime2_analysis',
-  '06-ai-workshop-research-papers': '06_research_papers',
-  '06-ai-workshop-research-papers-answer': '06_research_papers_answer',
+  '02-ai-workshop-agy-commands': '02_agy_commands',
+  '03-ai-workshop-frontend-design': '03_frontend_design',
+  '04-ai-workshop-office-skills': '04_office_skills',
+  '05-ai-workshop-voucher-ocr': '05_voucher_ocr',
+  '06-ai-workshop-swarm-pages': '06_swarm_pages',
+  '07-ai-workshop-browser-forms': '07_browser_forms',
+  '08-ai-workshop-codebase': '08_codebase',
+}
+
+// Page names from before the units were renumbered (when Antigravity
+// Commands became Unit 02 and Frontend Design moved to Unit 03). Each
+// gets a stub page that redirects to the renumbered page, so links already
+// published elsewhere (YouTube descriptions, other guides) keep working.
+const MOVED = {
+  '02_frontend_design': '03_frontend_design',
+  '03_office_skills': '04_office_skills',
+  '04_voucher_ocr': '05_voucher_ocr',
 }
 
 mkdirSync(join(ROOT, 'docs', 'guide'), { recursive: true })
@@ -93,3 +104,18 @@ write('docs/guide', 'prompts', rewriteLinks(readFileSync(join(ROOT, 'tutorial.md
 
 write('docs/zh-TW/guide', 'overview', rewriteLinks(readFileSync(join(ROOT, 'README.zh-TW.md'), 'utf8'), (t) => fromRoot('overview', 'zh-TW', t)))
 write('docs/zh-TW/guide', 'prompts', rewriteLinks(readFileSync(join(ROOT, 'tutorial.zh-TW.md'), 'utf8'), (t) => fromRoot('prompts', 'zh-TW', t)))
+
+const redirect = (to, text) => `---
+search: false
+head:
+  - - meta
+    - http-equiv: refresh
+      content: 0; url=./${to}.html
+---
+
+${text}(./${to})
+`
+for (const [from, to] of Object.entries(MOVED)) {
+  write('docs/guide', from, redirect(to, 'This unit has been renumbered and moved: [go to the new page]'))
+  write('docs/zh-TW/guide', from, redirect(to, '本單元已重新編號，請前往[新頁面]'))
+}

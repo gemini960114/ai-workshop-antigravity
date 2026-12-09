@@ -4,7 +4,7 @@
 
 用 **Google Antigravity IDE** 搭配內建的 AI Agent，用中文對話完成安裝、建立網頁，最後做出一個能玩的小遊戲。不需要寫程式經驗，約 30 分鐘。
 
-> 📥 **本單元上課簡報**：[下載 01-antigravity.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/01-antigravity.pptx)（19 頁，含講者備註）
+> 📥 **本單元上課簡報**：[下載 01-antigravity.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.pptx)（19 頁，含講者備註）
 
 > 🎬 **本單元教學影片**：[單元 01｜Antigravity 入門](https://youtu.be/PQEkjWiNC5o)（YouTube）
 
@@ -71,7 +71,7 @@ AI Agent 只會在**你打開的資料夾**裡讀檔、寫檔，建議每個專�
 
 ### （選用）加裝其他 AI Agent：Claude Code、Codex
 
-單元 00、04、06 的示範會在同一個編輯器裡切換到 **Claude Code**，讓不同家的 AI 互相檢核。想照著做的話：
+單元 00、05 的示範會在同一個編輯器裡切換到 **Claude Code**，讓不同家的 AI 互相檢核。想照著做的話：
 
 1. 點左側的 **Extensions**（擴充功能），搜尋 **Claude Code**（或 **Codex**），按 **Install**。
 2. 選單「**檢視 → 外觀**」，把 **Secondary Activity Bar Position** 設成 **Default**。右側會出現每個 Agent 的圖示，點一下就能切換。
@@ -89,7 +89,7 @@ AI 要執行指令時會先詢問權限，請點 **Accept / Run**（這是正常
 | 工具 | 用途 | 類別 |
 | :--- | :--- | :---: |
 | **Git** | 記錄作品的每一個版本 | 必要 |
-| **GitHub CLI（gh）** | 登入 GitHub、建立 repo、保存作品（本課程用不到） | 選用 |
+| **GitHub CLI（gh）** | 登入 GitHub、建立 repo、發布作品（單元 06 用它把遊戲發布到 GitHub Pages） | 建議 |
 | **Node.js**（含 npm） | 執行網頁 App、安裝 Skill | 必要 |
 | **uv** | 執行 Python 程式 | 必要 |
 | **LibreOffice** | 處理 Word、Excel、簡報檔，把簡報轉成圖片讓 AI 檢查版面 | 建議 |
@@ -153,7 +153,7 @@ AI 會建立專案、安裝套件，再啟動**開發伺服器**。點開它給�
 > Windows 若跳出「防火牆」視窗，請按「**允許**」。網頁開著時，終端機裡的開發伺服器要保持執行；不玩了，對 AI 說「停止開發伺服器」即可。
 
 > [!TIP]
-> 先把這個遊戲留著。單元 02 會裝上 frontend-design skill，用幾乎一樣的 prompt 再做一次，可以比較兩者的差別。
+> 先把這個遊戲留著。單元 03 會裝上 frontend-design skill，用幾乎一樣的 prompt 再做一次，可以比較兩者的差別。
 
 想多玩一點，可以直接用一句話請 AI 修改，例如「牌面改成水果圖案」「加一個最佳紀錄」「改成 20 張牌」，改完重新整理網頁就看得到。
 
@@ -168,7 +168,7 @@ AI 會建立專案、安裝套件，再啟動**開發伺服器**。點開它給�
 
 ## 下一步
 
-單元 02 認識 skill，裝上 frontend-design skill，用幾乎一樣的 prompt 再做一次記憶翻牌，比較兩者的差別。
+單元 02 學 Antigravity 每天會用到的指令：`+` `@` `/` 三個符號、`/plan`、`/goal` 等斜線指令，以及內建的 skill。
 
 ---
 

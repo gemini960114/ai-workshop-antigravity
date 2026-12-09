@@ -4,7 +4,7 @@
 
 Take the exact same paper and the same three questions, and give them to **ChatGPT on the web (Cloud)** and **an AI IDE on your computer (Local)** to see how the two approaches differ. This unit serves as the opening demonstration for the entire workshop: see the end result first, and the following units will teach you how to build it step by step.
 
-> 📥 **Unit Slides**: [Download 00-cloud-vs-local.en.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/00-cloud-vs-local.en.pptx) (13 slides, with speaker notes; [Chinese version](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/00-cloud-vs-local.pptx))
+> 📥 **Unit Slides**: [Download 00-cloud-vs-local.en.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.en.pptx) (13 slides, with speaker notes; [Chinese version](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.pptx))
 
 > 🎬 **Tutorial Video**: [Unit 00 | Cloud vs. Local](https://youtu.be/sLCBtmZAz2c) (YouTube, 2 min 00 sec, English narration with English subtitles; [Chinese version](https://youtu.be/QkUmEnTtMl4))
 
@@ -89,7 +89,7 @@ Please revise the report according to your suggestions and save it under a new f
 - **Question 2**: A breakdown table of BioBasicsBench's five domains (Protein Methods: 25, Imaging & Flow Cytometry: 23, Quantification & Assays: 19, Nucleic Acid Methods: 17, Molecular Cloning: 16) and the input modalities given to AI (gels & blots, protocols & lab notes, tables & instrument exports, etc.).
 - **Question 3**: Practical safety guidelines for graduate students using AI to check experimental data.
 
-> 💡 Installation and usage of the `docx` skill are covered in Unit 03 (*Office Document Processing*).
+> 💡 Installation and usage of the `docx` skill are covered in Unit 04 (*Office Document Processing*).
 
 ---
 
@@ -113,7 +113,7 @@ Compare Section "2.2 Why AI Handles Laboratory Work" across both reports: in the
 | Files | Must manually upload PDFs and download reports | AI directly reads and writes files in your folder |
 | Output | Download manually, then open | `report.docx` appears directly in the same folder |
 | Verification | Single model | Switch to another model (Gemini) to cross-check |
-| Onboarding | Open a browser and start immediately | Requires installing the IDE and skills first (Units 01–03) |
+| Onboarding | Open a browser and start immediately | Requires installing the IDE and skills first (Units 01–04) |
 
 The local approach is like moving the AI Agent's brain into your laptop: it reads papers, writes reports, and cross-checks results right inside your project folder, becoming a true research partner.
 

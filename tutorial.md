@@ -2,10 +2,10 @@
 
 > 🌐 **Language**: English | [繁體中文](tutorial.zh-TW.md)
 
-Natural language prompts used across all seven units, arranged in workshop order so you can copy and paste them directly to your AI Agent.
+Natural language prompts used across all nine units, arranged in workshop order so you can copy and paste them directly to your AI Agent.
 See each unit's README for detailed instructions and expected results.
 
-> For every unit, use **Open Folder** to open that specific unit's folder—do not open the outer `ai-workshop-research` folder.
+> For every unit, use **Open Folder** to open that specific unit's folder—do not open the outer `ai-workshop-antigravity` folder.
 
 ---
 
@@ -94,9 +94,64 @@ Skip any that are already installed, tell me the reason if any fail, and finally
 
 ---
 
-## 02 Frontend Design
+## 02 Antigravity Commands & Built-in Skills
 
-Folder: `02-ai-workshop-frontend-design/`
+Folder: `02-ai-workshop-agy-commands/`
+
+**Step 1: Attach a File with `+`** (click `+` → Files and choose `example/lab_meeting_notes.md` first)
+
+```text
+Turn the attached meeting notes into a to-do list. If an item has no owner or due date, write "Not specified". Do not guess.
+```
+
+**Step 1: Mention Files with `@`**
+
+```text
+Following the rules in @example/summary_rules.md, check @example/lab_meeting_notes.md and list which to-do items are missing information the summary needs. Do not change any files.
+```
+
+**Step 2: `/plan` — See the Plan First** (reply "Looks good, go ahead" to approve)
+
+```text
+/plan I want to turn @example/lab_meeting_notes.md into a one-page HTML task board saved as output/board.html, with one card per to-do item and any missing information shown in red. Show me your plan first; do not create any files yet.
+```
+
+**Step 2: `/grill-me` — Let the AI Ask You Questions**
+
+```text
+/grill-me I want a simple page where my lab can see who is doing what this week, but I haven't decided what it should show. Ask me one question at a time.
+```
+
+**Step 2: `/goal` — Keep Going Until It's Done**
+
+```text
+/goal Following @example/summary_rules.md, write a weekly summary of @example/lab_meeting_notes.md and save it as output/weekly_summary.md.
+It is done only when: the three sections are in the required order, every to-do item has an owner and a due date or says "Not specified", and the summary is under 200 words. Check each condition yourself and list the results at the end.
+```
+
+**Step 3: List the Built-in Skills**
+
+```text
+Which Skills can you use right now? Split them into built-in skills and skills installed in this folder, with one line on what each is for.
+```
+
+**Step 3: Verify Skill Usage** (after trying one of the four built-in skills in the unit README)
+
+```text
+Which Skills did you use in this case?
+```
+
+**Step 4: Save a Rule with `/learn`** (then test it in a new conversation)
+
+```text
+/learn In this folder, whenever you summarize meeting notes, write "Not specified" for a missing owner or due date and never guess. Show me the rule before you save it.
+```
+
+---
+
+## 03 Frontend Design
+
+Folder: `03-ai-workshop-frontend-design/`
 Before starting, install the skill in the terminal and reopen the AI chat (see the unit README for commands).
 
 **Example 1: Brand Product Landing Page**
@@ -125,9 +180,9 @@ Which Skills did you use in this case?
 
 ---
 
-## 03 Office Document Processing
+## 04 Office Document Processing
 
-Folder: `03-ai-workshop-office-skills/`
+Folder: `04-ai-workshop-office-skills/`
 Before starting, install the `docx`, `pdf`, `pptx`, and `xlsx` skills in the terminal (see the unit README for commands). Complete the four examples in order—the output of each step is the input to the next.
 
 **Example 1 (xlsx): CSV → Excel**
@@ -168,9 +223,9 @@ Add page numbers at the bottom of every page and a light gray "Course Handout" (
 
 ---
 
-## 04 Voucher OCR to Excel: Build Your Own Skill
+## 05 Voucher OCR to Excel: Build Your Own Skill
 
-Folder: `04-ai-workshop-voucher-ocr/`
+Folder: `05-ai-workshop-voucher-ocr/`
 To experience Steps 1–5 from scratch, move `.claude/skills/voucher-to-excel` elsewhere first, or prepend "Do not use any skill yet" to each prompt.
 
 **Step 1: Let AI Understand the Task First**
@@ -242,137 +297,148 @@ I have extracted the invoice contents from SKM_650i25101515330_deid.pdf, SKM_650
 
 ---
 
-## 05 QIIME 2 Gut Microbiome Analysis (NCHC HPC)
+## 06 `/swarm` and GitHub Pages
 
-Location: Your own working directory on HPC, with `AGENTS.md` placed inside (renamed to `GEMINI.md` or `CLAUDE.md`).
-Project ID `MST109178` is for demonstration; replace it with your own project ID.
+Folder: a new empty folder `my-snake-game` outside the course folder
 
-**Step 1: Download Data**
+**Step 1: Build a Snake Game with `/swarm`** (open the empty `my-snake-game` folder outside the course folder first; if `/swarm` is not available, delete it and send the rest)
 
 ```text
-Download https://drive.usercontent.google.com/download?id=1JXGPT2bhLJvOnpTY9-oYBKxvZ45M0qPN&export=download&authuser=1 and extract it
+/swarm In this folder, build a "Snake" game with plain HTML, CSS, and JavaScript: no npm, no Vite, no external CDN. It must open by double-clicking index.html, so use regular <script> tags, not ES modules.
+Arrow keys or WASD steer the snake; eating food makes it longer and adds to the score; hitting a wall or itself ends the game. Show the score, the best score (saved in the browser), and a "Play Again" button.
+
+Split the work into named roles; each role may edit only its own files:
+1. @logic: only snake.js (movement, food, collisions, score; no drawing code). At the end of the file, also export the functions for Node so they can be tested.
+2. @ui: only index.html, style.css, and main.js (drawing on a canvas, keyboard and on-screen arrow buttons, score display).
+3. @verifier: only tests/snake.test.js. Read the other files without changing them, write tests with node:test, and run node --test tests/snake.test.js until every test passes.
+The coordinator only splits the work and checks the final result. When done, list the files and the test results.
 ```
 
-**Step 2: Check Project Account and Queue**
+**Step 2: Install GitHub CLI** (close and reopen Antigravity if `gh` was just installed)
 
 ```text
-Which projects can my account use? Should it be MST109178?
+Check whether git and GitHub CLI (gh) are installed on this computer. If gh is missing, install it (winget on Windows, Homebrew on macOS). Explain what each command does before running it, and finally show me the version of each tool.
 ```
 
+**Step 2: Sign In to GitHub**
+
 ```text
-Change it to MST109178. Also, is the ngscourse8g queue sufficient, or should we use ngs62g and increase the CPU count?
+Please sign me in to GitHub with GitHub CLI, without using a Personal Access Token:
+1. Run gh auth login --hostname github.com --git-protocol https --web in the background, show me the one-time code and the link, and wait until I finish signing in in the browser.
+2. Then run gh auth status to confirm, and run gh auth setup-git so that git push uses the same sign-in.
+3. Use gh api user to look up my GitHub ID and username, and set git's user.name and user.email to <ID>+<username>@users.noreply.github.com (do not guess them). Report the result.
 ```
 
-**Step 3: Submit Job and Report Progress Periodically**
+**Step 3: Publish to GitHub Pages** (on a shared computer, ask the AI to run `gh auth logout` when done)
 
 ```text
-Go ahead and submit it directly
+Please publish the Snake game in this folder as a public GitHub Pages site so I can share it with a link:
+1. Run gh auth status first; if I'm not signed in, stop and tell me.
+2. Initialize git and make the first commit.
+3. Create a public repository named my-snake-game with gh repo create and push to it (ask me to confirm the name first).
+4. Turn on GitHub Pages for the main branch (root folder) using gh api, then give me the URL https://<username>.github.io/my-snake-game/ and remind me that it takes 1–2 minutes to go live.
 ```
 
-```text
-Report the progress every five minutes
-```
-
-**Step 4: Generate Analysis Report**
+**Challenge (Optional): Extend Sky Glider** (download the ZIP of `gemini960114/antigravity-ide-guide` and open the whole `antigravity-ide-guide` folder first)
 
 ```text
-Please generate a PDF report for me with a dedicated section for each analysis and the corresponding figures included—you can handle the processing yourself—and wrap up with a summary and conclusion at the end.
+/swarm Based on the current architecture in @samples/swarm-sky-glider/, add three features to the Sky Glider game without any external packages. Keep the file ownership of the four roles strictly (the coordinator only splits the work and checks the result; it does not edit the game files):
+1. @world (only src/terrain_math.js and src/world.js): add a fourth sky theme, "Aurora", for night flying (stars and aurora bands), and provide the coordinates of updraft zones high in the sky, with particles that show where they are.
+2. @physics (only src/player.js): flying into an updraft zone gives extra lift and a slight sideways wind.
+3. @gameplay (only src/gameplay.js, src/main.js, and index.html): add a timed challenge with a top-3 best-time leaderboard saved in the browser; a run counts when all 8 crystals are collected and the glider lands safely.
+4. @verifier (only tests/world_math.test.mjs; read the other files without changing them): extend the tests to cover the four-theme cycle, the updraft zones, and the safe heights of the terrain and crystals. Report only after node --test tests/world_math.test.mjs passes.
 ```
 
 ---
 
-## 06 Research Paper Workflow
+## 07 Filling Web Forms with `/browser`
 
-Folder: `06-ai-workshop-research-papers/` (reference answer in `06-ai-workshop-research-papers-answer/`)
+Folder: `07-ai-workshop-browser-forms/` (first turn on remote debugging at `chrome://inspect/#remote-debugging` in Chrome 144 or later)
 
-**Step 1: Read the Research Brief**
+**Step 1: Connect the AI to Your Chrome** (click Allow in Chrome within 60 seconds)
 
 ```text
-Please read manuscript/00-research-brief.md, cross-check the numbers against data/tables/, and explain in plain language: what questions this paper aims to answer, what the answers are, what limitations exist, and what literature we need to search for.
+/browser Open https://www.selenium.dev/selenium/web/web-form.html and list the fields on this form (the name shown on the page and the field type). Don't fill anything in yet.
 ```
 
-**Step 2: Search Literature and Build the Library**
+**Step 2: Fill In the Practice Form** (the AI stops before Submit)
 
 ```text
-Please use the arxiv skill to search for relevant papers based on the search keywords in manuscript/00-research-brief.md, list the candidates for me to choose from, mark the most recommended ones with ★, and do not download them yet.
+/browser Open https://www.selenium.dev/selenium/web/web-form.html and fill in the form using @example/form_data.md:
+1. Fill in only the fields listed in the data file. If a field can't be filled, don't try to work around it; skip it and tell me why.
+2. Take a screenshot when you're done and stop before Submit. Do not click Submit.
+3. Make a table of every field: the value in the data file, the value actually on the page, and whether they match.
 ```
 
+**Step 2: Submit After You Check**
+
 ```text
-Please use the paper-library skill to ingest all the ★ recommended arXiv papers.
+I've checked it. Please click Submit and tell me what the result page shows.
 ```
 
-(You can also say "Ingest papers 1, 3, and 5"; if irrelevant papers are mixed in, ask AI to "search again using syntax like `abs:microbiome AND abs:longitudinal`".)
+**Step 3: Template for Your Own Work** (sign in yourself first; replace the parts in `<>`)
 
 ```text
-Please use the paper-library skill to register the 4 papers—Taur 2018 original clinical trial, QIIME 2, DADA2, and SILVA—by DOI.
+/browser I'm signed in to <system name> in Chrome, and the page is showing <form name>. Please fill in this form using @<data file>:
+1. First list every field on the page and the value you plan to enter, and wait for me to confirm before you start.
+2. Leave fields the data file doesn't cover empty and tell me about them; don't guess.
+3. When done, take a screenshot and stop before Submit. If there's a "Save draft" button, click that instead; never click Submit.
 ```
 
-**Step 3: Write Reading Notes and a Literature Matrix**
+**Optional: Book a Practice Flight**
 
 ```text
-Please read every paper in papers/ and write a note for each in library/notes/, including verbatim quotable passages and page numbers. For DOI-only papers without a PDF, read the abstract instead and mark the note as "Abstract Only".
+/browser Open https://blazedemo.com and make a practice booking using @example/booking_data.md:
+1. Choose the departure and destination cities, click Find Flights, and list every flight in a table (airline, flight number, price).
+2. Choose the cheapest flight, and on the purchase page fill in the passenger and payment details from the data file.
+3. Take a screenshot when you're done and stop before Purchase Flight. Do not click it. Also tell me: is the flight shown on the purchase page the same one you chose?
 ```
 
+---
+
+## 08 Using Someone Else's Code
+
+Folder: a new empty folder `codebase-practice` outside the course folder
+
+**Step 1: Download the Project and Understand It**
+
 ```text
-Based on the notes in library/notes/ and the study limitations in manuscript/00-research-brief.md, compile a literature comparison matrix showing what prior work did and what our analysis lacks, and save it as library/literature-matrix.md.
+Use git clone to download https://github.com/microsoft/markitdown into this folder. Don't install or run anything yet. Read the README and the folder structure, then explain in plain language:
+1. What this tool does and who it is for.
+2. Which folder holds the main code, and roughly what each part of it does.
+3. What installing it requires (Python version, optional packages), and what its license is.
 ```
 
-**Step 4: Write the Paper Section by Section** (review each section before moving to the next)
+**Step 2: Install It by Following the README**
 
 ```text
-Please use the arxiv-preprint skill to scaffold an English manuscript in manuscript/, with one file per section inside sections/.
+Install markitdown the way its README describes for installing from source: use uv to create a Python 3.12 virtual environment named .venv inside the markitdown folder, then use uv pip install to install packages/markitdown with the [all] option. Explain what each command does before running it, and when done run markitdown --version to confirm.
 ```
 
+**Step 3: Try It on the Test Files**
+
 ```text
-Referring to the research-paper-writing skill, write the Methods section in English.
+Use the markitdown command you just installed to convert test.pdf, test.docx, test.pptx, and test.xlsx from markitdown/packages/markitdown/tests/test_files/ into Markdown, saving them to output/ in this folder (not inside the markitdown folder). Then give me a table: roughly what each file contains, whether tables and headings survived, which format converted best, and which one lost something.
 ```
 
+**Step 4: Understand a Piece of the Code**
+
 ```text
-Please write the Results section—describe only the data without interpretation. Redraw the required figures from data/tables/.
+How does markitdown turn a PDF into text? Find the file that converts PDFs and explain in plain language: which packages it uses, how it handles tables, and what kind of PDF converts poorly (for example, scanned files). Read only; don't change anything. Include file names and line numbers in your explanation.
 ```
 
+**Step 5: Build Your Own Small Tool with It**
+
 ```text
-Please write the Introduction section.
+/plan Using markitdown's Python interface (from markitdown import MarkItDown), write batch_convert.py in this folder, not inside the markitdown folder:
+1. Convert every PDF, Word, PowerPoint, and Excel file in a given folder into a .md file with the same name, saved to output/.
+2. If a file fails to convert, note it and move on to the next one.
+3. At the end, print the lists of files that succeeded and failed.
+Show me the plan first and write it only after I agree. When it's written, run it with the .venv in the markitdown folder on markitdown/packages/markitdown/tests/test_files/.
 ```
 
-```text
-Please write the Discussion section based on the literature comparison matrix, including study limitations and Conclusions.
-```
+**Challenge (Optional): Run the Project's Own Tests**
 
 ```text
-Please write the structured Abstract.
-```
-
-```text
-Please propose 3 candidate titles and explain which one you recommend.
-```
-
-```text
-Adopt candidate title 1. Please fill in the final Declarations section, leaving Author Contributions, Conflicts of Interest, and Funding as placeholders for the authors to complete.
-```
-
-**Step 5: Verify Citations and Compile PDF**
-
-```text
-Please use the arxiv-preprint skill to check and compile the manuscript, and tell me the results.
-```
-
-If LaTeX is installed locally, you can also say:
-
-```text
-Please check for local LaTeX using which pdflatex first, then compile manuscript/main.tex directly with local pdflatex + bibtex to produce main.pdf. Fix any errors and recompile, then tell me how many pages the PDF has and whether there are any warnings.
-```
-
-```text
-Please verify every citation in the manuscript sentence by sentence to confirm whether the original source supports the claim, and cross-check every number in the manuscript against data/tables/. Summarize the results in manuscript/citation-check.md.
-```
-
-**When Adapting to Your Own Research Data**
-
-```text
-Based on the results in data/tables/, compile a research brief containing the research questions, answers, data sources for numbers, study limitations, and search keywords, and save it as manuscript/00-research-brief.md.
-```
-
-```text
-Cross-check this number against the raw file in data/tables/
+Following the markitdown project's own settings, run the tests that come with packages/markitdown, and tell me how many passed, failed, and were skipped. For any failures, only explain the cause; don't change any file in the project.
 ```

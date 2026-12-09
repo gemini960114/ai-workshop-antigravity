@@ -1,7 +1,7 @@
 {
-  "name": "ai-workshop-research",
+  "name": "ai-workshop-antigravity",
   "version": "1.0.0",
-  "description": "Do Research with AI Agents: From Literature Review & Paper Writing to Building Your Own Skills",
+  "description": "Do Research with AI Agents: From Your First Conversation to Building Your Own Skills",
   "scripts": {
     "docs:sync": "node scripts/sync-docs.mjs",
     "docs:dev": "npm run docs:sync && vitepress dev docs --host",

@@ -4,7 +4,7 @@
 
 同一篇論文、同樣三個問題，分別交給**雲端的 ChatGPT 網頁**和**地端的 AI 編輯器**，看看兩種做法差在哪裡。這個單元是整個工作坊的開場：先看效果，後面的單元再一步步教你怎麼做。
 
-> 📥 **本單元上課簡報**：[下載 00-cloud-vs-local.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/00-cloud-vs-local.pptx)（13 頁，含講者備註）
+> 📥 **本單元上課簡報**：[下載 00-cloud-vs-local.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.pptx)（13 頁，含講者備註）
 
 > 🎬 **本單元教學影片**：[單元 00｜雲端 vs 地端](https://youtu.be/QkUmEnTtMl4)（YouTube，1 分 57 秒，附繁體中文字幕）
 
@@ -89,7 +89,7 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 - **問題二**：BioBasicsBench 五大領域的題數表（蛋白質方法 25、影像與流式細胞術 23、定量與檢測 19、核酸方法 17、分子選殖 16），以及給 AI 看的資料類型（膠片與墨點、實驗流程與筆記、表格與儀器匯出檔…）。
 - **問題三**：研究生安全使用 AI 檢查實驗數據的建議。
 
-> 💡 docx skill 的安裝與用法在單元 03〈Office 文件處理〉。
+> 💡 docx skill 的安裝與用法在單元 04〈Office 文件處理〉。
 
 ---
 
@@ -113,7 +113,7 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 | 檔案 | 要上傳 PDF、下載報告 | AI 直接讀寫你資料夾裡的檔案 |
 | 產出 | 自己下載、再打開 | `report.docx` 就出現在同一個資料夾 |
 | 檢核 | 同一個模型 | 可以換另一個模型（Gemini）互相檢核 |
-| 上手 | 打開網頁就能用 | 要先安裝編輯器與 skill（單元 01–03） |
+| 上手 | 打開網頁就能用 | 要先安裝編輯器與 skill（單元 01–04） |
 
 地端的做法，就像把 AI Agent 的大腦搬進你的筆電：它就在你的資料夾裡讀論文、寫報告、互相檢核，成為和你一起做研究的夥伴。
 

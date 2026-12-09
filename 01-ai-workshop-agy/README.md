@@ -4,7 +4,7 @@
 
 Use **Google Antigravity IDE** with its built-in AI Agent to install tools, create a web page, and build a playable mini-game through natural language conversation. No programming experience is required, and it takes about 30 minutes.
 
-> 📥 **Unit Slides**: [Download 01-antigravity.en.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/01-antigravity.en.pptx) (19 slides, with speaker notes; [Chinese version](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/01-antigravity.pptx))
+> 📥 **Unit Slides**: [Download 01-antigravity.en.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.en.pptx) (19 slides, with speaker notes; [Chinese version](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.pptx))
 
 > 🎬 **Tutorial Video**: [Unit 01 | Getting Started with Antigravity](https://youtu.be/72oCyg8MDLg) (YouTube, 3 min 59 sec, English narration with English subtitles; [Chinese version on YouTube](https://youtu.be/PQEkjWiNC5o))
 
@@ -71,7 +71,7 @@ The AI Agent only reads and writes files **inside the folder you open**, so we r
 
 ### (Optional) Install Additional AI Agents: Claude Code, Codex
 
-Demos in Units 00, 04, and 06 switch to **Claude Code** inside the same IDE so that AI Agents from different providers can cross-check each other's work. If you want to follow along with that setup:
+Demos in Units 00 and 05 switch to **Claude Code** inside the same IDE so that AI Agents from different providers can cross-check each other's work. If you want to follow along with that setup:
 
 1. Click **Extensions** on the left sidebar, search for **Claude Code** (or **Codex**), and click **Install**.
 2. Go to **"View → Appearance"** and set **Secondary Activity Bar Position** to **Default**. Icons for each Agent will appear on the far right, allowing you to switch with a single click.
@@ -89,7 +89,7 @@ Before running commands, the AI will ask for permission—click **Accept / Run**
 | Tool | Purpose | Category |
 | :--- | :--- | :---: |
 | **Git** | Track version history of your projects | Essential |
-| **GitHub CLI (gh)** | Sign in to GitHub, create repos, and publish work (not required for this workshop) | Optional |
+| **GitHub CLI (gh)** | Sign in to GitHub, create repos, and publish work (used in Unit 06 to publish a game to GitHub Pages) | Recommended |
 | **Node.js** (with npm) | Run web apps and install Skills | Essential |
 | **uv** | Run Python scripts and manage environments | Essential |
 | **LibreOffice** | Process Word, Excel, and PowerPoint files, and convert slides to images so AI can inspect layouts | Recommended |
@@ -153,7 +153,7 @@ The AI will scaffold the project, install packages, and start a **development se
 > On Windows, if a "Windows Defender Firewall" dialog pops up, click **"Allow"**. Keep the dev server running in the terminal while playing; when finished, simply tell the AI "Stop the dev server."
 
 > [!TIP]
-> Keep this game project around! In Unit 02, we will install the `frontend-design` skill and run nearly the exact same prompt again so you can compare the visual difference side by side.
+> Keep this game project around! In Unit 03, we will install the `frontend-design` skill and run nearly the exact same prompt again so you can compare the visual difference side by side.
 
 If you want to customize the game further, just ask the AI in one sentence—for example: "Change the card faces to fruit icons," "Add a best score record," or "Change it to 20 cards"—and refresh the browser to see the changes.
 
@@ -168,7 +168,7 @@ If you want to customize the game further, just ask the AI in one sentence—for
 
 ## Next Step
 
-In Unit 02, you will learn what a Skill is, install the `frontend-design` skill, and build the Memory Match game again with nearly the same prompt to compare the results.
+In Unit 02, you will learn the Antigravity commands you will use every day—the `+` `@` `/` symbols and slash commands such as `/plan` and `/goal`—and the skills built into Antigravity.
 
 ---
 

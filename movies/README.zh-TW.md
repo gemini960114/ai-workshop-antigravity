@@ -9,5 +9,5 @@
 | 02 | [02-frontend-design.mp4](02-frontend-design.mp4) | [zh-TW](02-frontend-design.zh-TW.srt) | 2:42 |
 | 03 | [03-office-skills.mp4](03-office-skills.mp4) | [zh-TW](03-office-skills.zh-TW.srt) | 3:09 |
 | 04 | [04-voucher-ocr.mp4](04-voucher-ocr.mp4) | [zh-TW](04-voucher-ocr.zh-TW.srt) | 4:26 |
-| 05 | [05-qiime2-analysis.mp4](05-qiime2-analysis.mp4) | [zh-TW](05-qiime2-analysis.zh-TW.srt) | 4:06 |
-| 06 | [06-research-papers.mp4](06-research-papers.mp4) | [zh-TW](06-research-papers.zh-TW.srt) | 6:37 |
+
+> ℹ️ 檔名用的是影片製作時的單元編號。單元 02（Antigravity 常用指令與內建 Skills）、06（`/swarm` 與 GitHub Pages）、07（用 `/browser` 填網頁表單）和 08（讀懂並使用別人的程式碼）是後來加入的，沒有影片，所以這裡的 02–04 對應現在的單元 03–05。

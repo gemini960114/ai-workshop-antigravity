@@ -2,20 +2,20 @@
 
 > 🌐 **語言**：[English](README.md) | 繁體中文
 
-**從文獻整理、論文撰寫，到建立自己的 Skill。**
+**從第一次對話，到建立自己的 Skill。**
 
-把 AI Agent 請進你的電腦和你的資料夾：用中文對話，請它讀論文、整理報告、在國網 HPC 上跑分析、找文獻寫成英文論文，最後把做對的流程存成自己的 Skill，下次一句話就能重複使用。
+把 AI Agent 請進你的電腦和你的資料夾：用中文對話，請它讀論文、做網頁、把資料整理成 Office 文件，最後把做對的流程存成自己的 Skill，下次一句話就能重複使用。
 
-> 📖 **線上課程網站**：<https://gemini960114.github.io/ai-workshop-research/zh-TW/>（含各單元簡報下載與教學影片）
+> 📖 **線上課程網站**：<https://gemini960114.github.io/ai-workshop-antigravity/zh-TW/>（含各單元簡報下載與教學影片）
 
 ## 下載課程
 
 ```bash
-git clone https://github.com/gemini960114/ai-workshop-research.git
+git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 ```
 
 > [!IMPORTANT]
-> **每個單元都要用 Antigravity 的 Open Folder 打開「該單元的資料夾」**，例如 `06-ai-workshop-research-papers`，**不要打開外層的 `ai-workshop-research`**。
+> **每個單元都要用 Antigravity 的 Open Folder 打開「該單元的資料夾」**，例如 `05-ai-workshop-voucher-ocr`，**不要打開外層的 `ai-workshop-antigravity`**。
 > AI Agent 只會讀取打開的那個資料夾裡的 skill 和設定，打開外層會找不到。
 
 ## 單元
@@ -24,16 +24,16 @@ git clone https://github.com/gemini960114/ai-workshop-research.git
 | --- | --- | --- |
 | [00 雲端 vs 地端](00-ai-workshop-openai/README.zh-TW.md) | 同一篇論文、同樣三個問題，交給 ChatGPT 網頁和地端 AI 編輯器，再換 Gemini 檢核 | 地端 AI Agent 能直接讀寫你的檔案、換模型互相檢核 |
 | [01 Antigravity 入門](01-ai-workshop-agy/README.zh-TW.md) | 安裝 Antigravity 與工具，做第一個網頁和記憶翻牌遊戲 | 跟 AI Agent 對話、請 AI 安裝工具 |
-| [02 前端設計](02-ai-workshop-frontend-design/README.zh-TW.md) | 安裝 frontend-design skill，做品牌網頁，再做一次記憶翻牌 | 什麼是 skill、怎麼安裝；比較有無 skill 的差別 |
-| [03 Office 文件處理](03-ai-workshop-office-skills/README.zh-TW.md) | CSV → Excel → 簡報、Word 報告 → PDF 講義 | 用 docx、pdf、pptx、xlsx skill 產出可用的文件 |
-| [04 核銷憑證登錄 Excel](04-ai-workshop-voucher-ocr/README.zh-TW.md) | 看懂掃描發票 PDF → 填進 Excel → 把做法存成 skill | **建立自己的 Skill**，一句話重複使用；換另一家 AI 互相覆核 |
-| [05 QIIME 2 腸道菌相分析](05-ai-workshop-qiime2-analysis/README.zh-TW.md) | 在國網 HPC 上用中文請 AI 下載資料、派送作業、產出 9 頁分析報告 | 在 HPC 上用自然語言做分析；回到原始輸出檔核對數字 |
-| [06 研究論文處理](06-ai-workshop-research-papers/README.zh-TW.md) | 從分析結果出發：找文獻 → 做筆記 → 寫論文 → 核對引用 → 輸出 PDF | 用 4 個 skill 寫出有引用、追得到出處的英文論文 |
+| [02 Antigravity 常用指令與內建 Skills](02-ai-workshop-agy-commands/README.zh-TW.md) | `+` `@` `/` 三個符號、`/plan` `/grill-me` `/goal` `/learn`、Antigravity 內建的 skill | 讓 AI 先規劃、先發問、自己做到完的日常指令 |
+| [03 前端設計](03-ai-workshop-frontend-design/README.zh-TW.md) | 安裝 frontend-design skill，做品牌網頁，再做一次記憶翻牌 | 什麼是 skill、怎麼安裝；比較有無 skill 的差別 |
+| [04 Office 文件處理](04-ai-workshop-office-skills/README.zh-TW.md) | CSV → Excel → 簡報、Word 報告 → PDF 講義 | 用 docx、pdf、pptx、xlsx skill 產出可用的文件 |
+| [05 核銷憑證登錄 Excel](05-ai-workshop-voucher-ocr/README.zh-TW.md) | 看懂掃描發票 PDF → 填進 Excel → 把做法存成 skill | **建立自己的 Skill**，一句話重複使用；換另一家 AI 互相覆核 |
+| [06 `/swarm` 與 GitHub Pages](06-ai-workshop-swarm-pages/README.zh-TW.md) | 派一組 AI 小幫手分工做貪食蛇，再用 `gh` 發布到 GitHub Pages | 讓 AI 小幫手各管各的檔案分工；把作品放上網 |
+| [07 用 `/browser` 填網頁表單](07-ai-workshop-browser-forms/README.zh-TW.md) | 讓 AI 打開 Chrome，照資料檔填練習表單並停在送出前；選做：模擬訂機票 | 讓 AI 安全地操作網頁：你登入、它填寫、你核對後送出 |
+| [08 讀懂並使用別人的程式碼](08-ai-workshop-codebase/README.zh-TW.md) | 下載 Microsoft 的 MarkItDown，看懂、安裝、轉檔，再寫一支批次轉檔工具 | 請 AI 帶你讀懂開源專案，變成自己的工具 |
 
-- **05 → 06 是一條研究流程**：05 的分析結果，就是 06 寫論文的材料；06 的資料夾已經附上 05 整理好的研究摘要卡和數字表格。
-- **06 有兩個資料夾**：[`06-ai-workshop-research-papers/`](06-ai-workshop-research-papers/README.zh-TW.md) 是乾淨的練習版；[`06-ai-workshop-research-papers-answer/`](06-ai-workshop-research-papers-answer/README.zh-TW.md) 是照手冊試跑一次的參考答案（12 頁英文論文、12 篇參考文獻）。
 
-> 📋 **提示詞速查表**：七個單元會用到的 prompt 都整理在 [`tutorial.zh-TW.md`](tutorial.zh-TW.md)，上課時照順序複製貼上即可。
+> 📋 **提示詞速查表**：九個單元會用到的 prompt 都整理在 [`tutorial.zh-TW.md`](tutorial.zh-TW.md)，上課時照順序複製貼上即可。
 
 ## 上課簡報與影片
 
@@ -41,24 +41,28 @@ git clone https://github.com/gemini960114/ai-workshop-research.git
 
 | 單元 | 簡報 | 影片 |
 | --- | --- | --- |
-| 00 | [00-cloud-vs-local.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/00-cloud-vs-local.pptx) | [YouTube](https://youtu.be/QkUmEnTtMl4) |
-| 01 | [01-antigravity.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/01-antigravity.pptx) | [YouTube](https://youtu.be/PQEkjWiNC5o) |
-| 02 | [02-frontend-design.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/02-frontend-design.pptx) | [YouTube](https://youtu.be/qVPdYf5CD2A) |
-| 03 | [03-office-skills.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/03-office-skills.pptx) | [YouTube](https://youtu.be/FwIpKAJ2-vk) |
-| 04 | [04-voucher-ocr.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/04-voucher-ocr.pptx) | [YouTube](https://youtu.be/XOs_Pf7QyjA) |
-| 05 | [05-qiime2-analysis.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/05-qiime2-analysis.pptx) | [YouTube](https://youtu.be/r1-ngUd3RKg) |
-| 06 | [06-research-papers.pptx](https://github.com/gemini960114/ai-workshop-research/raw/main/PPTX/06-research-papers.pptx) | [YouTube](https://youtu.be/fyyZEMmqQjY) |
+| 00 | [00-cloud-vs-local.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.pptx) | [YouTube](https://youtu.be/QkUmEnTtMl4) |
+| 01 | [01-antigravity.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.pptx) | [YouTube](https://youtu.be/PQEkjWiNC5o) |
+| 02 | — | — |
+| 03 | [02-frontend-design.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.pptx) | [YouTube](https://youtu.be/qVPdYf5CD2A) |
+| 04 | [03-office-skills.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.pptx) | [YouTube](https://youtu.be/FwIpKAJ2-vk) |
+| 05 | [04-voucher-ocr.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.pptx) | [YouTube](https://youtu.be/XOs_Pf7QyjA) |
+| 06 | — | — |
+| 07 | — | — |
+| 08 | — | — |
+
+單元 02、06、07、08 目前沒有簡報和影片，請照該單元的 README 操作。單元 03–05 的簡報和影片是在單元重新編號之前做的，所以檔名和畫面上的單元編號都少 1（例如單元 03 的簡報是 `02-frontend-design.pptx`，影片裡顯示「單元 02」）。
 
 
 ## 事前準備
 
 - 課堂電腦已經裝好 Antigravity 和需要的工具（Git、Node.js、uv、LibreOffice、ffmpeg）。在自己的電腦上使用時，可以照 01 的步驟安裝。
-- **05** 需要國網中心 HPC 帳號與計畫代號；課堂上會說明。
-- **06** 需要 LaTeX（例如 TinyTeX）或免費的 Overleaf 帳號，二選一。
+- **06** 需要一個免費的 GitHub 帳號。
+- **07** 需要 Google Chrome 144 以上。
 
 ## 注意事項
 
 - AI 每次產生的內容可能略有不同，和教材的範例結果不完全一樣是正常的。
-- **AI 寫的東西也會出錯。** 寫進報告或論文的數字，一律回到原始輸出檔確認（見 05、06）。
-- 06 產出的是寫作練習用的論文草稿，不能直接投稿；真的要投稿時，所有數字和引用都要由作者本人核對。
-- 04 的公開版只附去識別化的練習憑證；真實憑證與帳務資料不放在 GitHub。
+- **AI 寫的東西也會出錯。** AI 寫進報告或試算表的數字，一律回到原始檔案確認（見 05）。
+- 07 的 `/browser` 會操作你自己的 Chrome：練習前關掉不相關的分頁，練習完把遠端除錯關掉。
+- 05 的公開版只附去識別化的練習憑證；真實憑證與帳務資料不放在 GitHub。

@@ -2,10 +2,10 @@
 
 > 🌐 **語言**：[English](tutorial.md) | 繁體中文
 
-七個單元會用到的自然語言 prompt，照上課順序排好，直接複製貼給 AI Agent 即可。
+九個單元會用到的自然語言 prompt，照上課順序排好，直接複製貼給 AI Agent 即可。
 詳細說明與預期結果請看各單元的 README。
 
-> 每個單元都要用 **Open Folder** 打開「該單元的資料夾」，不要打開外層的 `ai-workshop-research`。
+> 每個單元都要用 **Open Folder** 打開「該單元的資料夾」，不要打開外層的 `ai-workshop-antigravity`。
 
 ---
 
@@ -94,9 +94,64 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 
 ---
 
-## 02 前端設計
+## 02 Antigravity 常用指令與內建 Skills
 
-資料夾：`02-ai-workshop-frontend-design/`
+資料夾：`02-ai-workshop-agy-commands/`
+
+**Step 1：用 `+` 附加檔案**（先點 `+` → Files，選 `example/lab_meeting_notes.zh-TW.md`）
+
+```text
+請把附上的會議紀錄整理成待辦清單。沒寫負責人或截止日的，直接標「未註明」，不要自己猜。
+```
+
+**Step 1：用 `@` 點名檔案**
+
+```text
+請依照 @example/summary_rules.zh-TW.md 的規則，檢查 @example/lab_meeting_notes.zh-TW.md 哪些待辦缺少摘要需要的資訊，條列出來就好，不要修改任何檔案。
+```
+
+**Step 2：`/plan` 先看計畫**（回覆「可以，開始做」才會動手）
+
+```text
+/plan 我想把 @example/lab_meeting_notes.zh-TW.md 做成一頁 HTML 任務看板，存成 output/board.html：每項待辦一張卡片，缺少的資訊用紅字標出。請先給我看計畫，還不要建立任何檔案。
+```
+
+**Step 2：`/grill-me` 讓 AI 一題一題問你**
+
+```text
+/grill-me 我想做一個簡單的網頁，讓實驗室成員看到這週誰在做什麼，但還沒想好要顯示哪些資訊。請一次問我一個問題。
+```
+
+**Step 2：`/goal` 寫清楚完成條件，讓 AI 做到完**
+
+```text
+/goal 請依照 @example/summary_rules.zh-TW.md，把 @example/lab_meeting_notes.zh-TW.md 寫成週報摘要，存成 output/weekly_summary.md。
+完成條件：三節依規定順序排列、每項待辦都有負責人和截止日或寫「未註明」、全文不超過 400 字。請逐條自行檢查，最後列出檢查結果。
+```
+
+**Step 3：列出內建 Skills**
+
+```text
+你現在可以使用哪些 Skills？請分成「內建」和「這個資料夾安裝的」兩類，每個用一句話說明用途。
+```
+
+**Step 3：確認有沒有用到 skill**（先試過單元 README 表格裡的任一個內建 skill）
+
+```text
+在這個 Case 你使用了哪些 Skills
+```
+
+**Step 4：用 `/learn` 存一條規則**（存好後開新對話驗收）
+
+```text
+/learn 在這個資料夾裡，整理會議紀錄時，缺少負責人或截止日一律寫「未註明」，不要猜。存檔前先讓我看規則內容。
+```
+
+---
+
+## 03 前端設計
+
+資料夾：`03-ai-workshop-frontend-design/`
 開始前先在終端機安裝 skill，裝好後重新開啟 AI 對話（指令見單元 README）。
 
 **範例 1：品牌產品頁**
@@ -125,9 +180,9 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 
 ---
 
-## 03 Office 文件處理
+## 04 Office 文件處理
 
-資料夾：`03-ai-workshop-office-skills/`
+資料夾：`04-ai-workshop-office-skills/`
 開始前先在終端機安裝 docx、pdf、pptx、xlsx 四個 skill（指令見單元 README）。四個範例要依序做，前一個的產出是下一個的輸入。
 
 **範例 1（xlsx）：CSV → Excel**
@@ -168,9 +223,9 @@ report.docx是 ai agent 根據 measuring-how-ai-agents-handle-wet-lab-science.pd
 
 ---
 
-## 04 核銷憑證登錄 Excel：建立自己的 Skill
+## 05 核銷憑證登錄 Excel：建立自己的 Skill
 
-資料夾：`04-ai-workshop-voucher-ocr/`
+資料夾：`05-ai-workshop-voucher-ocr/`
 想從頭體驗 Step 1–5，先把 `.claude/skills/voucher-to-excel` 移到別處，或在每句話前加「先不要使用任何 skill」。
 
 **Step 1：先讓 AI 看懂要做什麼**
@@ -242,137 +297,148 @@ Claude 負責審：
 
 ---
 
-## 05 QIIME 2 腸道菌相分析（國網 HPC）
+## 06 `/swarm` 與 GitHub Pages
 
-位置：HPC 上自己的工作資料夾，先放入 `AGENTS.md`（改名為 `GEMINI.md` 或 `CLAUDE.md`）。
-計畫代號 `MST109178` 是示範用的，請換成自己的計畫代號。
+資料夾：課程資料夾以外的新空資料夾 `my-snake-game`
 
-**Step 1：下載資料**
+**Step 1：用 `/swarm` 分工做貪食蛇**（先用 Open Folder 開啟課程資料夾以外的空資料夾 `my-snake-game`；找不到 `/swarm` 就刪掉它再送出）
 
 ```text
-下載 https://drive.usercontent.google.com/download?id=1JXGPT2bhLJvOnpTY9-oYBKxvZ45M0qPN&export=download&authuser=1 解壓縮
+/swarm 請在這個資料夾用純 HTML、CSS、JavaScript 做一個「貪食蛇」遊戲：不要用 npm、Vite 或外部 CDN，要能直接雙擊 index.html 開啟，所以請用一般的 <script> 標籤，不要用 ES modules。
+用方向鍵或 WASD 控制方向；吃到食物會變長並加分；撞牆或撞到自己就結束。畫面顯示分數、最高分（存在瀏覽器裡）和「再玩一次」按鈕，介面用繁體中文。
+
+請拆成幾個具名角色，每個角色只能改自己的檔案：
+1. @logic：只改 snake.js（移動、食物、碰撞、計分，不寫繪圖程式）。檔案最後也匯出給 Node 使用，方便測試。
+2. @ui：只改 index.html、style.css、main.js（canvas 繪圖、鍵盤與螢幕方向按鈕、分數顯示）。
+3. @verifier：只改 tests/snake.test.js。只讀不改其他檔案，用 node:test 寫測試，執行 node --test tests/snake.test.js 直到全部通過。
+協調者只負責分工和最後驗收。完成後列出檔案清單和測試結果。
 ```
 
-**Step 2：確認計畫帳號與佇列**
+**Step 2：安裝 GitHub CLI**（`gh` 剛裝好的話，完全關閉 Antigravity 再重開）
 
 ```text
-我的帳號可以使用哪些計畫？應該是 MST109178？
+請檢查這台電腦有沒有安裝 git 和 GitHub CLI（gh）。沒有 gh 就幫我安裝（Windows 用 winget、macOS 用 Homebrew），執行每個指令前先用白話說明用途，最後列出每個工具的版本。
 ```
 
+**Step 2：登入 GitHub**
+
 ```text
-改為 MST109178，然後 ngscourse8g 這個夠用嗎？還是要用 ngs62g，CPU 數量也增加？
+請用 GitHub CLI 幫我登入 GitHub，不要使用 Personal Access Token：
+1. 在背景執行 gh auth login --hostname github.com --git-protocol https --web，把一次性驗證碼和網址給我，等我在瀏覽器完成登入再繼續。
+2. 完成後執行 gh auth status 確認登入成功，再執行 gh auth setup-git，讓之後的 git push 共用這次登入。
+3. 用 gh api user 查出我的 GitHub ID 和帳號名稱，把 git 的 user.name 與 user.email 設成 <ID>+<帳號名稱>@users.noreply.github.com（不可自行猜測），最後回報設定結果。
 ```
 
-**Step 3：派送作業、定時回報**
+**Step 3：發布到 GitHub Pages**（公用電腦用完請 AI 執行 `gh auth logout` 登出）
 
 ```text
-直接派送就可以了
+請把這個資料夾裡的貪食蛇遊戲發布成公開的 GitHub Pages 網站，讓我能用網址分享：
+1. 先執行 gh auth status 確認已登入；沒登入就停下來提醒我。
+2. 初始化 git，建立第一次 commit。
+3. 用 gh repo create 建立名為 my-snake-game 的公開 repo 並推送（執行前先讓我確認名稱）。
+4. 用 gh api 開啟 main 分支根目錄的 GitHub Pages，完成後給我網址 https://<帳號>.github.io/my-snake-game/，並提醒我約 1–2 分鐘後生效。
 ```
 
-```text
-每五分回報一次進度
-```
-
-**Step 4：產出分析報告**
+**挑戰（選做）：擴充天際滑翔**（先下載 `gemini960114/antigravity-ide-guide` 的 ZIP，用 Open Folder 開啟整個 `antigravity-ide-guide` 資料夾）
 
 ```text
-幫我產出一份 PDF 報告，裡面請針對每一個分析進行分段報告，並加上相對應的分析圖檔，你可以自己處理，然後最後做總結、結論
+/swarm 請基於 @samples/swarm-sky-glider/ 目前的架構，在不引入任何外部套件的前提下為天際滑翔小遊戲加入 3 項新功能，並嚴格維持 4 角色檔案所有權邊界（@coordinator 只拆工與驗收，不直接改實作檔）：
+1. @world（只改 src/terrain_math.js 與 src/world.js）：新增第 4 種「極光（Aurora）」夜間天空主題（含星星與極光光帶漸層），並提供高空上升氣流區域座標與視覺粒子指示。
+2. @physics（只改 src/player.js）：實作高空「風切與上升氣流」物理效果，飛入氣流區時獲得額外垂直升力與微幅水平側風擾動。
+3. @gameplay（只改 src/gameplay.js、src/main.js、index.html）：加入單局「計時挑戰與 localStorage 最佳通關時間排行榜（前 3 名）」，收集滿 8 顆水晶並安全著陸即記錄成績。
+4. @verifier（只改 tests/world_math.test.mjs，唯讀審查其餘檔案）：擴充單元測試驗證 4 種天空主題循環、上升氣流區域界定與地形/水晶安全高度不退化，執行 node --test tests/world_math.test.mjs 全數通過後再回報。
 ```
 
 ---
 
-## 06 研究論文處理
+## 07 用 `/browser` 填網頁表單
 
-資料夾：`06-ai-workshop-research-papers/`（參考答案在 `06-ai-workshop-research-papers-answer/`）
+資料夾：`07-ai-workshop-browser-forms/`（先在 Chrome 144 以上的 `chrome://inspect/#remote-debugging` 開啟遠端除錯）
 
-**Step 1：讀研究摘要卡**
+**Step 1：讓 AI 連上你的 Chrome**（60 秒內在 Chrome 按 Allow）
 
 ```text
-請閱讀 manuscript/00-research-brief.md，並對照 data/tables/ 確認數字，用白話告訴我：這篇論文要回答什麼問題、答案是什麼、有哪些限制、要去找哪些文獻。
+/browser 請打開 https://www.selenium.dev/selenium/web/web-form.html ，列出這張表單有哪些欄位（畫面上的名稱和欄位類型），先不要填任何東西。
 ```
 
-**Step 2：找文獻，建立文獻庫**
+**Step 2：照資料檔填練習表單**（AI 會停在 Submit 前）
 
 ```text
-請用 arxiv skill，依照 manuscript/00-research-brief.md 的搜尋關鍵字找相關論文，列出候選清單給我挑選，並用 ★ 標出最推薦的幾篇，先不要下載。
+/browser 請打開 https://www.selenium.dev/selenium/web/web-form.html ，依照 @example/form_data.zh-TW.md 填寫表單：
+1. 只填資料檔有寫的欄位；填不進去的欄位不要想辦法硬改，跳過並告訴我原因。
+2. 填完後截圖，停在 Submit 前，不要按 Submit。
+3. 用表格列出每個欄位：資料檔的值、畫面上實際的值、是否一致。
 ```
 
+**Step 2：核對後送出**
+
 ```text
-請用 paper-library skill 收錄所有標註 ★ 推薦的 arXiv 論文。
+核對過了，請按 Submit，告訴我結果頁顯示什麼。
 ```
 
-（也可以說「收錄第 1、3、5 篇」；結果混進不相關的論文時，請 AI「改用 `abs:microbiome AND abs:longitudinal` 這種語法重新搜尋」。）
+**Step 3：套用到自己工作的範本**（先自己登入；把 `<>` 換成你的內容）
 
 ```text
-請用 paper-library skill，用 DOI 登錄 Taur 2018 原始試驗、QIIME 2、DADA2、SILVA 這 4 篇論文。
+/browser 我已經在 Chrome 登入 <系統名稱>，畫面停在 <表單名稱>。請依照 @<資料檔> 填寫這張表單：
+1. 先列出畫面上的所有欄位和你打算填的值，等我確認再開始填。
+2. 資料檔沒有的欄位留空並告訴我，不要自己猜。
+3. 填完後截圖，停在送出前；有「暫存」按鈕就按暫存，不要按送出。
 ```
 
-**Step 3：做筆記、文獻比較表**
+**選做：模擬訂機票**
 
 ```text
-請讀 papers/ 的每篇論文，在 library/notes/ 幫每篇寫一份筆記，要附上可以引用的原文和頁碼。只有 DOI、沒有 PDF 的論文，改讀摘要並在筆記標註「僅讀摘要」。
+/browser 請打開 https://blazedemo.com ，依照 @example/booking_data.zh-TW.md 模擬訂一張機票：
+1. 選好出發地和目的地，按 Find Flights，用表格列出所有航班（航空公司、航班編號、價格）。
+2. 選最便宜的航班，在購買頁填入資料檔的乘客和付款資料。
+3. 填完後截圖，停在 Purchase Flight 前，不要按。另外告訴我：購買頁上顯示的航班，和你選的是不是同一班？
 ```
 
+---
+
+## 08 讀懂並使用別人的程式碼
+
+資料夾：課程資料夾以外的新空資料夾 `codebase-practice`
+
+**Step 1：下載並看懂專案**
+
 ```text
-請根據 library/notes/ 的筆記和 manuscript/00-research-brief.md 的研究限制，整理一份文獻比較表：別人做了什麼、我們缺什麼，存成 library/literature-matrix.md。
+請用 git clone 把 https://github.com/microsoft/markitdown 下載到這個資料夾。先不要安裝或執行任何程式，讀完 README 和資料夾結構後，用白話告訴我：
+1. 這個工具能做什麼、適合誰用。
+2. 主要的程式碼在哪個資料夾，裡面各部分大概負責什麼。
+3. 安裝需要什麼（Python 版本、選用套件），授權是什麼。
 ```
 
-**Step 4：依序寫論文**（每寫完一節，先看過再寫下一節）
+**Step 2：照 README 安裝**
 
 ```text
-請用 arxiv-preprint skill 在 manuscript/ 建立英文論文架構，每一節一個檔案放在 sections/。
+請照 markitdown 的 README 裡「從原始碼安裝」的方式安裝：用 uv 在 markitdown 資料夾裡建立 Python 3.12 的虛擬環境 .venv，再用 uv pip install 安裝 packages/markitdown，並加上 [all] 選項。執行每個指令前先用白話說明用途；裝好後執行 markitdown --version 確認。
 ```
 
+**Step 3：拿測試檔試轉**
+
 ```text
-請參考 research-paper-writing skill，用英文寫 Methods。
+請用剛裝好的 markitdown 指令，把 markitdown/packages/markitdown/tests/test_files/ 裡的 test.pdf、test.docx、test.pptx、test.xlsx 各轉成 Markdown，存到這個資料夾的 output/（不要存進 markitdown 資料夾）。轉完用表格告訴我：每個檔案的內容大概是什麼、表格和標題有沒有保留、哪一種格式轉得最好、哪一種掉了東西。
 ```
 
+**Step 4：看懂一段程式**
+
 ```text
-請寫 Results，只描述數據，不要解釋。需要的圖請依 data/tables/ 重畫。
+markitdown 是怎麼把 PDF 轉成文字的？請找出負責轉換 PDF 的程式檔，用白話說明：用了哪些套件、表格怎麼處理、什麼樣的 PDF 會轉不好（例如掃描檔）。只讀不改，說明時附上檔名和行號。
 ```
 
+**Step 5：用它寫自己的小工具**
+
 ```text
-請寫 Introduction。
+/plan 請用 markitdown 的 Python 寫法（from markitdown import MarkItDown）寫一支 batch_convert.py，放在這個資料夾，不要放進 markitdown 資料夾：
+1. 把指定資料夾裡所有 PDF、Word、PowerPoint、Excel 檔轉成同名的 .md，存到 output/。
+2. 某個檔案轉換失敗就記下來，繼續轉下一個。
+3. 最後印出成功和失敗的檔案清單。
+先給我看計畫，我同意後再寫。寫完用 markitdown 資料夾裡的 .venv 執行，拿 markitdown/packages/markitdown/tests/test_files/ 實際跑一次。
 ```
 
-```text
-請依照文獻比較表寫 Discussion，包含研究限制和結論。
-```
+**挑戰（選做）：跑專案自己的測試**
 
 ```text
-請寫結構化摘要。
-```
-
-```text
-請提出 3 個候選標題，說明你推薦哪一個。
-```
-
-```text
-採用候選標題 1。請補上論文最後的聲明段落，作者貢獻、利益衝突、經費先留空，由作者填寫。
-```
-
-**Step 5：核對引用、輸出 PDF**
-
-```text
-請用 arxiv-preprint skill 檢查並編譯論文，告訴我檢查結果。
-```
-
-本機有 LaTeX 時也可以：
-
-```text
-請先用 which pdflatex 確認本機的 LaTeX，再用本機的 pdflatex + bibtex 直接編譯 manuscript/main.tex 產出 main.pdf，有錯誤就修正後重新編譯，並告訴我 PDF 有幾頁、有沒有警告。
-```
-
-```text
-請逐句核對論文中的每一個引用，原文有沒有支持這句話；再把論文裡的每一個數字對回 data/tables/。整理成 manuscript/citation-check.md。
-```
-
-**換成自己的研究資料時**
-
-```text
-請根據 data/tables/ 的結果，整理一份研究摘要卡，包含問題、答案、數字來源、研究限制和搜尋關鍵字，存成 manuscript/00-research-brief.md。
-```
-
-```text
-把這個數字對回 data/tables/ 的原始檔
+請照 markitdown 專案的設定，執行 packages/markitdown 自己附的測試，告訴我通過、失敗、略過各幾個。失敗的只解釋原因，不要修改專案的任何檔案。
 ```

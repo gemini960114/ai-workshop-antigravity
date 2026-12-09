@@ -14,7 +14,5 @@
 | 03 (English) | [03-office-skills.en.mp4](03-office-skills.en.mp4) | [en](03-office-skills.en.srt) | 3:34 |
 | 04 | [04-voucher-ocr.mp4](04-voucher-ocr.mp4) | [zh-TW](04-voucher-ocr.zh-TW.srt) | 4:26 |
 | 04 (English) | [04-voucher-ocr.en.mp4](04-voucher-ocr.en.mp4) | [en](04-voucher-ocr.en.srt) | 4:45 |
-| 05 | [05-qiime2-analysis.mp4](05-qiime2-analysis.mp4) | [zh-TW](05-qiime2-analysis.zh-TW.srt) | 4:06 |
-| 05 (English) | [05-qiime2-analysis.en.mp4](05-qiime2-analysis.en.mp4) | [en](05-qiime2-analysis.en.srt) | 4:51 |
-| 06 | [06-research-papers.mp4](06-research-papers.mp4) | [zh-TW](06-research-papers.zh-TW.srt) | 6:37 |
-| 06 (English) | [06-research-papers.en.mp4](06-research-papers.en.mp4) | [en](06-research-papers.en.srt) | 6:57 |
+
+> ℹ️ File names use the unit numbers from when the videos were made. Units 02 (Antigravity Commands & Built-in Skills), 06 (`/swarm` and GitHub Pages), 07 (Filling Web Forms with `/browser`), and 08 (Using Someone Else's Code) were added later and have no video, so files 02–04 here belong to Units 03–05.
