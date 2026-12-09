@@ -1,7 +1,10 @@
 # 各組的專題程式、錄音和文件都只放在自己的電腦
 /*
 
-# 只保留教材
+# 只保留教材與範例音檔
 !/README.md
 !/README.zh-TW.md
 !.gitignore
+!/example/
+!/example/README.md
+!/example/pig_cough_*.wav

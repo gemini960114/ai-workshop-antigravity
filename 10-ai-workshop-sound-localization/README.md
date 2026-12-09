@@ -63,7 +63,7 @@ Respiratory disease is a common problem on pig farms, and coughing is one of its
 - One phone per person. Mixing iPhone and Android is fine. Phones need internet access and are best kept plugged in.
 - One laptop to run the server, show results, and run Antigravity.
 - A tape measure and masking tape. Phone stands or paper cups help keep phones upright.
-- A cough sound: test with human coughs first. You can record your own or use a public dataset from [References](#references). The locating method doesn't depend on whether a human or a pig is coughing.
+- A cough sound: [`example/`](example/) includes four 5-second real pig-barn cough clips (`pig_cough_01.wav`–`pig_cough_04.wav`, excerpted from aSwine; see [`example/README.md`](example/README.md)). You can also test with human coughs, record your own, or download a public dataset from [References](#references). The locating method doesn't depend on whether a human or a pig is coughing.
 
 **Suggested roles**:
 
@@ -310,7 +310,7 @@ The difference between the two clocks and the playback delays cancel out. This i
 - **Privacy**: Phone microphones also pick up classroom conversations. Record only the clips you need, don't upload them to outside services, and delete them after practice. Tell the people around you before you start listening.
 - **Tunnel URLs**: anyone who knows a Quick Tunnel URL can connect. Share it only with your team, and shut the tunnel down after class.
 - **Volume and hearing**: Don't play beeps at full volume or right next to anyone's ear. Very high pitches (above 15 kHz) are audible and grating to some people, so avoid them.
-- **Licenses**: ESC-50 is CC BY-NC 3.0 (no commercial use; credit required). If you borrow beep-locator code, keep its Apache-2.0 license notice.
+- **Licenses**: ESC-50 is CC BY-NC 3.0 and aSwine (the pig cough clips in [`example/`](example/)) is CC BY-NC 4.0 (no commercial use; credit required—see [`example/README.md`](example/README.md)). If you borrow beep-locator code, keep its Apache-2.0 license notice.
 - **This is a learning project**: leave judgments about real pigs' health to a veterinarian.
 
 ---
@@ -338,6 +338,7 @@ The difference between the two clocks and the playback delays cancel out. This i
 
 ### Sound Sources
 
+- [aSwine Audio Dataset](https://github.com/andremsouza/aswine): ~15 hours of real pig-barn audio recordings (16 kHz `.wav`) and annotations from the University of São Paulo (USP), including "TosseEspirro" (coughing/sneezing), CC BY-NC 4.0, available for direct download; [`example/`](example/) in this unit includes four 5-second excerpts for classroom testing.
 - [ESC-50](https://github.com/karolpiczak/ESC-50): 2,000 five-second environmental sound clips, including "Pig" (pig sounds) and "Coughing" (human coughs), CC BY-NC 3.0.
 - [AudioSet](https://research.google.com/audioset/): Google's sound categories, including "Cough", "Pig", and "Oink"; YAMNet was trained on it.
 - [Pig Cough Audio Recordings and Annotations (Zenodo)](https://doi.org/10.5281/zenodo.23767171): 100 annotated pig cough recordings, CC BY 4.0; you must sign in and request access to download the files.

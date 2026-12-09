@@ -63,7 +63,7 @@ AI 可以幫你寫程式，但它不知道教室裡的聲音是從哪裡來的�
 - 每人一支手機，iPhone 和 Android 混用沒關係。手機要能上網，最好接著充電。
 - 一台筆電：跑伺服器、顯示結果，也用來操作 Antigravity。
 - 捲尺、紙膠帶；可以加上手機架或紙杯，讓手機立穩。
-- 咳嗽聲：先用人的咳嗽聲測試就好，可以自己錄，或用[參考資料](#參考資料)裡的公開資料集。定位方法和咳嗽的是人還是豬無關。
+- 咳嗽聲：[`example/`](example/) 已附 4 段 5 秒的真實豬場咳嗽音檔（`pig_cough_01.wav`–`pig_cough_04.wav`，節錄自 aSwine，見 [`example/README.md`](example/README.md)），也可以先用人的咳嗽聲測試、自己錄，或下載[參考資料](#參考資料)裡的公開資料集。定位方法和咳嗽的是人還是豬無關。
 
 **分工建議**：
 
@@ -310,7 +310,7 @@ A 先嗶、B 再嗶，兩支手機全程收音。每支手機只看自己的錄�
 - **隱私**：手機麥克風會收到教室裡的說話聲。只錄需要的片段，不上傳到外部服務，練習結束後刪除；開始收音前，先告訴周圍的人。
 - **連線網址**：Quick Tunnel 的網址只要知道就連得到，只給組員；下課後關掉。
 - **音量與聽力**：嗶聲不要開到最大，也不要對著耳朵播放。很高頻（15 kHz 以上）的聲音有些人聽得到，而且很刺耳，避免使用。
-- **授權**：ESC-50 是 CC BY-NC 3.0（不能商用、要標示出處）；借用 beep-locator 的程式要保留 Apache-2.0 授權聲明。
+- **授權**：ESC-50 是 CC BY-NC 3.0、aSwine（[`example/`](example/) 內的豬咳嗽音檔）是 CC BY-NC 4.0（皆不能商用、要標示出處，詳見 [`example/README.md`](example/README.md)）；借用 beep-locator 的程式要保留 Apache-2.0 授權聲明。
 - **這是學習專題**：豬隻的健康狀況，請交給獸醫判斷。
 
 ---
@@ -338,6 +338,7 @@ A 先嗶、B 再嗶，兩支手機全程收音。每支手機只看自己的錄�
 
 ### 聲音素材
 
+- [aSwine Audio Dataset](https://github.com/andremsouza/aswine)：巴西聖保羅大學（USP）約 15 小時的真實豬舍錄音（16 kHz `.wav`）與標註，包含「TosseEspirro」（咳嗽／打噴嚏），CC BY-NC 4.0，可直接下載；本單元的 [`example/`](example/) 已節錄其中 4 段 5 秒片段供課堂測試。
 - [ESC-50](https://github.com/karolpiczak/ESC-50)：2,000 段 5 秒的環境聲音，包含「Pig」（豬叫聲）和「Coughing」（人的咳嗽），CC BY-NC 3.0。
 - [AudioSet](https://research.google.com/audioset/)：Google 的聲音分類體系，有「Cough」、「Pig」、「Oink」等類別；YAMNet 就是用它訓練的。
 - [Pig Cough Audio Recordings and Annotations（Zenodo）](https://doi.org/10.5281/zenodo.23767171)：100 段豬咳嗽錄音和標註，CC BY 4.0；檔案需要登入申請才能下載。
