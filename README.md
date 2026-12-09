@@ -39,23 +39,23 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 
 ## Slides & Tutorial Videos
 
-Every unit except Units 02 and 06–10 has **English and Traditional Chinese versions** of its slide deck (with speaker notes) and its narrated tutorial video. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
+Units 00, 01 and 03–05 have **English and Traditional Chinese versions** of their slide decks (with speaker notes) and narrated tutorial videos. Units 02 and 06–10 have a Traditional Chinese slide deck (with speaker notes) but no English deck or video yet. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
 
 | Unit | Slides | Video |
 | --- | --- | --- |
 | 00 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.pptx) | [English](https://youtu.be/sLCBtmZAz2c) (2:00, English subtitles) · [中文](https://youtu.be/QkUmEnTtMl4) |
 | 01 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.pptx) | [English](https://youtu.be/72oCyg8MDLg) (3:59, English subtitles) · [中文](https://youtu.be/PQEkjWiNC5o) |
-| 02 | — | — |
+| 02 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-agy-commands.pptx) (Chinese only) | — |
 | 03 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.pptx) | [English](https://youtu.be/86bsVsh2tXw) (3:02, English subtitles) · [中文](https://youtu.be/qVPdYf5CD2A) |
 | 04 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.pptx) | [English](https://youtu.be/sOIg3osiPU4) (3:34, English subtitles) · [中文](https://youtu.be/FwIpKAJ2-vk) |
 | 05 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.pptx) | [English](https://youtu.be/Kq0HLK2kIQg) (4:45, English subtitles) · [中文](https://youtu.be/XOs_Pf7QyjA) |
-| 06 | — | — |
-| 07 | — | — |
-| 08 | — | — |
-| 09 | — | — |
-| 10 | — | — |
+| 06 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-swarm-pages.pptx) (Chinese only) | — |
+| 07 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-browser-forms.pptx) (Chinese only) | — |
+| 08 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-codebase.pptx) (Chinese only) | — |
+| 09 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-remotion.pptx) (Chinese only) | — |
+| 10 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/10-sound-localization.pptx) (Chinese only) | — |
 
-Units 02 and 06–10 have no slides or video yet; follow their READMEs. The slides and videos for Units 03–05 were made before the units were renumbered, so their file names and on-screen unit numbers are one lower (for example, Unit 03's deck is `02-frontend-design.pptx` and its video says "Unit 02").
+The decks for Units 02 and 06–10 are new, so their file names and on-screen unit numbers match the current numbering. The slides and videos for Units 03–05 were made before the units were renumbered, so their file names and on-screen unit numbers are one lower (for example, Unit 03's deck is `02-frontend-design.pptx` and its video says "Unit 02").
 
 English videos have English narration and English subtitles. Screen recordings and screenshots in them show the original Chinese demo, with English captions. Chinese videos have Traditional Chinese subtitles.
 

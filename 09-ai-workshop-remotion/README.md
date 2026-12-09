@@ -4,7 +4,9 @@
 
 Earlier units produced web pages, Excel workbooks, and slides. This unit goes one step further: you ask the AI to turn text and data into animated videos with **[Remotion](https://www.remotion.dev/)**. Remotion makes videos the way you build web pages. Every frame is drawn by code, so numbers are exact, text can be changed at any time, and a new data file gives you a new video.
 
-> 📝 This unit has no slides or video yet; follow this page step by step.
+> 📥 **Unit Slides**: [Download 09-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-remotion.pptx) (16 slides, with speaker notes; Chinese only, no English version yet)
+
+> 📝 This unit has no tutorial video yet; follow this page step by step.
 
 | Step | Content | Est. Time |
 | :--- | :--- | :---: |
@@ -23,6 +25,37 @@ Earlier units produced web pages, Excel workbooks, and slides. This unit goes on
 
 - **Node.js 20.19 or later** (or 22.13 or later). If you are not sure, ask the AI: "Tell me my node version. Remotion needs 20.19 or later." If it is too old, ask the AI to update it the same way as in Unit 01.
 - **Network and disk space**: each video project takes about 700 MB once installed. The packages are about 400 MB, and the first time you export a video Remotion also downloads a browser it uses for rendering, about 280 MB. Downloads are slow when the whole class does this at once, so classroom computers should create a project once in advance.
+
+### Tools You Need
+
+| Tool | What it does | When you need it |
+| :--- | :--- | :--- |
+| **Node.js 20.19 or later** (with npm) | Runs Remotion and installs skills | Required |
+| **Remotion packages** (`remotion`, `@remotion/cli`, and others) | Animation, preview, and export | **No need to install yourself**: in Step 2 the AI installs them with npm inside `video/` |
+| **Rendering browser** (Chrome Headless Shell) | Draws every frame | **No need to install yourself**: downloaded automatically the first time you export |
+| **ffmpeg** (with ffprobe) | Checks video length and size, joins videos, converts files | Recommended (Step 5). Remotion does not need it to export MP4 |
+| **Chinese font** (Noto Sans TC) | Chinese text on screen | Recommended if you use Chinese text. Otherwise ask the AI to load it with `@remotion/google-fonts` |
+| **LibreOffice** | Converts slides to PDF | Challenge A |
+| **Poppler** (`pdftoppm`) | Turns each PDF page into an image | Challenge A. If it will not install, the AI can use uv to install PyMuPDF instead |
+| **uv** | Runs Python programs, such as reading the speaker notes from slides | Challenge A |
+
+As in Unit 01, you do not need to look up how to install them. Just ask the AI.
+
+**Classroom computers** already have the tools; just check:
+
+```text
+Tell me the versions of node, npm, ffmpeg, ffprobe, LibreOffice (soffice), pdftoppm, and uv on this computer, and check whether the Noto Sans TC font is installed. Remotion needs Node.js 20.19 or later. List anything that is missing, but do not install anything yet.
+```
+
+**Your own computer**: ask the AI to install what is missing:
+
+```text
+In this unit I will make videos with Remotion. Please install the tools I am missing: ffmpeg, LibreOffice, Poppler (pdftoppm), and the Noto Sans TC font; if Node.js is older than 20.19, update it too. Skip anything already installed, explain each command in plain language before running it, tell me why anything fails, and list the version of each tool at the end.
+```
+
+- When the installs finish, **close Antigravity and open it again** so it can find the new tools.
+- You do not install the Remotion packages or the rendering browser here; they go into the project folder automatically when you make a project.
+- AI voice-over (optional in Challenge A) also needs an API key for a speech service and Python packages; this unit does not require it.
 
 > [!WARNING]
 > **Remotion does not use a typical free open-source license.** Individuals, companies of up to 3 people, and non-profit organizations can use it for free, and you can also try it for free while evaluating whether it fits (before using it commercially). Companies with 4 or more people need to buy a license, and government bodies, public-sector organizations, and educational institutions need written permission from Remotion first. Before using it at work, read the [license](https://www.remotion.dev/license) and the [license FAQ](https://www.remotion.dev/docs/license/faq). After installing the skill, you can also ask the AI: "Does my organization need to pay to use Remotion?"
@@ -156,6 +189,22 @@ Start a new conversation and try it:
 ```text
 Use csv-to-video to make a 20-second video from example/臺灣採購經理人指數(pmi及nmi).csv using only data from 2020 onward.
 ```
+
+---
+
+## Troubleshooting
+
+First paste the whole error message to the AI and ask it to explain the cause in plain language and fix it. Some common cases:
+
+| Problem | Ask the AI to |
+| :--- | :--- |
+| Chinese text shows as boxes | "Load Noto Sans TC with @remotion/google-fonts" |
+| Remotion Studio was closed | "Start Remotion Studio again" |
+| A warning that Remotion package versions do not match | "Set every remotion and @remotion/ package in video/ to the same version" |
+| `npx remotion` says Permission denied | "Run the same command with node node_modules/@remotion/cli/remotion-cli.js instead" |
+| The first export takes a long time | Normal: the first export downloads the rendering browser (about 280 MB) |
+| On Linux, `GLIBC_2.35 not found` when using video clips | "Turn the video clip into a sequence of images with ffmpeg first, then use them in Remotion" |
+| ffmpeg, soffice, or pdftoppm not found | Ask the AI to install them as in [Tools You Need](#tools-you-need), then restart Antigravity |
 
 ---
 

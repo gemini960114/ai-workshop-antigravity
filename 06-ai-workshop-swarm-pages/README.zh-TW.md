@@ -6,7 +6,9 @@
 
 > 📖 本單元取材自〈[Antigravity IDE 實戰導覽](https://gemini960114.github.io/antigravity-ide-guide/)〉；`/swarm` 和其他多代理模式的完整說明可以到那裡查。
 
-> 📝 本單元目前沒有簡報和影片，照這份手冊一步一步做即可。
+> 📥 **本單元上課簡報**：[下載 06-swarm-pages.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-swarm-pages.pptx)（12 頁，含講者備註）
+
+> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |

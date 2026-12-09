@@ -6,7 +6,9 @@
 
 > 📖 本單元取材自〈[Antigravity IDE 實戰導覽](https://gemini960114.github.io/antigravity-ide-guide/)〉的 `/browser` 一節。
 
-> 📝 本單元目前沒有簡報和影片，照這份手冊一步一步做即可。
+> 📥 **本單元上課簡報**：[下載 07-browser-forms.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-browser-forms.pptx)（14 頁，含講者備註）
+
+> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |

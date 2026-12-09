@@ -448,6 +448,12 @@ Following the markitdown project's own settings, run the tests that come with pa
 
 Folder: `09-ai-workshop-remotion/`
 
+**Before You Start: Check the Tools** (on your own computer, use the install prompt under "Tools You Need" in the README for anything missing)
+
+```text
+Tell me the versions of node, npm, ffmpeg, ffprobe, LibreOffice (soffice), pdftoppm, and uv on this computer, and check whether the Noto Sans TC font is installed. Remotion needs Node.js 20.19 or later. List anything that is missing, but do not install anything yet.
+```
+
 **Step 1: Install the Official Remotion Skill** (run in the terminal, then start a new AI Agent conversation)
 
 ```bash

@@ -6,7 +6,9 @@ Timesheets, travel requests, event sign-ups… a lot of work is just copying inf
 
 > 📖 This unit is based on the `/browser` section of the [Antigravity IDE guide](https://gemini960114.github.io/antigravity-ide-guide/) (in Traditional Chinese).
 
-> 📝 This unit has no slides or video yet; follow this page step by step.
+> 📥 **Unit Slides**: [Download 07-browser-forms.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-browser-forms.pptx) (14 slides, with speaker notes; Chinese only, no English version yet)
+
+> 📝 This unit has no tutorial video yet; follow this page step by step.
 
 | Step | Content | Est. Time |
 | :--- | :--- | :---: |

@@ -448,6 +448,12 @@ markitdown 是怎麼把 PDF 轉成文字的？請找出負責轉換 PDF 的程�
 
 資料夾：`09-ai-workshop-remotion/`
 
+**開始之前：確認工具**（自己的電腦缺工具時，改用 README〈需要的工具〉的安裝 prompt）
+
+```text
+請告訴我這台電腦上 node、npm、ffmpeg、ffprobe、LibreOffice（soffice）、pdftoppm 和 uv 的版本，也確認有沒有安裝 Noto Sans TC 中文字型。Remotion 需要 Node.js 20.19 以上。找不到的請列出來，先不要安裝。
+```
+
 **Step 1：安裝 Remotion 官方 skill**（在終端機執行，裝好後重新開啟 AI Agent 的對話）
 
 ```bash

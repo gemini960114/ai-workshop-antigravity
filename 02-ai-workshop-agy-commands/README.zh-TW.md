@@ -6,7 +6,9 @@
 
 > 📖 本單元從〈[Antigravity IDE 實戰導覽](https://gemini960114.github.io/antigravity-ide-guide/)〉挑出最常用的部分；想看每個指令的完整說明，可以到那裡查。
 
-> 📝 本單元目前沒有簡報和影片，照這份手冊一步一步做即可。
+> 📥 **本單元上課簡報**：[下載 02-agy-commands.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-agy-commands.pptx)（16 頁，含講者備註）
+
+> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |

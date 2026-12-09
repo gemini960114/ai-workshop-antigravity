@@ -45,17 +45,17 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | --- | --- | --- |
 | 00 | [00-cloud-vs-local.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.pptx) | [YouTube](https://youtu.be/QkUmEnTtMl4) |
 | 01 | [01-antigravity.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.pptx) | [YouTube](https://youtu.be/PQEkjWiNC5o) |
-| 02 | — | — |
+| 02 | [02-agy-commands.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-agy-commands.pptx) | — |
 | 03 | [02-frontend-design.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.pptx) | [YouTube](https://youtu.be/qVPdYf5CD2A) |
 | 04 | [03-office-skills.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.pptx) | [YouTube](https://youtu.be/FwIpKAJ2-vk) |
 | 05 | [04-voucher-ocr.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.pptx) | [YouTube](https://youtu.be/XOs_Pf7QyjA) |
-| 06 | — | — |
-| 07 | — | — |
-| 08 | — | — |
-| 09 | — | — |
-| 10 | — | — |
+| 06 | [06-swarm-pages.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-swarm-pages.pptx) | — |
+| 07 | [07-browser-forms.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-browser-forms.pptx) | — |
+| 08 | [08-codebase.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-codebase.pptx) | — |
+| 09 | [09-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-remotion.pptx) | — |
+| 10 | [10-sound-localization.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/10-sound-localization.pptx) | — |
 
-單元 02、06–10 目前沒有簡報和影片，請照該單元的 README 操作。單元 03–05 的簡報和影片是在單元重新編號之前做的，所以檔名和畫面上的單元編號都少 1（例如單元 03 的簡報是 `02-frontend-design.pptx`，影片裡顯示「單元 02」）。
+單元 02、06–10 的簡報是新做的，檔名和投影片上的單元編號都和現在一致；這幾個單元目前還沒有影片。單元 03–05 的簡報和影片是在單元重新編號之前做的，所以檔名和畫面上的單元編號都少 1（例如單元 03 的簡報是 `02-frontend-design.pptx`，影片裡顯示「單元 02」）。
 
 
 ## 事前準備

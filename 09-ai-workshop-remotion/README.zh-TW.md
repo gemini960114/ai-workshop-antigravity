@@ -4,7 +4,9 @@
 
 前面的單元做出了網頁、Excel 和簡報。這個單元再往前一步：請 AI 用 **[Remotion](https://www.remotion.dev/)** 把文字和資料做成動畫影片。Remotion 用寫網頁的方式做影片，每一格畫面都是程式畫出來的，所以數字精準、文字隨時可以改，換一份資料就能做出一支新影片。
 
-> 📝 本單元目前沒有簡報和影片，照這份手冊一步一步做即可。
+> 📥 **本單元上課簡報**：[下載 09-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-remotion.pptx)（16 頁，含講者備註）
+
+> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |
@@ -23,6 +25,37 @@
 
 - **Node.js 20.19 以上**（或 22.13 以上）。不確定的話問 AI：「請告訴我 node 的版本，Remotion 需要 20.19 以上」。版本太舊時，請 AI 照單元 01 的方式更新。
 - **網路和硬碟空間**：每個影片專案裝好約 700 MB。安裝套件約 400 MB；第一次輸出影片時，還會下載一個算圖用的瀏覽器，約 280 MB。全班同時下載會很慢，課堂電腦最好事先建好一次專案。
+
+### 需要的工具
+
+| 工具 | 用途 | 什麼時候需要 |
+| :--- | :--- | :--- |
+| **Node.js 20.19 以上**（含 npm） | 執行 Remotion、安裝 skill | 必要 |
+| **Remotion 套件**（`remotion`、`@remotion/cli` 等） | 做動畫、開預覽、輸出影片 | **不用自己裝**：Step 2 建立專案時，AI 用 npm 裝在 `video/` 裡 |
+| **算圖用的瀏覽器**（Chrome Headless Shell） | 把每一格畫面畫出來 | **不用自己裝**：第一次輸出時自動下載 |
+| **ffmpeg**（含 ffprobe） | 查影片長度和大小、把幾支影片接起來、轉檔 | 建議（Step 5）。Remotion 輸出 MP4 不需要它 |
+| **中文字型**（Noto Sans TC） | 畫面上的中文 | 建議。沒有的話，請 AI 用 `@remotion/google-fonts` 載入 |
+| **LibreOffice** | 把簡報轉成 PDF | 挑戰 A |
+| **Poppler**（`pdftoppm`） | 把 PDF 每一頁轉成圖片 | 挑戰 A。裝不起來時，AI 可以改用 uv 安裝 PyMuPDF 轉圖 |
+| **uv** | 執行 Python 程式，例如讀出簡報的講者備註 | 挑戰 A |
+
+和單元 01 一樣，不用自己查安裝方法，直接請 AI 處理。
+
+**課堂電腦**：工具已經裝好，只要確認：
+
+```text
+請告訴我這台電腦上 node、npm、ffmpeg、ffprobe、LibreOffice（soffice）、pdftoppm 和 uv 的版本，也確認有沒有安裝 Noto Sans TC 中文字型。Remotion 需要 Node.js 20.19 以上。找不到的請列出來，先不要安裝。
+```
+
+**自己的電腦**：缺什麼就請 AI 補裝：
+
+```text
+這個單元要用 Remotion 做影片。請幫我安裝缺少的工具：ffmpeg、LibreOffice、Poppler（pdftoppm）和 Noto Sans TC 中文字型；Node.js 低於 20.19 的話也幫我更新。已經裝好的就跳過，執行每個指令前先用白話說明用途，有失敗的告訴我原因，最後列出每個工具的版本。
+```
+
+- 裝完請**關掉 Antigravity 再重新打開**，剛裝好的工具才找得到。
+- Remotion 套件和算圖用的瀏覽器不用在這裡裝，做專案時會自動裝進專案資料夾。
+- AI 配音（挑戰 A 的選做）另外需要語音服務的 API 金鑰和 Python 套件，本單元不要求。
 
 > [!WARNING]
 > **Remotion 不是一般的免費開源授權。** 個人、3 人以下的公司、非營利組織可以免費使用，評估是否適用（還沒用在商業用途）時也可以免費試用；4 人以上的公司要購買授權，政府機關、公部門和教育機構需要先取得 Remotion 的書面同意。回到工作上使用前，請先看[授權說明](https://www.remotion.dev/license)和[常見問題](https://www.remotion.dev/docs/license/faq)，也可以在裝好 skill 後問 AI：「我的單位使用 Remotion 需要付費嗎？」
@@ -156,6 +189,22 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 ```text
 請用 csv-to-video，把 example/臺灣採購經理人指數(pmi及nmi).csv 只取 2020 年以後的資料，做一支 20 秒的影片。
 ```
+
+---
+
+## 遇到問題怎麼辦
+
+先把錯誤訊息整段貼給 AI，請它用白話說明原因再修。幾個常見狀況：
+
+| 狀況 | 請 AI 這樣做 |
+| :--- | :--- |
+| 中文變成方框 | 「用 @remotion/google-fonts 載入 Noto Sans TC」 |
+| Remotion Studio 關掉了 | 「再啟動一次 Remotion Studio」 |
+| 出現 remotion 套件版本不一致的警告 | 「把 video/ 裡所有 remotion 和 @remotion/ 開頭的套件改成同一個版本」 |
+| `npx remotion` 出現 Permission denied | 「改用 node node_modules/@remotion/cli/remotion-cli.js 執行同一個指令」 |
+| 第一次輸出很久 | 正常：第一次要先下載算圖用的瀏覽器（約 280 MB） |
+| Linux 上放進影片片段時，出現 `GLIBC_2.35 not found` | 「先用 ffmpeg 把影片片段轉成一張張圖片，再放進 Remotion」 |
+| 找不到 ffmpeg、soffice 或 pdftoppm | 照〈[需要的工具](#需要的工具)〉請 AI 安裝，裝完重開 Antigravity |
 
 ---
 

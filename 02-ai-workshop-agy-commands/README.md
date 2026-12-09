@@ -6,7 +6,9 @@ Learn the handful of Antigravity commands you will use every day: three symbols 
 
 > 📖 This unit is a short selection from the [Antigravity IDE guide](https://gemini960114.github.io/antigravity-ide-guide/) (in Traditional Chinese), which explains every command in detail.
 
-> 📝 This unit has no slides or video yet; follow this page step by step.
+> 📥 **Unit Slides**: [Download 02-agy-commands.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-agy-commands.pptx) (16 slides, with speaker notes; Chinese only, no English version yet)
+
+> 📝 This unit has no tutorial video yet; follow this page step by step.
 
 | Step | Content | Est. Time |
 | :--- | :--- | :---: |

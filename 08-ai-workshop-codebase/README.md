@@ -6,7 +6,9 @@ GitHub is full of useful open-source tools, but their READMEs are usually writte
 
 The project is Microsoft's **[MarkItDown](https://github.com/microsoft/markitdown)**. It turns PDF, Word, PowerPoint, Excel, and other files into Markdown text that is easy to hand to an AI. It uses the MIT license, so you are free to use it.
 
-> 📝 This unit has no slides or video yet; follow this page step by step.
+> 📥 **Unit Slides**: [Download 08-codebase.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-codebase.pptx) (11 slides, with speaker notes; Chinese only, no English version yet)
+
+> 📝 This unit has no tutorial video yet; follow this page step by step.
 
 | Step | Content | Est. Time |
 | :--- | :--- | :---: |

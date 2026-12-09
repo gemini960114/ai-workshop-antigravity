@@ -6,7 +6,9 @@ GitHub 上有很多好用的開源工具，但 README 多半寫給工程師看�
 
 練習的專案是 Microsoft 的 **[MarkItDown](https://github.com/microsoft/markitdown)**：把 PDF、Word、PowerPoint、Excel 等檔案轉成 Markdown 純文字，方便交給 AI 閱讀。它採用 MIT 授權，可以自由使用。
 
-> 📝 本單元目前沒有簡報和影片，照這份手冊一步一步做即可。
+> 📥 **本單元上課簡報**：[下載 08-codebase.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-codebase.pptx)（11 頁，含講者備註）
+
+> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |

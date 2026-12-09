@@ -4,7 +4,9 @@
 
 Every earlier unit had steps and expected results. This one does not. Each team uses a few phones and one laptop to design and build a system that "hears where a sound came from": when it hears a cough, it says which pen the cough came from. This page gives you the scenario, a paper, clues, and cautions. Your team decides the method and how far to go.
 
-> 📝 This is an open-ended project with no slides, no video, and no single right answer. As a guide, half a day (about 3 hours) is enough for Levels 1–2, and a full day lets you try Levels 3–4.
+> 📥 **Unit Slides**: [Download 10-sound-localization.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/10-sound-localization.pptx) (15 slides, with speaker notes; Chinese only, no English version yet)
+
+> 📝 This is an open-ended project with no video and no single right answer. As a guide, half a day (about 3 hours) is enough for Levels 1–2, and a full day lets you try Levels 3–4.
 
 | Section | What it covers |
 | :--- | :--- |
