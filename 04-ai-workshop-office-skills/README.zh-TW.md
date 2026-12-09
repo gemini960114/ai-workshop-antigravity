@@ -53,7 +53,7 @@ Anthropic 官方 skill，讓 AI Agent 能可靠地讀取與產生 Office 文件�
 | 工具 | 用在哪裡 | 沒有會怎樣 |
 | --- | --- | --- |
 | uv、Node.js（課堂電腦已安裝） | 所有 skill 都靠它們執行程式；Python 由 uv 管理，AI 會自動在 `.venv` 安裝需要的套件 | 無法執行 |
-| [LibreOffice](https://www.libreoffice.org/download/download/)（課堂電腦已安裝） | 重算 Excel 公式、docx 轉 PDF、把簡報轉成圖片讓 AI Agent 自己檢查版面 | 範例 1 的公式沒有預先算好的值、範例 4 需改用 Word 轉檔、AI Agent 無法自己檢查版面 |
+| [LibreOffice](https://www.libreoffice.org/download/)（課堂電腦已安裝） | 重算 Excel 公式、docx 轉 PDF、把簡報轉成圖片讓 AI Agent 自己檢查版面 | 範例 1 的公式沒有預先算好的值、範例 4 需改用 Word 轉檔、AI Agent 無法自己檢查版面 |
 | Microsoft Office | 打開成果檢查；Windows 上沒有 LibreOffice 時，可以叫 Word 轉 PDF | 可用 LibreOffice 代替檢查，但動畫、轉場在 PowerPoint 最準 |
 
 安裝 LibreOffice 後，請確認 `soffice` 指令能在終端機執行（Windows 預設路徑 `C:\Program Files\LibreOffice\program`，必要時加到 PATH）。

@@ -61,7 +61,7 @@ GitHub 上有很多好用的開源工具，但 README 多半寫給工程師看�
 專案自己附了一批測試用的檔案，放在 `packages/markitdown/tests/test_files/`，拿來試用最方便。
 
 ```text
-請用剛裝好的 markitdown 指令，把 markitdown/packages/markitdown/tests/test_files/ 裡的 test.pdf、test.docx、test.pptx、test.xlsx 各轉成 Markdown，存到這個資料夾的 output/（不要存進 markitdown 資料夾）。轉完用表格告訴我：每個檔案的內容大概是什麼、表格和標題有沒有保留、哪一種格式轉得最好、哪一種掉了東西。
+請用剛裝好的 markitdown 指令，把 markitdown/packages/markitdown/tests/test_files/ 裡的 test.pdf、test.docx、test.pptx、test.xlsx 各轉成 Markdown，保留原副檔名存到這個資料夾的 output/（例如 test.pdf.md、test.docx.md，避免同名覆蓋，也不要存進 markitdown 資料夾）。轉完用表格告訴我：每個檔案的內容大概是什麼、表格和標題有沒有保留、哪一種格式轉得最好、哪一種掉了東西。
 ```
 
 - **預期行為**：`output/` 多出 4 個 `.md` 檔，AI 附上比較表。打開一兩個 `.md`，和原始檔對照看看。
@@ -86,7 +86,7 @@ markitdown 是怎麼把 PDF 轉成文字的？請找出負責轉換 PDF 的程�
 
 ```text
 /plan 請用 markitdown 的 Python 寫法（from markitdown import MarkItDown）寫一支 batch_convert.py，放在這個資料夾，不要放進 markitdown 資料夾：
-1. 把指定資料夾裡所有 PDF、Word、PowerPoint、Excel 檔轉成同名的 .md，存到 output/。
+1. 把指定資料夾裡所有 PDF、Word、PowerPoint、Excel 檔轉成 Markdown 存到 output/，檔名保留原副檔名（例如 test.pdf → test.pdf.md），避免主檔名相同時互相覆蓋。
 2. 某個檔案轉換失敗就記下來，繼續轉下一個。
 3. 最後印出成功和失敗的檔案清單。
 先給我看計畫，我同意後再寫。寫完用 markitdown 資料夾裡的 .venv 執行，拿 markitdown/packages/markitdown/tests/test_files/ 實際跑一次。

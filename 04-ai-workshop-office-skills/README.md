@@ -53,7 +53,7 @@ You don't need to mention these skills by name—they trigger automatically when
 | Tool | Where It's Used | What Happens Without It |
 | --- | --- | --- |
 | `uv`, `Node.js` (pre-installed on classroom PCs) | All skills rely on them to execute scripts; Python is managed by `uv` and packages are auto-installed in `.venv` | Cannot execute skill scripts |
-| [LibreOffice](https://www.libreoffice.org/download/download/) (pre-installed on classroom PCs) | Recalculate Excel formula caches, convert `docx` to PDF, and render slides to images so the AI Agent can visually inspect layouts | Example 1 formulas won't have cached values, Example 4 must use Word for PDF conversion, and AI cannot visually self-check slide layouts |
+| [LibreOffice](https://www.libreoffice.org/download/) (pre-installed on classroom PCs) | Recalculate Excel formula caches, convert `docx` to PDF, and render slides to images so the AI Agent can visually inspect layouts | Example 1 formulas won't have cached values, Example 4 must use Word for PDF conversion, and AI cannot visually self-check slide layouts |
 | Microsoft Office | Open output files for inspection; on Windows without LibreOffice, Word can convert `docx` to PDF | LibreOffice can be used for viewing instead, though animations and transitions are best checked in PowerPoint |
 
 After installing LibreOffice, verify that the `soffice` command works in your terminal (on Windows, default path is `C:\Program Files\LibreOffice\program`; add it to `PATH` if needed).

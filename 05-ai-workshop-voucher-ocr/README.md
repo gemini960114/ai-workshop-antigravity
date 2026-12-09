@@ -179,7 +179,6 @@ Just like having a colleague double-check your accounting sheet: let one AI Agen
 
 In Antigravity's Agent chat panel (with Gemini selected), enter:
 
-> First copy record.example.xlsx to record.xlsx<br>
 > Please recognize example_deid/SKM_650i25101515330_deid.pdf example_deid/SKM_650i25101515331_deid.pdf example_deid/SKM_650i25101515340_deid.pdf example_deid/SKM_650i25101515341_deid.pdf example_deid/SKM_650i25101515350_deid.pdf and fill them into record.xlsx
 
 Gemini locates the `voucher-to-excel` skill and processes all five files. Compare the output with the [Step 4 Answer Key](#step-4-fill-in-the-remaining-four-records): total `582,005`, with `…340` left blank and highlighted in yellow for the missing invoice number.
@@ -220,7 +219,7 @@ Claude renders each PDF to images, verifies every invoice number, amount, and ta
 | `record.xlsx` | Working copy created from the template during practice (not tracked on GitHub; delete to reset) |
 | [`example_deid/`](example_deid/) | 5 de-identified scanned voucher PDFs (fictional data) with matching `.json` ground-truth files |
 | [`.claude/skills/voucher-to-excel/`](.claude/skills/voucher-to-excel/) | Pre-built skill created during the demo (`SKILL.md` + `scripts/`) |
-| `tutorial.md` | Full transcript of the live demo video |
+| `tutorial.md` | Full transcript of the live demo video (real-data version with actual accounting info; classroom-only, not included on GitHub) |
 | [`AGENTS.md`](AGENTS.md) | Project rules for AI Agents (always use `uv` for Python) |
 
 ## Next Step

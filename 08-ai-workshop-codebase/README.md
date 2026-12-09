@@ -61,7 +61,7 @@ Install markitdown the way its README describes for installing from source: use 
 The project comes with a set of test files in `packages/markitdown/tests/test_files/`, which are the easiest way to try it out.
 
 ```text
-Use the markitdown command you just installed to convert test.pdf, test.docx, test.pptx, and test.xlsx from markitdown/packages/markitdown/tests/test_files/ into Markdown, saving them to output/ in this folder (not inside the markitdown folder). Then give me a table: roughly what each file contains, whether tables and headings survived, which format converted best, and which one lost something.
+Use the markitdown command you just installed to convert test.pdf, test.docx, test.pptx, and test.xlsx from markitdown/packages/markitdown/tests/test_files/ into Markdown, saving them to output/ in this folder while keeping the original extension in the filename (e.g. test.pdf.md, test.docx.md, so files with the same base name don't overwrite each other; do not save inside the markitdown folder). Then give me a table: roughly what each file contains, whether tables and headings survived, which format converted best, and which one lost something.
 ```
 
 - **Expected Behavior**: Four `.md` files appear in `output/`, and the AI adds a comparison table. Open one or two of the `.md` files and compare them with the originals.
@@ -86,7 +86,7 @@ Once you understand it, you can use its Python interface to put together a tool 
 
 ```text
 /plan Using markitdown's Python interface (from markitdown import MarkItDown), write batch_convert.py in this folder, not inside the markitdown folder:
-1. Convert every PDF, Word, PowerPoint, and Excel file in a given folder into a .md file with the same name, saved to output/.
+1. Convert every PDF, Word, PowerPoint, and Excel file in a given folder into Markdown in output/, keeping the original extension in the filename (e.g. test.pdf -> test.pdf.md) so files with the same base name don't overwrite each other.
 2. If a file fails to convert, note it and move on to the next one.
 3. At the end, print the lists of files that succeeded and failed.
 Show me the plan first and write it only after I agree. When it's written, run it with the .venv in the markitdown folder on markitdown/packages/markitdown/tests/test_files/.

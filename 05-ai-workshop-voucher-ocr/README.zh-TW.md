@@ -179,7 +179,6 @@ AI 會自動找到 `voucher-to-excel`，照說明書處理。其他說法：
 
 在 Antigravity 的 Agent 對話框（模型選 Gemini）輸入：
 
-> 先複製 record.example.xlsx 為 record.xlsx<br>
 > 幫我辨識 example_deid/SKM_650i25101515330_deid.pdf example_deid/SKM_650i25101515331_deid.pdf example_deid/SKM_650i25101515340_deid.pdf example_deid/SKM_650i25101515341_deid.pdf example_deid/SKM_650i25101515350_deid.pdf 填入 record.xlsx
 
 示範中，Gemini 自己找到前面做好的 `voucher-to-excel` skill，照裡面的規則處理。完成後可以對照 [Step 4 的正確答案](#step-4填入其餘四張)：合計 582,005 元，…340 收據沒有發票號碼，留空並標黃底。

@@ -285,7 +285,6 @@ The blue cells all look right to me—why were you uncertain about them?
 Gemini does the extraction:
 
 ```text
-First copy record.example.xlsx to record.xlsx
 Please recognize example_deid/SKM_650i25101515330_deid.pdf example_deid/SKM_650i25101515331_deid.pdf example_deid/SKM_650i25101515340_deid.pdf example_deid/SKM_650i25101515341_deid.pdf example_deid/SKM_650i25101515350_deid.pdf and fill them into record.xlsx
 ```
 
@@ -418,7 +417,7 @@ Install markitdown the way its README describes for installing from source: use 
 **Step 3: Try It on the Test Files**
 
 ```text
-Use the markitdown command you just installed to convert test.pdf, test.docx, test.pptx, and test.xlsx from markitdown/packages/markitdown/tests/test_files/ into Markdown, saving them to output/ in this folder (not inside the markitdown folder). Then give me a table: roughly what each file contains, whether tables and headings survived, which format converted best, and which one lost something.
+Use the markitdown command you just installed to convert test.pdf, test.docx, test.pptx, and test.xlsx from markitdown/packages/markitdown/tests/test_files/ into Markdown, saving them to output/ in this folder while keeping the original extension in the filename (e.g. test.pdf.md, test.docx.md, so files with the same base name don't overwrite each other; do not save inside the markitdown folder). Then give me a table: roughly what each file contains, whether tables and headings survived, which format converted best, and which one lost something.
 ```
 
 **Step 4: Understand a Piece of the Code**
@@ -431,7 +430,7 @@ How does markitdown turn a PDF into text? Find the file that converts PDFs and e
 
 ```text
 /plan Using markitdown's Python interface (from markitdown import MarkItDown), write batch_convert.py in this folder, not inside the markitdown folder:
-1. Convert every PDF, Word, PowerPoint, and Excel file in a given folder into a .md file with the same name, saved to output/.
+1. Convert every PDF, Word, PowerPoint, and Excel file in a given folder into Markdown in output/, keeping the original extension in the filename (e.g. test.pdf -> test.pdf.md) so files with the same base name don't overwrite each other.
 2. If a file fails to convert, note it and move on to the next one.
 3. At the end, print the lists of files that succeeded and failed.
 Show me the plan first and write it only after I agree. When it's written, run it with the .venv in the markitdown folder on markitdown/packages/markitdown/tests/test_files/.
