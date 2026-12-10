@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "pptx": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/pptx/SKILL.md",
+      "computedHash": "c9d95ca54b6b59220bdcd9e66206b38c7eeccd03e222b7136b91386cd86f9361"
+    }
+  }
+}

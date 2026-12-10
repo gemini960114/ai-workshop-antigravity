@@ -188,6 +188,33 @@ AI 會建立專案、安裝套件，再啟動**開發伺服器**。點開它給�
 已經裝好的就跳過，有失敗的告訴我原因，最後列出每個工具的版本。
 ```
 
+## 附錄：做旁白介紹影片需要的工具（選用）
+
+課程 repo 的根目錄附了一個 **`explainer-video` skill**，可以把簡報、PDF 或海報做成有 AI 配音、動畫和字幕的介紹影片。
+要使用它，請用 Antigravity 開啟**整個 repo 的根目錄**，不要開單元資料夾。開好後直接說「把這份簡報做成介紹影片」就可以。
+
+Step 4 已經裝好大部分工具（Node.js、uv、ffmpeg、LibreOffice），另外還需要：
+
+| 需要的東西 | 用途 | 怎麼準備 |
+| :--- | :--- | :--- |
+| **Gemini API key** | AI 配音，以及檢查有沒有念錯 | 到 [Google AI Studio](https://aistudio.google.com/apikey) 申請。把 repo 根目錄的 `.env.example` 複製一份改名成 `.env`，用編輯器填入 `GEMINI_API_KEY=你的金鑰`。`.env` 已經被 `.gitignore` 排除，不會上傳到 GitHub；`.env.example` 是給大家看的範本，不要填真的金鑰 |
+| **Poppler**（pdftoppm） | 把 PDF 每一頁轉成圖片 | 素材是 PDF 時才需要 |
+| **Noto Sans TC 中文字型** | 影片畫面上的中文字 | 畫面上有中文時才需要 |
+| Python 套件（google-genai、numpy 等） | 配音、切段、檢查音訊 | **不用自己裝**：skill 附的 `setup.sh` 會用 uv 自動建立環境 |
+| Remotion 套件 | 做動畫、輸出影片 | **不用自己裝**：每支影片專案會用 npm 自動安裝 |
+
+```text
+我要使用 explainer-video skill。請先執行它附的 setup.sh 檢查環境，
+缺少的工具幫我安裝（Poppler、Noto Sans TC 中文字型），已經裝好的就跳過，
+有失敗的告訴我原因，最後列出檢查結果。
+API key 我會自己填在 .env，請不要打開或印出 .env 的內容。
+```
+
+> [!NOTE]
+> - 每個套件的版本和安裝方式，見 skill 裡的 [DEPENDENCIES.md](../.claude/skills/explainer-video/DEPENDENCIES.md)。
+> - 這個 skill 的腳本是 bash 寫的。Windows 上要透過 Git 附帶的 Git Bash 執行，AI 會自己處理。
+> - Remotion 的授權規定請看[單元 08](../08-ai-workshop-remotion/README.zh-TW.md)。
+
 ---
 
 ## 名詞小辭典

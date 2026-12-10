@@ -1,8 +1,39 @@
 
 # 金鑰與環境
-apikey
+# 金鑰放在 .env（格式見 .env.example，只有範例檔可以 commit）；舊的一行式 apikey 檔也一樣排除。
+# 不加斜線：任何子目錄（單元資料夾、影片專案）裡的同名檔案也一併排除，絕不可 commit。
 .env
+.env.*
+!.env.example
+apikey
 *.key
+
+# 其他憑證與私鑰（Google OAuth、服務帳號等）
+*.pem
+credentials.json
+client_secret*.json
+token.json
+service-account*.json
+
+# 影片：一律不 commit（explainer-video / Remotion 輸出、原始素材都算）
+# 例外：movies/ 是課程正式影片，保留追蹤。
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.avi
+!movies/*.mp4
+# 影片專案的大型中間素材：原片 JPEG 序列、配音分段（可由 skill 腳本重新產生）
+**/public/seq/
+**/public/vo/
+
+# 個人設定：Claude Code 本機權限、編輯器、作業系統
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
 # Node / VitePress 網站建置
 node_modules

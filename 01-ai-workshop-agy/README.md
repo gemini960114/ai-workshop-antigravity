@@ -188,6 +188,34 @@ Please help me install pandoc, ripgrep, jq, and ImageMagick, and then install yt
 Skip any that are already installed, tell me the reason if any fail, and finally list the version of each tool.
 ```
 
+## Appendix: Tools for Narrated Explainer Videos (Optional)
+
+The root of this course repo includes an **`explainer-video` skill** that turns a slide deck, PDF or poster into an explainer
+video with AI voice-over, animation and subtitles. To use it, open the **repo root** in Antigravity (not a unit folder),
+then just say "make an explainer video from this deck".
+
+Step 4 already installed most of what it needs (Node.js, uv, ffmpeg, LibreOffice). You also need:
+
+| What | Purpose | How to get it |
+| :--- | :--- | :--- |
+| **Gemini API key** | AI voice-over and checking the narration for mistakes | Create one at [Google AI Studio](https://aistudio.google.com/apikey). Copy `.env.example` in the repo root to `.env` and fill in `GEMINI_API_KEY=your-key` in an editor. `.gitignore` already excludes `.env`, so it is never uploaded to GitHub; `.env.example` is the shared template — never put a real key in it |
+| **Poppler** (pdftoppm) | Turn each PDF page into an image | Only for PDF sources |
+| **Noto Sans TC font** | Chinese text on screen | Only if the video shows Chinese text |
+| Python packages (google-genai, numpy, …) | Voice-over, splitting, audio checks | **No need to install yourself**: the skill's `setup.sh` builds the environment with uv |
+| Remotion packages | Animation and rendering | **No need to install yourself**: npm installs them in each video project |
+
+```text
+I want to use the explainer-video skill. Please run its setup.sh to check the environment,
+install whatever is missing (Poppler, Noto Sans TC font), skip anything already installed,
+tell me the reason if anything fails, and show me the results.
+I will put the API key in .env myself; please do not open or print the contents of .env.
+```
+
+> [!NOTE]
+> - Versions and install commands for every package: [DEPENDENCIES.md](../.claude/skills/explainer-video/DEPENDENCIES.md) in the skill.
+> - The skill's scripts are written in bash. On Windows they run through Git Bash (bundled with Git); the AI handles this.
+> - For Remotion's license terms, see [Unit 08](../08-ai-workshop-remotion/README.md).
+
 ---
 
 ## Glossary
