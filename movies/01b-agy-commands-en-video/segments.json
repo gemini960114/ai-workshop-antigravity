@@ -1,0 +1,107 @@
+[
+ {
+  "id": "s1",
+  "name": "Opening",
+  "chapter": "Intro",
+  "text": "Does the AI start changing files before it understands what you want? Do you repeat the same instruction in every new conversation? This unit covers the Antigravity commands and built-in skills you'll use every day.",
+  "say": "Does the A I start changing files before it understands what you want? Do you repeat the same instruction in every new conversation? This unit covers the Antigravity commands and built-in skills you'll use every day."
+ },
+ {
+  "id": "s2",
+  "name": "Four steps",
+  "chapter": "Intro",
+  "text": "Four steps: the three symbols in the chat box, three everyday slash commands, built-in skills, and saving a rule with /learn. Use Open Folder to open this unit's 01b folder, not the outer course folder.",
+  "say": "Four steps: the three symbols in the chat box, three everyday slash commands, built-in skills, and saving a rule with slash learn. Use Open Folder to open this unit's zero one B folder, not the outer course folder."
+ },
+ {
+  "id": "s3",
+  "name": "Practice files",
+  "chapter": "Intro",
+  "text": "The practice files are in the example folder: notes from a lab meeting with four to-do items, one missing an owner and one missing a due date; and the lab's rules for a weekly summary. Can't find a command? Update Antigravity, or just describe what you want in plain words.",
+  "say": "The practice files are in the example folder: notes from a lab meeting with four to-do items, one missing an owner and one missing a due date; and the lab's rules for a weekly summary. Can't find a command? Update Antigravity, or just describe what you want in plain words."
+ },
+ {
+  "id": "s4",
+  "name": "Three symbols",
+  "chapter": "Three symbols",
+  "text": "Three symbols in the chat box. + attaches a file, image, or PDF from anywhere on your computer. @ mentions a file in the open folder, or an earlier conversation. And / at the very start of a message picks a command or a skill.",
+  "say": "Three symbols in the chat box. Plus attaches a file, image, or P D F from anywhere on your computer. The at sign mentions a file in the open folder, or an earlier conversation. And a slash at the very start of a message picks a command or a skill."
+ },
+ {
+  "id": "s5",
+  "name": "Attach with +",
+  "chapter": "Three symbols",
+  "text": "Try + first: click +, then Files, and pick the meeting notes. Ask for a to-do list, with \"Not specified\" for a missing owner or due date. Do not guess. The due date of item 2 and the owner of item 3 come back \"Not specified\".",
+  "say": "Try plus first: click plus, then Files, and pick the meeting notes. Ask for a to-do list, with \"Not specified\" for a missing owner or due date. Do not guess. The due date of item two and the owner of item three come back \"Not specified\"."
+ },
+ {
+  "id": "s6",
+  "name": "Mention with @",
+  "chapter": "Three symbols",
+  "text": "Next, try @: ask the AI to check the meeting notes against the summary rules, without changing any files. It names items 2 and 3. But @ only finds files in the folder you opened with Open Folder. For anything else, use +.",
+  "say": "Next, try the at sign: ask the A I to check the meeting notes against the summary rules, without changing any files. It names items two and three. But the at sign only finds files in the folder you opened with Open Folder. For anything else, use plus."
+ },
+ {
+  "id": "s7",
+  "name": "/plan",
+  "chapter": "Slash commands",
+  "text": "Slash commands go at the very start of the message; the rest is plain words. /plan makes the AI read the files and propose a plan, changing nothing until you approve. For example, plan an HTML task board from the meeting notes, then reply \"Looks good, go ahead\".",
+  "say": "Slash commands go at the very start of the message; the rest is plain words. Slash plan makes the A I read the files and propose a plan, changing nothing until you approve. For example, plan an H T M L task board from the meeting notes, then reply \"Looks good, go ahead\"."
+ },
+ {
+  "id": "s8",
+  "name": "/grill-me",
+  "chapter": "Slash commands",
+  "text": "Have an idea, but not the details? Use /grill-me. The AI interviews you one question at a time, each with a suggested answer. Short on time? Say \"Use your suggestions for the rest.\" Combined with /plan, it interviews you first, then gives you a plan to approve.",
+  "say": "Have an idea, but not the details? Use slash grill me. The A I interviews you one question at a time, each with a suggested answer. Short on time? Say \"Use your suggestions for the rest.\" Combined with slash plan, it interviews you first, then gives you a plan to approve."
+ },
+ {
+  "id": "s9",
+  "name": "/goal",
+  "chapter": "Slash commands",
+  "text": "/goal keeps the AI working until the task is done, checking its own result before it stops. So the key is to say what \"done\" means. For the weekly summary: three sections in order, every item with an owner and a due date or \"Not specified\", and under 200 words. The AI checks each one and fixes what fails.",
+  "say": "Slash goal keeps the A I working until the task is done, checking its own result before it stops. So the key is to say what \"done\" means. For the weekly summary: three sections in order, every item with an owner and a due date or \"Not specified\", and under two hundred words. The A I checks each one and fixes what fails."
+ },
+ {
+  "id": "s10",
+  "name": "Which one",
+  "chapter": "Slash commands",
+  "text": "Which one? If a mistake would be annoying to undo, use /plan. If the task isn't clear yet, /grill-me. If you can say what done means, /goal. And during a long task, /btw asks a quick side question without interrupting it. Questions only, not changes.",
+  "say": "Which one? If a mistake would be annoying to undo, use slash plan. If the task isn't clear yet, slash grill me. If you can say what done means, slash goal. And during a long task, slash B T W asks a quick side question without interrupting it. Questions only, not changes."
+ },
+ {
+  "id": "s11",
+  "name": "Built-in skills",
+  "chapter": "Built-in skills",
+  "text": "A Skill is an operating manual for the AI Agent. Antigravity has some built in: nothing to install, no need to name them. Describe the task, and the matching skill loads automatically. First, ask which Skills it can use, split into built-in ones and ones installed in this folder.",
+  "say": "A Skill is an operating manual for the A I Agent. Antigravity has some built in: nothing to install, no need to name them. Describe the task, and the matching skill loads automatically. First, ask which Skills it can use, split into built-in ones and ones installed in this folder."
+ },
+ {
+  "id": "s12",
+  "name": "Four built-in skills",
+  "chapter": "Built-in skills",
+  "text": "Four are worth knowing. antigravity-guide answers questions about Antigravity itself. document_deliverables makes Word, Excel, PowerPoint, or PDF files. agy-customizations explains how to write your own Rules and Skills. And conversations manages your past conversations. Try one, then ask: \"Which Skills did you use in this case?\"",
+  "say": "Four are worth knowing. Antigravity guide answers questions about Antigravity itself. Document deliverables makes Word, Excel, PowerPoint, or P D F files. A G Y customizations explains how to write your own Rules and Skills. And conversations manages your past conversations. Try one, then ask: \"Which Skills did you use in this case?\""
+ },
+ {
+  "id": "s13",
+  "name": "/learn",
+  "chapter": "/learn",
+  "text": "Tired of repeating yourself in every new conversation? /learn turns that instruction into a Rule. The AI shows the rule and where it goes, usually this folder's .agents/rules, and saves it only after you approve. Test it in a new conversation: it writes \"Not specified\" without being told.",
+  "say": "Tired of repeating yourself in every new conversation? Slash learn turns that instruction into a Rule. The A I shows the rule and where it goes, usually this folder's dot agents slash rules, and saves it only after you approve. Test it in a new conversation: it writes \"Not specified\" without being told."
+ },
+ {
+  "id": "s14",
+  "name": "Rule or Skill",
+  "chapter": "/learn",
+  "text": "So, Rule or Skill? One thing to always remember, like \"reply in English\" or \"never edit the data folder\", is a Rule: save it with /learn in one sentence. A multi-step procedure with its own rules and scripts belongs in a Skill. You'll build one in Unit 04.",
+  "say": "So, Rule or Skill? One thing to always remember, like \"reply in English\" or \"never edit the data folder\", is a Rule: save it with slash learn in one sentence. A multi-step procedure with its own rules and scripts belongs in a Skill. You'll build one in Unit four."
+ },
+ {
+  "id": "s15",
+  "name": "More commands and summary",
+  "chapter": "Summary",
+  "text": "Not covered here: /swarm comes in Unit 05, and /browser in Unit 06. Remember three things: + and @ decide what the AI looks at, slash commands decide how it works, and /learn makes it remember your rules. Next, in Unit 02, install your first skill.",
+  "say": "Not covered here: slash swarm comes in Unit five, and slash browser in Unit six. Remember three things: plus and the at sign decide what the A I looks at, slash commands decide how it works, and slash learn makes it remember your rules. Next, in Unit two, install your first skill."
+ }
+]

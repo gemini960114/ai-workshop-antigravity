@@ -1,0 +1,117 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "name": "Opening",
+   "chapter": "Opening",
+   "lead": 0.8,
+   "audio": 17.074,
+   "tail": 0.7
+  },
+  {
+   "id": "s2",
+   "name": "Five steps",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 20.459,
+   "tail": 0.7
+  },
+  {
+   "id": "s3",
+   "name": "Why code",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 23.428,
+   "tail": 0.7
+  },
+  {
+   "id": "s4",
+   "name": "Before you start",
+   "chapter": "Before You Start",
+   "lead": 0.5,
+   "audio": 21.155,
+   "tail": 0.7
+  },
+  {
+   "id": "s5",
+   "name": "License",
+   "chapter": "Before You Start",
+   "lead": 0.5,
+   "audio": 32.212,
+   "tail": 0.7
+  },
+  {
+   "id": "s6",
+   "name": "Step 1 skill",
+   "chapter": "Step 1–2",
+   "lead": 0.5,
+   "audio": 22.327,
+   "tail": 0.7
+  },
+  {
+   "id": "s7",
+   "name": "Step 2 project",
+   "chapter": "Step 1–2",
+   "lead": 0.5,
+   "audio": 18.351,
+   "tail": 0.7
+  },
+  {
+   "id": "s8",
+   "name": "Step 3 intro",
+   "chapter": "Step 3 Intro",
+   "lead": 0.5,
+   "audio": 18.136,
+   "tail": 0.7
+  },
+  {
+   "id": "s9",
+   "name": "Check and revise",
+   "chapter": "Step 3 Intro",
+   "lead": 0.5,
+   "audio": 17.833,
+   "tail": 0.7
+  },
+  {
+   "id": "s10",
+   "name": "Step 4 data",
+   "chapter": "Step 4 Data",
+   "lead": 0.5,
+   "audio": 23.549,
+   "tail": 0.7
+  },
+  {
+   "id": "s11",
+   "name": "Check the numbers",
+   "chapter": "Step 4 Data",
+   "lead": 0.5,
+   "audio": 20.473,
+   "tail": 0.7
+  },
+  {
+   "id": "s12",
+   "name": "Step 5 export",
+   "chapter": "Step 5 Export",
+   "lead": 0.5,
+   "audio": 19.923,
+   "tail": 0.7
+  },
+  {
+   "id": "s13",
+   "name": "Challenges",
+   "chapter": "Challenges",
+   "lead": 0.5,
+   "audio": 22.291,
+   "tail": 0.7
+  },
+  {
+   "id": "s14",
+   "name": "Summary",
+   "chapter": "Summary",
+   "lead": 0.5,
+   "audio": 20.841,
+   "tail": 4.0
+  }
+ ]
+}

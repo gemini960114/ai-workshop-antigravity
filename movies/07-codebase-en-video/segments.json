@@ -1,0 +1,100 @@
+[
+ {
+  "id": "s1",
+  "name": "Opening",
+  "chapter": "Opening",
+  "text": "GitHub is full of useful open-source tools, but their READMEs are usually written for programmers, and the installation steps can be long. In this unit, the AI helps you understand a real open-source project, install it, convert files with it, and finally build a small tool of your own.",
+  "say": "GitHub is full of useful open-source tools, but their read-mes are usually written for programmers, and the installation steps can be long. In this unit, the A I helps you understand a real open-source project, install it, convert files with it, and finally build a small tool of your own."
+ },
+ {
+  "id": "s2",
+  "name": "MarkItDown",
+  "chapter": "Opening",
+  "text": "The project is Microsoft's MarkItDown. It turns PDF, Word, PowerPoint, Excel, and other files into Markdown text that is easy to hand to an AI. It uses the MIT license, so you are free to use it.",
+  "say": "The project is Microsoft's Mark It Down. It turns P D F, Word, PowerPoint, Excel, and other files into Markdown text that is easy to hand to an A I. It uses the M I T license, so you are free to use it."
+ },
+ {
+  "id": "s3",
+  "name": "Five steps",
+  "chapter": "Opening",
+  "text": "There are five steps and a challenge: understand, install, try, read the code, and build a tool. The challenge is running the project's own tests. This unit does not work inside the course folder. Create an empty folder named codebase-practice in Documents, and open it with Open Folder.",
+  "say": "There are five steps and a challenge: understand, install, try, read the code, and build a tool. The challenge is running the project's own tests. This unit does not work inside the course folder. Create an empty folder named codebase practice in Documents, and open it with Open Folder."
+ },
+ {
+  "id": "s4",
+  "name": "Before you start",
+  "chapter": "Opening",
+  "text": "You need Git and uv from Unit 01; uv sets up Python by itself. Choose a project you can trust. Check three things: a clear license, recent maintenance, and plenty of users. Never run code from an unknown source.",
+  "say": "You need git and U V from Unit one; U V sets up Python by itself. Choose a project you can trust. Check three things: a clear license, recent maintenance, and plenty of users. Never run code from an unknown source."
+ },
+ {
+  "id": "s5",
+  "name": "Download and understand",
+  "chapter": "Step 1",
+  "text": "Step 1: download only. Don't install or run anything yet. Ask the AI to use git clone, read the README and the folder structure, and explain in plain language: what it does, where the main code is, what installing it requires, and what its license is.",
+  "say": "Step one: download only. Don't install or run anything yet. Ask the A I to use git clone, read the read-me and the folder structure, and explain in plain language: what it does, where the main code is, what installing it requires, and what its license is."
+ },
+ {
+  "id": "s6",
+  "name": "Project structure",
+  "chapter": "Step 1",
+  "text": "The AI tells you the main code is in the markitdown folder under packages, with one converter per format in converters. It needs Python 3.10 to 3.14. Ask about anything unclear, for example: what is Markdown, and why is it easier for an AI to read?",
+  "say": "The A I tells you the main code is in the Mark It Down folder under packages, with one converter per format in converters. It needs Python three point ten to three point fourteen. Ask about anything unclear, for example: what is Markdown, and why is it easier for an A I to read?"
+ },
+ {
+  "id": "s7",
+  "name": "Install from the README",
+  "chapter": "Step 2",
+  "text": "Step 2: install it from source, the way the README describes. The AI uses uv to create a Python 3.12 virtual environment, installs packages/markitdown with the all option, and then checks the version number.",
+  "say": "Step two: install it from source, the way the read-me describes. The A I uses U V to create a Python three point twelve virtual environment, installs the Mark It Down package with the all option, and then checks the version number."
+ },
+ {
+  "id": "s8",
+  "name": "Virtual environment",
+  "chapter": "Step 2",
+  "text": "Why a virtual environment? The packages are installed only inside this folder and don't affect other Python programs on your computer. To remove everything, just delete the folder. If installation fails, ask the AI to read the error, explain the cause in plain language, and fix it once you agree.",
+  "say": "Why a virtual environment? The packages are installed only inside this folder and don't affect other Python programs on your computer. To remove everything, just delete the folder. If installation fails, ask the A I to read the error, explain the cause in plain language, and fix it once you agree."
+ },
+ {
+  "id": "s9",
+  "name": "Try the test files",
+  "chapter": "Step 3",
+  "text": "Step 3: try it on the project's test files. Convert one PDF, Word, PowerPoint, and Excel file each, saving them to output with the original extension, so files with the same base name don't overwrite each other. Then compare them in a table: which format converted best, and which one lost something. You can also use the paper from Unit 00, or a PDF of your own.",
+  "say": "Step three: try it on the project's test files. Convert one P D F, Word, PowerPoint, and Excel file each, saving them to output with the original extension, so files with the same base name don't overwrite each other. Then compare them in a table: which format converted best, and which one lost something. You can also use the paper from Unit zero, or a P D F of your own."
+ },
+ {
+  "id": "s10",
+  "name": "Read some code",
+  "chapter": "Step 4",
+  "text": "Step 4: understand a piece of the code. How does markitdown turn a PDF into text? Read only, don't change anything, and include file names and line numbers. The AI finds _pdf_converter.py, which uses pdfminer.six and pdfplumber to extract text and tables.",
+  "say": "Step four: understand a piece of the code. How does Mark It Down turn a P D F into text? Read only, don't change anything, and include file names and line numbers. The A I finds the P D F converter file, which uses P D F miner dot six and P D F plumber to extract text and tables."
+ },
+ {
+  "id": "s11",
+  "name": "Scanned PDFs",
+  "chapter": "Step 4",
+  "text": "A scanned PDF contains only images, not text, so nothing comes out unless you run OCR, text recognition, first. That is why, for the scanned invoices in Unit 04, the AI read the images directly. Click the file names and line numbers the AI gives to jump straight to that code.",
+  "say": "A scanned P D F contains only images, not text, so nothing comes out unless you run O C R, text recognition, first. That is why, for the scanned invoices in Unit four, the A I read the images directly. Click the file names and line numbers the A I gives to jump straight to that code."
+ },
+ {
+  "id": "s12",
+  "name": "Build your own tool",
+  "chapter": "Step 5",
+  "text": "Step 5: build a small tool of your own. With /plan, ask the AI to write batch_convert.py: convert every Office file and PDF in a folder into Markdown; if a file fails, note it and move on; at the end, print the lists of files that succeeded and failed. See the plan first, agree, and then run it once on the test files.",
+  "say": "Step five: build a small tool of your own. With slash plan, ask the A I to write batch convert dot P Y: convert every Office file and P D F in a folder into Markdown; if a file fails, note it and move on; at the end, print the lists of files that succeeded and failed. See the plan first, agree, and then run it once on the test files."
+ },
+ {
+  "id": "s13",
+  "name": "Challenge: run the tests",
+  "chapter": "Challenge",
+  "text": "The optional challenge is to run the project's own tests. Ask the AI to follow the project's settings, and report how many passed, failed, and were skipped. For failures, it only explains the cause and changes no files. Some tests need a network connection or cloud services, so some may be skipped or fail. What matters is understanding why.",
+  "say": "The optional challenge is to run the project's own tests. Ask the A I to follow the project's settings, and report how many passed, failed, and were skipped. For failures, it only explains the cause and changes no files. Some tests need a network connection or cloud services, so some may be skipped or fail. What matters is understanding why."
+ },
+ {
+  "id": "s14",
+  "name": "What you learned",
+  "chapter": "Wrap-up",
+  "text": "To sum up: understand before you install, and never run code from an unknown source. A virtual environment keeps your computer tidy. And once you understand a tool, you can use its Python interface to build tools of your own. In Unit 08, the AI uses Remotion to turn text and data into animated videos.",
+  "say": "To sum up: understand before you install, and never run code from an unknown source. A virtual environment keeps your computer tidy. And once you understand a tool, you can use its Python interface to build tools of your own. In Unit eight, the A I uses Remotion to turn text and data into animated videos."
+ }
+]

@@ -1,0 +1,117 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "name": "Opening",
+   "chapter": "Opening",
+   "lead": 0.8,
+   "audio": 18.023,
+   "tail": 0.7
+  },
+  {
+   "id": "s2",
+   "name": "MarkItDown",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 13.643,
+   "tail": 0.7
+  },
+  {
+   "id": "s3",
+   "name": "Five steps",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 18.62,
+   "tail": 0.7
+  },
+  {
+   "id": "s4",
+   "name": "Before you start",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 14.18,
+   "tail": 0.7
+  },
+  {
+   "id": "s5",
+   "name": "Download and understand",
+   "chapter": "Step 1",
+   "lead": 0.5,
+   "audio": 16.479,
+   "tail": 0.7
+  },
+  {
+   "id": "s6",
+   "name": "Project structure",
+   "chapter": "Step 1",
+   "lead": 0.5,
+   "audio": 16.213,
+   "tail": 0.7
+  },
+  {
+   "id": "s7",
+   "name": "Install from the README",
+   "chapter": "Step 2",
+   "lead": 0.5,
+   "audio": 13.037,
+   "tail": 0.7
+  },
+  {
+   "id": "s8",
+   "name": "Virtual environment",
+   "chapter": "Step 2",
+   "lead": 0.5,
+   "audio": 17.89,
+   "tail": 0.7
+  },
+  {
+   "id": "s9",
+   "name": "Try the test files",
+   "chapter": "Step 3",
+   "lead": 0.5,
+   "audio": 22.093,
+   "tail": 0.7
+  },
+  {
+   "id": "s10",
+   "name": "Read some code",
+   "chapter": "Step 4",
+   "lead": 0.5,
+   "audio": 18.831,
+   "tail": 0.7
+  },
+  {
+   "id": "s11",
+   "name": "Scanned PDFs",
+   "chapter": "Step 4",
+   "lead": 0.5,
+   "audio": 17.018,
+   "tail": 0.7
+  },
+  {
+   "id": "s12",
+   "name": "Build your own tool",
+   "chapter": "Step 5",
+   "lead": 0.5,
+   "audio": 21.495,
+   "tail": 0.7
+  },
+  {
+   "id": "s13",
+   "name": "Challenge: run the tests",
+   "chapter": "Challenge",
+   "lead": 0.5,
+   "audio": 20.078,
+   "tail": 0.7
+  },
+  {
+   "id": "s14",
+   "name": "What you learned",
+   "chapter": "Wrap-up",
+   "lead": 0.5,
+   "audio": 20.935,
+   "tail": 4.0
+  }
+ ]
+}

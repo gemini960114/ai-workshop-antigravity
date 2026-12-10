@@ -1,0 +1,376 @@
+1
+00:00:00,800 --> 00:00:05,149
+Earlier units produced web pages,
+Excel workbooks, and slides.
+
+2
+00:00:05,149 --> 00:00:08,866
+Can the AI turn text and
+data into an animated video?
+
+3
+00:00:08,866 --> 00:00:13,495
+With Remotion, every frame is drawn
+by code, so numbers are exact,
+
+4
+00:00:13,495 --> 00:00:18,124
+text is easy to change,
+and a new data file gives you a new video.
+
+5
+00:00:19,067 --> 00:00:23,385
+Five steps today:
+install the official Remotion skill,
+
+6
+00:00:23,385 --> 00:00:28,342
+create a project and open the preview,
+make a 10-second intro,
+
+7
+00:00:28,342 --> 00:00:35,059
+turn a CSV file into a data animation, and
+export MP4, plus two optional challenges.
+
+8
+00:00:35,059 --> 00:00:39,776
+Use Open Folder to open the
+08-ai-workshop-remotion folder.
+
+9
+00:00:40,733 --> 00:00:44,594
+Some AI tools can generate a
+video straight from a sentence,
+
+10
+00:00:44,594 --> 00:00:47,360
+but the two approaches
+suit different jobs.
+
+11
+00:00:47,360 --> 00:00:51,285
+AI-generated video doesn't
+guarantee correct numbers or text,
+
+12
+00:00:51,285 --> 00:00:53,988
+and every change gives a different result.
+
+13
+00:00:53,988 --> 00:00:59,006
+With Remotion, the AI writes code that
+makes the video: data is shown exactly,
+
+14
+00:00:59,006 --> 00:01:00,937
+you change only what you want,
+
+15
+00:01:00,937 --> 00:01:04,411
+and the same template with
+new data makes a new video.
+
+16
+00:01:05,367 --> 00:01:10,408
+Before you start, you need Node.js
+20.19 or later, or 22.13 or later.
+
+17
+00:01:10,408 --> 00:01:12,745
+If you are not sure, ask the AI.
+
+18
+00:01:12,745 --> 00:01:15,083
+Each project takes about 700 MB,
+
+19
+00:01:15,083 --> 00:01:19,174
+and the first export also
+downloads a rendering browser,
+
+20
+00:01:19,174 --> 00:01:23,411
+so classroom computers should
+create a project in advance.
+
+21
+00:01:23,411 --> 00:01:24,434
+Missing tools?
+
+22
+00:01:24,434 --> 00:01:26,772
+Just ask the AI to install them.
+
+23
+00:01:27,733 --> 00:01:29,581
+Most important is the license:
+
+24
+00:01:29,581 --> 00:01:33,092
+Remotion does not use a typical
+free open-source license.
+
+25
+00:01:33,092 --> 00:01:35,618
+Individuals, companies of up to 3 people,
+
+26
+00:01:35,618 --> 00:01:38,636
+and non-profit organizations
+can use it for free,
+
+27
+00:01:38,636 --> 00:01:42,701
+and you can also try it for free
+while evaluating whether it fits.
+
+28
+00:01:42,701 --> 00:01:47,444
+Companies with 4 or more people need to
+buy a license, and government bodies,
+
+29
+00:01:47,444 --> 00:01:49,169
+public-sector organizations,
+
+30
+00:01:49,169 --> 00:01:53,666
+and educational institutions need
+written permission from Remotion first.
+
+31
+00:01:53,666 --> 00:01:57,177
+Before using it at work,
+read the license, or ask the AI:
+
+32
+00:01:57,177 --> 00:02:00,195
+Does my organization need
+to pay to use Remotion?
+
+33
+00:02:01,133 --> 00:02:03,557
+Step 1: in an Antigravity terminal,
+
+34
+00:02:03,557 --> 00:02:07,435
+run this command to install
+the official Remotion skill.
+
+35
+00:02:07,435 --> 00:02:13,045
+It teaches the AI to create projects, lay
+out text, animate, preview, and export.
+
+36
+00:02:13,045 --> 00:02:17,546
+Then start a new AI Agent conversation
+so the skill takes effect.
+
+37
+00:02:17,546 --> 00:02:19,832
+Its description is only one line,
+
+38
+00:02:19,832 --> 00:02:23,710
+so write Remotion in your
+prompt to help the AI load it.
+
+39
+00:02:24,667 --> 00:02:25,164
+Step 2:
+
+40
+00:02:25,164 --> 00:02:30,347
+ask the AI to use Remotion to create
+a blank project in the video folder,
+
+41
+00:02:30,347 --> 00:02:35,742
+with no Tailwind, and then start Remotion
+Studio, usually at localhost:3000.
+
+42
+00:02:35,742 --> 00:02:41,067
+Drag the timeline at the bottom to any
+frame; when the AI changes the code,
+
+43
+00:02:41,067 --> 00:02:43,268
+the picture updates right away.
+
+44
+00:02:44,233 --> 00:02:46,119
+Step 3 is a 10-second intro.
+
+45
+00:02:46,119 --> 00:02:48,476
+The prompt spells out three things:
+
+46
+00:02:48,476 --> 00:02:51,843
+a dark background with a
+slowly shifting gradient;
+
+47
+00:02:51,843 --> 00:02:56,558
+a title that appears one word at a time,
+with a subtitle at 3 seconds;
+
+48
+00:02:56,558 --> 00:02:59,049
+and a fade-out in the last 2 seconds.
+
+49
+00:02:59,049 --> 00:03:02,619
+It also asks for text that
+is clear and easy to read.
+
+50
+00:03:03,567 --> 00:03:08,805
+To check, drag the timeline to 0, 3,
+and 9 seconds and confirm the order.
+
+51
+00:03:08,805 --> 00:03:10,312
+Don't like something?
+
+52
+00:03:10,312 --> 00:03:15,694
+Just say so, for example: make the
+title a bit larger and slower to appear.
+
+53
+00:03:15,694 --> 00:03:21,650
+If Chinese titles show as boxes, ask the
+AI to load Noto Sans TC with Google Fonts.
+
+54
+00:03:22,600 --> 00:03:26,870
+Step 4 uses the monthly PMI
+and NMI data from Unit 03.
+
+55
+00:03:26,870 --> 00:03:32,879
+Compute the annual averages first,
+and confirm them before making the video.
+
+56
+00:03:32,879 --> 00:03:36,911
+Months where NMI is a dash
+count as missing, not 0,
+
+57
+00:03:36,911 --> 00:03:39,758
+and 2012 and 2026 are partial years.
+
+58
+00:03:39,758 --> 00:03:43,474
+The video draws two lines,
+a dashed line at 50,
+
+59
+00:03:43,474 --> 00:03:46,399
+and the highest and lowest PMI years.
+
+60
+00:03:47,333 --> 00:03:52,331
+Numbers in a video can be wrong too,
+so check them against the source data.
+
+61
+00:03:52,331 --> 00:03:54,796
+Compute two years' averages yourself.
+
+62
+00:03:54,796 --> 00:03:58,727
+The NMI line starts in 2014,
+and partial years are labeled.
+
+63
+00:03:58,727 --> 00:04:03,792
+Finally, ask the AI whether the numbers
+come from the CSV or are hard-coded.
+
+64
+00:04:03,792 --> 00:04:08,056
+Reading them from the data file
+lets a new CSV make a new video.
+
+65
+00:04:09,000 --> 00:04:14,079
+Step 5: export the intro and the data
+animation as MP4 files in output.
+
+66
+00:04:14,079 --> 00:04:17,584
+The first export downloads
+the rendering browser;
+
+67
+00:04:17,584 --> 00:04:20,947
+a 30-second video takes
+one to several minutes.
+
+68
+00:04:20,947 --> 00:04:25,310
+Check that the length, text,
+and animation match the preview.
+
+69
+00:04:25,310 --> 00:04:29,173
+To join them into one video,
+ask the AI to use ffmpeg.
+
+70
+00:04:30,133 --> 00:04:31,913
+Two optional challenges.
+
+71
+00:04:31,913 --> 00:04:37,325
+Challenge A uses /plan to turn slides
+into a video: six seconds per page,
+
+72
+00:04:37,325 --> 00:04:39,920
+with the speaker notes as captions.
+
+73
+00:04:39,920 --> 00:04:43,999
+Click-to-appear animations are lost,
+which is expected.
+
+74
+00:04:43,999 --> 00:04:48,818
+Challenge B saves the CSV workflow
+as a skill named csv-to-video;
+
+75
+00:04:48,818 --> 00:04:52,674
+then try it with one sentence
+in a new conversation.
+
+76
+00:04:53,633 --> 00:04:58,027
+To sum up: code draws every frame,
+so new data makes a new video.
+
+77
+00:04:58,027 --> 00:05:01,474
+Studio previews instantly;
+just say what to change.
+
+78
+00:05:01,474 --> 00:05:06,342
+Check the numbers, and check Remotion's
+license before using it at work.
+
+79
+00:05:06,342 --> 00:05:11,885
+Next, Unit 09 is a team project: use a few
+phones to hear where a sound came from,
+
+80
+00:05:11,885 --> 00:05:14,724
+and find which pen the coughing pig is in.

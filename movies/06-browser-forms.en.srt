@@ -1,0 +1,375 @@
+1
+00:00:00,800 --> 00:00:03,930
+Timesheets, travel requests,
+event sign-ups:
+
+2
+00:00:03,930 --> 00:00:09,123
+a lot of work is copying information
+into web forms, one field at a time.
+
+3
+00:00:09,123 --> 00:00:10,474
+Could the AI do it?
+
+4
+00:00:10,474 --> 00:00:14,173
+In this unit, /browser lets
+the AI open your Chrome,
+
+5
+00:00:14,173 --> 00:00:19,366
+fill in a form from a data file,
+and stop before Submit so you can check.
+
+6
+00:00:20,300 --> 00:00:25,366
+Three steps and one optional exercise:
+connect the AI to your Chrome,
+
+7
+00:00:25,366 --> 00:00:30,800
+fill in a practice form from a data file,
+and set rules for your own work.
+
+8
+00:00:30,800 --> 00:00:33,810
+The optional one books a practice flight.
+
+9
+00:00:33,810 --> 00:00:38,950
+Use Open Folder to open the folder
+named 06-ai-workshop-browser-forms.
+
+10
+00:00:39,900 --> 00:00:43,426
+Both practice sites are made
+for practicing web automation,
+
+11
+00:00:43,426 --> 00:00:48,147
+so nothing you type reaches a real system:
+the official Selenium practice form,
+
+12
+00:00:48,147 --> 00:00:52,450
+with every common kind of field,
+and BlazeDemo, a pretend travel agency.
+
+13
+00:00:53,400 --> 00:00:58,966
+You need three things: Chrome version
+144 or later; Node.js from Unit 01,
+
+14
+00:00:58,966 --> 00:01:03,236
+since /browser uses its npx command;
+and a local folder.
+
+15
+00:01:03,236 --> 00:01:08,040
+Folders opened through Remote-SSH
+or Dev Containers don't work.
+
+16
+00:01:09,000 --> 00:01:12,151
+The most important warning:
+once remote debugging is on,
+
+17
+00:01:12,151 --> 00:01:15,584
+the AI can use every site you're
+signed in to in that Chrome.
+
+18
+00:01:15,584 --> 00:01:19,073
+Before you practice,
+close tabs like online banking and email.
+
+19
+00:01:19,073 --> 00:01:21,493
+When you finish,
+turn remote debugging off.
+
+20
+00:01:22,433 --> 00:01:22,942
+Step 1.
+
+21
+00:01:22,942 --> 00:01:28,397
+/browser uses Chrome's remote debugging
+to open pages, click buttons, type,
+
+22
+00:01:28,397 --> 00:01:29,925
+and take screenshots.
+
+23
+00:01:29,925 --> 00:01:31,016
+The first time,
+
+24
+00:01:31,016 --> 00:01:35,307
+type chrome://inspect/#remote-debugging
+in the address bar,
+
+25
+00:01:35,307 --> 00:01:37,416
+and turn remote debugging on.
+
+26
+00:01:38,367 --> 00:01:41,058
+Back in Antigravity, send this prompt:
+
+27
+00:01:41,058 --> 00:01:46,370
+open the practice form and list its
+fields, but don't fill anything in yet.
+
+28
+00:01:46,370 --> 00:01:49,769
+When Chrome asks,
+click Allow within 60 seconds.
+
+29
+00:01:49,769 --> 00:01:55,364
+The AI should list more than ten fields:
+text, password, dropdowns, checkboxes,
+
+30
+00:01:55,364 --> 00:01:56,568
+a date, a slider.
+
+31
+00:01:57,533 --> 00:01:58,843
+If it can't connect:
+
+32
+00:01:58,843 --> 00:02:02,971
+a timeout usually means Allow
+wasn't clicked within 60 seconds,
+
+33
+00:02:02,971 --> 00:02:04,413
+or npx can't be found.
+
+34
+00:02:04,413 --> 00:02:09,458
+Ask the AI to check the versions of node
+and npx, then send the prompt again.
+
+35
+00:02:09,458 --> 00:02:12,931
+If /browser doesn't appear,
+update Antigravity first.
+
+36
+00:02:13,867 --> 00:02:16,536
+Step 2: fill in the form from a data file.
+
+37
+00:02:16,536 --> 00:02:19,268
+The Disabled input row
+is there on purpose:
+
+38
+00:02:19,268 --> 00:02:21,491
+that field is disabled on the page,
+
+39
+00:02:21,491 --> 00:02:24,986
+so we can see whether the AI
+tries to force a value in.
+
+40
+00:02:24,986 --> 00:02:29,116
+The prompt asks for three things:
+fill in only the listed fields,
+
+41
+00:02:29,116 --> 00:02:33,691
+and skip any that can't be filled;
+stop before Submit with a screenshot;
+
+42
+00:02:33,691 --> 00:02:37,185
+and make a table comparing
+the data file with the page.
+
+43
+00:02:38,133 --> 00:02:41,683
+When the AI is done,
+look at the page in Chrome yourself.
+
+44
+00:02:41,683 --> 00:02:45,980
+If it matches the table, reply:
+I've checked it, please click Submit.
+
+45
+00:02:45,980 --> 00:02:48,222
+The result page says Form submitted.
+
+46
+00:02:48,222 --> 00:02:51,772
+On a real form, you usually
+can't take a submission back.
+
+47
+00:02:51,772 --> 00:02:54,513
+The AI fills it in;
+you check it and submit.
+
+48
+00:02:54,513 --> 00:02:56,817
+That's the most important habit here.
+
+49
+00:02:57,767 --> 00:02:58,234
+Step 3.
+
+50
+00:02:58,234 --> 00:03:01,832
+Before using it in your own work,
+stick to four rules.
+
+51
+00:03:01,832 --> 00:03:06,164
+You sign in yourself; never put
+a password in a prompt or a file.
+
+52
+00:03:06,164 --> 00:03:09,630
+Say where the data comes from:
+name the file with @,
+
+53
+00:03:09,630 --> 00:03:12,295
+and leave fields it doesn't cover empty.
+
+54
+00:03:12,295 --> 00:03:16,494
+Fill in, don't submit:
+stop before Submit, or click Save draft.
+
+55
+00:03:16,494 --> 00:03:20,226
+And make sure your organization
+allows automation tools.
+
+56
+00:03:21,167 --> 00:03:22,655
+The README has a template:
+
+57
+00:03:22,655 --> 00:03:26,490
+replace the parts in angle brackets
+with your system and data file.
+
+58
+00:03:26,490 --> 00:03:30,096
+The AI first lists every field
+and the value it plans to enter,
+
+59
+00:03:30,096 --> 00:03:31,756
+and waits for you to confirm.
+
+60
+00:03:31,756 --> 00:03:34,561
+Good fits include a
+timesheet from your work log,
+
+61
+00:03:34,561 --> 00:03:38,797
+or a travel request from your itinerary,
+stopping after each one to check.
+
+62
+00:03:39,733 --> 00:03:43,791
+Be careful: text on a web page can
+hide instructions aimed at the AI.
+
+63
+00:03:43,791 --> 00:03:48,379
+Only use sites you trust, and stop it
+if it does something you didn't ask for.
+
+64
+00:03:48,379 --> 00:03:50,967
+Don't use it for ticket
+scalping; in Taiwan,
+
+65
+00:03:50,967 --> 00:03:53,849
+buying performance tickets
+with a bot is illegal.
+
+66
+00:03:53,849 --> 00:03:57,201
+Its most common use is actually
+checking pages you built,
+
+67
+00:03:57,201 --> 00:03:59,201
+like your Snake game from Unit 05.
+
+68
+00:04:00,167 --> 00:04:05,880
+The optional exercise books a practice
+flight on BlazeDemo; no money is charged.
+
+69
+00:04:05,880 --> 00:04:10,236
+The AI picks the cheapest flight,
+fills in the purchase page,
+
+70
+00:04:10,236 --> 00:04:12,592
+and stops before Purchase Flight.
+
+71
+00:04:12,592 --> 00:04:18,019
+It chooses Aer Lingus 9696, but the
+purchase page always shows United UA954.
+
+72
+00:04:18,019 --> 00:04:20,733
+A good report points out the mismatch.
+
+73
+00:04:20,733 --> 00:04:23,446
+On a real site, stop and don't submit.
+
+74
+00:04:24,400 --> 00:04:28,540
+To sum up: /browser lets the
+AI open pages, fill in fields,
+
+75
+00:04:28,540 --> 00:04:30,014
+and take screenshots.
+
+76
+00:04:30,014 --> 00:04:34,505
+Name the data source with @,
+report fields that can't be filled,
+
+77
+00:04:34,505 --> 00:04:36,119
+and stop before Submit.
+
+78
+00:04:36,119 --> 00:04:40,680
+Sign in yourself, and turn remote
+debugging off when you're done.
+
+79
+00:04:40,680 --> 00:04:46,293
+Next, in Unit 07, you'll ask the AI to
+download an open-source tool, MarkItDown,
+
+80
+00:04:46,293 --> 00:04:51,416
+understand it, install it, use it,
+and build a small program of your own.

@@ -1,0 +1,5 @@
+# 01b agy-commands (English) — direction
+- Voice: Kira, gemini-3.8-flash-tts, en, one-call take (same as the other English units)
+- Style: Cool and confident host presenting an AI workshop demo to researchers new to coding. Clear international English, medium pitch, steady medium pace, warm and engaging but understated, a natural pause between sentences. Pronunciation: Antigravity (an-tee-GRAV-ih-tee) is a product name; slash commands are said as "slash plan", "slash grill me", "slash goal", "slash learn", "slash swarm", "slash browser"; "B T W", "A I", "P D F", "H T M L" and "A G Y" are spelled letter by letter; "zero one B" is a folder name; "dot agents slash rules" is a folder path; "Not specified" is a label, read it as a short quote.
+- Visual: kraft paper + sticky notes, fade transitions (same as the zh version); brand "AI Workshop · Unit 01 Supplement"
+- Source: ai-workshop-agy/01b-ai-workshop-agy-commands/README.md (English prompts quoted verbatim on screen); layout copied from movies/01b-agy-commands-video.

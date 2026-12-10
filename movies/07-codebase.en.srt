@@ -1,0 +1,336 @@
+1
+00:00:00,800 --> 00:00:03,577
+GitHub is full of useful
+open-source tools,
+
+2
+00:00:03,577 --> 00:00:07,063
+but their READMEs are usually
+written for programmers,
+
+3
+00:00:07,063 --> 00:00:09,582
+and the installation steps can be long.
+
+4
+00:00:09,582 --> 00:00:14,812
+In this unit, the AI helps you understand
+a real open-source project, install it,
+
+5
+00:00:14,812 --> 00:00:19,073
+convert files with it, and finally
+build a small tool of your own.
+
+6
+00:00:20,033 --> 00:00:22,783
+The project is Microsoft's MarkItDown.
+
+7
+00:00:22,783 --> 00:00:25,532
+It turns PDF, Word, PowerPoint, Excel,
+
+8
+00:00:25,532 --> 00:00:30,235
+and other files into Markdown text
+that is easy to hand to an AI.
+
+9
+00:00:30,235 --> 00:00:33,926
+It uses the MIT license,
+so you are free to use it.
+
+10
+00:00:34,867 --> 00:00:40,086
+There are five steps and a challenge:
+understand, install, try, read the code,
+
+11
+00:00:40,086 --> 00:00:41,224
+and build a tool.
+
+12
+00:00:41,224 --> 00:00:44,503
+The challenge is running
+the project's own tests.
+
+13
+00:00:44,503 --> 00:00:47,782
+This unit does not work
+inside the course folder.
+
+14
+00:00:47,782 --> 00:00:51,797
+Create an empty folder named
+codebase-practice in Documents,
+
+15
+00:00:51,797 --> 00:00:53,737
+and open it with Open Folder.
+
+16
+00:00:54,700 --> 00:00:59,001
+You need Git and uv from Unit 01;
+uv sets up Python by itself.
+
+17
+00:00:59,001 --> 00:01:01,152
+Choose a project you can trust.
+
+18
+00:01:01,152 --> 00:01:06,493
+Check three things: a clear license,
+recent maintenance, and plenty of users.
+
+19
+00:01:06,493 --> 00:01:09,130
+Never run code from an unknown source.
+
+20
+00:01:10,067 --> 00:01:11,557
+Step 1: download only.
+
+21
+00:01:11,557 --> 00:01:13,860
+Don't install or run anything yet.
+
+22
+00:01:13,860 --> 00:01:18,601
+Ask the AI to use git clone,
+read the README and the folder structure,
+
+23
+00:01:18,601 --> 00:01:23,206
+and explain in plain language:
+what it does, where the main code is,
+
+24
+00:01:23,206 --> 00:01:26,796
+what installing it requires,
+and what its license is.
+
+25
+00:01:27,733 --> 00:01:32,726
+The AI tells you the main code is in
+the markitdown folder under packages,
+
+26
+00:01:32,726 --> 00:01:35,695
+with one converter per
+format in converters.
+
+27
+00:01:35,695 --> 00:01:37,651
+It needs Python 3.10 to 3.14.
+
+28
+00:01:37,651 --> 00:01:41,565
+Ask about anything unclear,
+for example: what is Markdown,
+
+29
+00:01:41,565 --> 00:01:44,196
+and why is it easier for an AI to read?
+
+30
+00:01:45,133 --> 00:01:49,106
+Step 2: install it from source,
+the way the README describes.
+
+31
+00:01:49,106 --> 00:01:52,949
+The AI uses uv to create a
+Python 3.12 virtual environment,
+
+32
+00:01:52,949 --> 00:01:56,140
+installs packages/markitdown
+with the all option,
+
+33
+00:01:56,140 --> 00:01:58,420
+and then checks the version number.
+
+34
+00:01:59,367 --> 00:02:00,982
+Why a virtual environment?
+
+35
+00:02:00,982 --> 00:02:05,952
+The packages are installed only inside
+this folder and don't affect other Python
+
+36
+00:02:05,952 --> 00:02:07,567
+programs on your computer.
+
+37
+00:02:07,567 --> 00:02:10,363
+To remove everything,
+just delete the folder.
+
+38
+00:02:10,363 --> 00:02:13,593
+If installation fails,
+ask the AI to read the error,
+
+39
+00:02:13,593 --> 00:02:17,507
+explain the cause in plain language,
+and fix it once you agree.
+
+40
+00:02:18,467 --> 00:02:21,158
+Step 3: try it on the
+project's test files.
+
+41
+00:02:21,158 --> 00:02:24,600
+Convert one PDF, Word,
+PowerPoint, and Excel file each,
+
+42
+00:02:24,600 --> 00:02:27,730
+saving them to output with
+the original extension,
+
+43
+00:02:27,730 --> 00:02:31,485
+so files with the same base
+name don't overwrite each other.
+
+44
+00:02:31,485 --> 00:02:35,114
+Then compare them in a table:
+which format converted best,
+
+45
+00:02:35,114 --> 00:02:36,929
+and which one lost something.
+
+46
+00:02:36,929 --> 00:02:40,810
+You can also use the paper from Unit 00,
+or a PDF of your own.
+
+47
+00:02:41,767 --> 00:02:44,732
+Step 4: understand a piece of the code.
+
+48
+00:02:44,732 --> 00:02:47,849
+How does markitdown turn a PDF into text?
+
+49
+00:02:47,849 --> 00:02:53,474
+Read only, don't change anything,
+and include file names and line numbers.
+
+50
+00:02:53,474 --> 00:02:55,830
+The AI finds _pdf_converter.py,
+
+51
+00:02:55,830 --> 00:03:00,848
+which uses pdfminer.six and
+pdfplumber to extract text and tables.
+
+52
+00:03:01,800 --> 00:03:04,646
+A scanned PDF contains
+only images, not text,
+
+53
+00:03:04,646 --> 00:03:08,758
+so nothing comes out unless you run OCR,
+text recognition, first.
+
+54
+00:03:08,758 --> 00:03:13,944
+That is why, for the scanned invoices in
+Unit 04, the AI read the images directly.
+
+55
+00:03:13,944 --> 00:03:19,068
+Click the file names and line numbers the
+AI gives to jump straight to that code.
+
+56
+00:03:20,033 --> 00:03:22,725
+Step 5: build a small tool of your own.
+
+57
+00:03:22,725 --> 00:03:26,108
+With /plan, ask the AI to
+write batch_convert.py:
+
+58
+00:03:26,108 --> 00:03:31,423
+convert every Office file and PDF in a
+folder into Markdown; if a file fails,
+
+59
+00:03:31,423 --> 00:03:37,222
+note it and move on; at the end, print the
+lists of files that succeeded and failed.
+
+60
+00:03:37,222 --> 00:03:41,778
+See the plan first, agree,
+and then run it once on the test files.
+
+61
+00:03:42,733 --> 00:03:46,182
+The optional challenge is to
+run the project's own tests.
+
+62
+00:03:46,182 --> 00:03:50,538
+Ask the AI to follow the project's
+settings, and report how many passed,
+
+63
+00:03:50,538 --> 00:03:52,050
+failed, and were skipped.
+
+64
+00:03:52,050 --> 00:03:55,801
+For failures, it only explains
+the cause and changes no files.
+
+65
+00:03:55,801 --> 00:03:59,129
+Some tests need a network
+connection or cloud services,
+
+66
+00:03:59,129 --> 00:04:01,004
+so some may be skipped or fail.
+
+67
+00:04:01,004 --> 00:04:03,061
+What matters is understanding why.
+
+68
+00:04:04,000 --> 00:04:09,972
+To sum up: understand before you install,
+and never run code from an unknown source.
+
+69
+00:04:09,972 --> 00:04:13,313
+A virtual environment
+keeps your computer tidy.
+
+70
+00:04:13,313 --> 00:04:15,517
+And once you understand a tool,
+
+71
+00:04:15,517 --> 00:04:19,782
+you can use its Python interface
+to build tools of your own.
+
+72
+00:04:19,782 --> 00:04:25,185
+In Unit 08, the AI uses Remotion to
+turn text and data into animated videos.

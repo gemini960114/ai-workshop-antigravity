@@ -1,0 +1,100 @@
+[
+ {
+  "id": "s1",
+  "name": "Opening",
+  "chapter": "Opening",
+  "text": "Earlier units produced web pages, Excel workbooks, and slides. Can the AI turn text and data into an animated video? With Remotion, every frame is drawn by code, so numbers are exact, text is easy to change, and a new data file gives you a new video.",
+  "say": "Earlier units produced web pages, Excel workbooks, and slides. Can the A I turn text and data into an animated video? With Remotion, every frame is drawn by code, so numbers are exact, text is easy to change, and a new data file gives you a new video."
+ },
+ {
+  "id": "s2",
+  "name": "Five steps",
+  "chapter": "Opening",
+  "text": "Five steps today: install the official Remotion skill, create a project and open the preview, make a 10-second intro, turn a CSV file into a data animation, and export MP4, plus two optional challenges. Use Open Folder to open the 08-ai-workshop-remotion folder.",
+  "say": "Five steps today: install the official Remotion skill, create a project and open the preview, make a ten-second intro, turn a C S V file into a data animation, and export M P four, plus two optional challenges. Use Open Folder to open the zero eight A I workshop remotion folder."
+ },
+ {
+  "id": "s3",
+  "name": "Why code",
+  "chapter": "Opening",
+  "text": "Some AI tools can generate a video straight from a sentence, but the two approaches suit different jobs. AI-generated video doesn't guarantee correct numbers or text, and every change gives a different result. With Remotion, the AI writes code that makes the video: data is shown exactly, you change only what you want, and the same template with new data makes a new video.",
+  "say": "Some A I tools can generate a video straight from a sentence, but the two approaches suit different jobs. A I generated video doesn't guarantee correct numbers or text, and every change gives a different result. With Remotion, the A I writes code that makes the video: data is shown exactly, you change only what you want, and the same template with new data makes a new video."
+ },
+ {
+  "id": "s4",
+  "name": "Before you start",
+  "chapter": "Before You Start",
+  "text": "Before you start, you need Node.js 20.19 or later, or 22.13 or later. If you are not sure, ask the AI. Each project takes about 700 MB, and the first export also downloads a rendering browser, so classroom computers should create a project in advance. Missing tools? Just ask the AI to install them.",
+  "say": "Before you start, you need Node J S twenty point one nine or later, or twenty-two point one three or later. If you are not sure, ask the A I. Each project takes about seven hundred megabytes, and the first export also downloads a rendering browser, so classroom computers should create a project in advance. Missing tools? Just ask the A I to install them."
+ },
+ {
+  "id": "s5",
+  "name": "License",
+  "chapter": "Before You Start",
+  "text": "Most important is the license: Remotion does not use a typical free open-source license. Individuals, companies of up to 3 people, and non-profit organizations can use it for free, and you can also try it for free while evaluating whether it fits. Companies with 4 or more people need to buy a license, and government bodies, public-sector organizations, and educational institutions need written permission from Remotion first. Before using it at work, read the license, or ask the AI: Does my organization need to pay to use Remotion?",
+  "say": "Most important is the license: Remotion does not use a typical free open-source license. Individuals, companies of up to three people, and non-profit organizations can use it for free, and you can also try it for free while evaluating whether it fits. Companies with four or more people need to buy a license, and government bodies, public-sector organizations, and educational institutions need written permission from Remotion first. Before using it at work, read the license, or ask the A I: Does my organization need to pay to use Remotion?"
+ },
+ {
+  "id": "s6",
+  "name": "Step 1 skill",
+  "chapter": "Step 1–2",
+  "text": "Step 1: in an Antigravity terminal, run this command to install the official Remotion skill. It teaches the AI to create projects, lay out text, animate, preview, and export. Then start a new AI Agent conversation so the skill takes effect. Its description is only one line, so write Remotion in your prompt to help the AI load it.",
+  "say": "Step one: in an Antigravity terminal, run this command to install the official Remotion skill. It teaches the A I to create projects, lay out text, animate, preview, and export. Then start a new A I Agent conversation so the skill takes effect. Its description is only one line, so write Remotion in your prompt to help the A I load it."
+ },
+ {
+  "id": "s7",
+  "name": "Step 2 project",
+  "chapter": "Step 1–2",
+  "text": "Step 2: ask the AI to use Remotion to create a blank project in the video folder, with no Tailwind, and then start Remotion Studio, usually at localhost:3000. Drag the timeline at the bottom to any frame; when the AI changes the code, the picture updates right away.",
+  "say": "Step two: ask the A I to use Remotion to create a blank project in the video folder, with no Tailwind, and then start Remotion Studio, usually at localhost three thousand. Drag the timeline at the bottom to any frame; when the A I changes the code, the picture updates right away."
+ },
+ {
+  "id": "s8",
+  "name": "Step 3 intro",
+  "chapter": "Step 3 Intro",
+  "text": "Step 3 is a 10-second intro. The prompt spells out three things: a dark background with a slowly shifting gradient; a title that appears one word at a time, with a subtitle at 3 seconds; and a fade-out in the last 2 seconds. It also asks for text that is clear and easy to read.",
+  "say": "Step three is a ten-second intro. The prompt spells out three things: a dark background with a slowly shifting gradient; a title that appears one word at a time, with a subtitle at three seconds; and a fade-out in the last two seconds. It also asks for text that is clear and easy to read."
+ },
+ {
+  "id": "s9",
+  "name": "Check and revise",
+  "chapter": "Step 3 Intro",
+  "text": "To check, drag the timeline to 0, 3, and 9 seconds and confirm the order. Don't like something? Just say so, for example: make the title a bit larger and slower to appear. If Chinese titles show as boxes, ask the AI to load Noto Sans TC with Google Fonts.",
+  "say": "To check, drag the timeline to zero, three, and nine seconds and confirm the order. Don't like something? Just say so, for example: make the title a bit larger and slower to appear. If Chinese titles show as boxes, ask the A I to load Noto Sans T C with Google Fonts."
+ },
+ {
+  "id": "s10",
+  "name": "Step 4 data",
+  "chapter": "Step 4 Data",
+  "text": "Step 4 uses the monthly PMI and NMI data from Unit 03. Compute the annual averages first, and confirm them before making the video. Months where NMI is a dash count as missing, not 0, and 2012 and 2026 are partial years. The video draws two lines, a dashed line at 50, and the highest and lowest PMI years.",
+  "say": "Step four uses the monthly P M I and N M I data from Unit zero three. Compute the annual averages first, and confirm them before making the video. Months where N M I is a dash count as missing, not zero, and twenty twelve and twenty twenty-six are partial years. The video draws two lines, a dashed line at fifty, and the highest and lowest P M I years."
+ },
+ {
+  "id": "s11",
+  "name": "Check the numbers",
+  "chapter": "Step 4 Data",
+  "text": "Numbers in a video can be wrong too, so check them against the source data. Compute two years' averages yourself. The NMI line starts in 2014, and partial years are labeled. Finally, ask the AI whether the numbers come from the CSV or are hard-coded. Reading them from the data file lets a new CSV make a new video.",
+  "say": "Numbers in a video can be wrong too, so check them against the source data. Compute two years' averages yourself. The N M I line starts in twenty fourteen, and partial years are labeled. Finally, ask the A I whether the numbers come from the C S V or are hard-coded. Reading them from the data file lets a new C S V make a new video."
+ },
+ {
+  "id": "s12",
+  "name": "Step 5 export",
+  "chapter": "Step 5 Export",
+  "text": "Step 5: export the intro and the data animation as MP4 files in output. The first export downloads the rendering browser; a 30-second video takes one to several minutes. Check that the length, text, and animation match the preview. To join them into one video, ask the AI to use ffmpeg.",
+  "say": "Step five: export the intro and the data animation as M P four files in output. The first export downloads the rendering browser; a thirty-second video takes one to several minutes. Check that the length, text, and animation match the preview. To join them into one video, ask the A I to use F F mpeg."
+ },
+ {
+  "id": "s13",
+  "name": "Challenges",
+  "chapter": "Challenges",
+  "text": "Two optional challenges. Challenge A uses /plan to turn slides into a video: six seconds per page, with the speaker notes as captions. Click-to-appear animations are lost, which is expected. Challenge B saves the CSV workflow as a skill named csv-to-video; then try it with one sentence in a new conversation.",
+  "say": "Two optional challenges. Challenge A uses slash plan to turn slides into a video: six seconds per page, with the speaker notes as captions. Click-to-appear animations are lost, which is expected. Challenge B saves the C S V workflow as a skill named C S V to video; then try it with one sentence in a new conversation."
+ },
+ {
+  "id": "s14",
+  "name": "Summary",
+  "chapter": "Summary",
+  "text": "To sum up: code draws every frame, so new data makes a new video. Studio previews instantly; just say what to change. Check the numbers, and check Remotion's license before using it at work. Next, Unit 09 is a team project: use a few phones to hear where a sound came from, and find which pen the coughing pig is in.",
+  "say": "To sum up: code draws every frame, so new data makes a new video. Studio previews instantly; just say what to change. Check the numbers, and check Remotion's license before using it at work. Next, Unit zero nine is a team project: use a few phones to hear where a sound came from, and find which pen the coughing pig is in."
+ }
+]

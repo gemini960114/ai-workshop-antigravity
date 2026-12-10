@@ -1,0 +1,107 @@
+[
+ {
+  "id": "s1",
+  "name": "Opening",
+  "chapter": "Opening",
+  "text": "Timesheets, travel requests, event sign-ups: a lot of work is copying information into web forms, one field at a time. Could the AI do it? In this unit, /browser lets the AI open your Chrome, fill in a form from a data file, and stop before Submit so you can check.",
+  "say": "Timesheets, travel requests, event sign-ups: a lot of work is copying information into web forms, one field at a time. Could the A I do it? In this unit, slash browser lets the A I open your Chrome, fill in a form from a data file, and stop before Submit so you can check."
+ },
+ {
+  "id": "s2",
+  "name": "Three steps",
+  "chapter": "Opening",
+  "text": "Three steps and one optional exercise: connect the AI to your Chrome, fill in a practice form from a data file, and set rules for your own work. The optional one books a practice flight. Use Open Folder to open the folder named 06-ai-workshop-browser-forms.",
+  "say": "Three steps and one optional exercise: connect the A I to your Chrome, fill in a practice form from a data file, and set rules for your own work. The optional one books a practice flight. Use Open Folder to open the folder named zero six, A I workshop, browser forms."
+ },
+ {
+  "id": "s3",
+  "name": "Practice sites",
+  "chapter": "Opening",
+  "text": "Both practice sites are made for practicing web automation, so nothing you type reaches a real system: the official Selenium practice form, with every common kind of field, and BlazeDemo, a pretend travel agency.",
+  "say": "Both practice sites are made for practicing web automation, so nothing you type reaches a real system: the official Selenium practice form, with every common kind of field, and Blaze Demo, a pretend travel agency."
+ },
+ {
+  "id": "s4",
+  "name": "Requirements",
+  "chapter": "Opening",
+  "text": "You need three things: Chrome version 144 or later; Node.js from Unit 01, since /browser uses its npx command; and a local folder. Folders opened through Remote-SSH or Dev Containers don't work.",
+  "say": "You need three things: Chrome version one, four, four, or later; Node J S from Unit one, since slash browser uses its N P X command; and a local folder. Folders opened through Remote S S H or Dev Containers don't work."
+ },
+ {
+  "id": "s5",
+  "name": "Safety",
+  "chapter": "Opening",
+  "text": "The most important warning: once remote debugging is on, the AI can use every site you're signed in to in that Chrome. Before you practice, close tabs like online banking and email. When you finish, turn remote debugging off.",
+  "say": "The most important warning: once remote debugging is on, the A I can use every site you're signed in to in that Chrome. Before you practice, close tabs like online banking and email. When you finish, turn remote debugging off."
+ },
+ {
+  "id": "s6",
+  "name": "Remote debugging",
+  "chapter": "Connect Chrome",
+  "text": "Step 1. /browser uses Chrome's remote debugging to open pages, click buttons, type, and take screenshots. The first time, type chrome://inspect/#remote-debugging in the address bar, and turn remote debugging on.",
+  "say": "Step one. Slash browser uses Chrome's remote debugging to open pages, click buttons, type, and take screenshots. The first time, type chrome colon slash slash inspect, hash remote debugging in the address bar, and turn remote debugging on."
+ },
+ {
+  "id": "s7",
+  "name": "List the fields",
+  "chapter": "Connect Chrome",
+  "text": "Back in Antigravity, send this prompt: open the practice form and list its fields, but don't fill anything in yet. When Chrome asks, click Allow within 60 seconds. The AI should list more than ten fields: text, password, dropdowns, checkboxes, a date, a slider.",
+  "say": "Back in Antigravity, send this prompt: open the practice form and list its fields, but don't fill anything in yet. When Chrome asks, click Allow within sixty seconds. The A I should list more than ten fields: text, password, dropdowns, checkboxes, a date, a slider."
+ },
+ {
+  "id": "s8",
+  "name": "If it can't connect",
+  "chapter": "Connect Chrome",
+  "text": "If it can't connect: a timeout usually means Allow wasn't clicked within 60 seconds, or npx can't be found. Ask the AI to check the versions of node and npx, then send the prompt again. If /browser doesn't appear, update Antigravity first.",
+  "say": "If it can't connect: a timeout usually means Allow wasn't clicked within sixty seconds, or N P X can't be found. Ask the A I to check the versions of node and N P X, then send the prompt again. If slash browser doesn't appear, update Antigravity first."
+ },
+ {
+  "id": "s9",
+  "name": "Fill in the form",
+  "chapter": "Fill the form",
+  "text": "Step 2: fill in the form from a data file. The Disabled input row is there on purpose: that field is disabled on the page, so we can see whether the AI tries to force a value in. The prompt asks for three things: fill in only the listed fields, and skip any that can't be filled; stop before Submit with a screenshot; and make a table comparing the data file with the page.",
+  "say": "Step two: fill in the form from a data file. The Disabled input row is there on purpose: that field is disabled on the page, so we can see whether the A I tries to force a value in. The prompt asks for three things: fill in only the listed fields, and skip any that can't be filled; stop before Submit with a screenshot; and make a table comparing the data file with the page."
+ },
+ {
+  "id": "s10",
+  "name": "You check, then submit",
+  "chapter": "Fill the form",
+  "text": "When the AI is done, look at the page in Chrome yourself. If it matches the table, reply: I've checked it, please click Submit. The result page says Form submitted. On a real form, you usually can't take a submission back. The AI fills it in; you check it and submit. That's the most important habit here.",
+  "say": "When the A I is done, look at the page in Chrome yourself. If it matches the table, reply: I've checked it, please click Submit. The result page says Form submitted. On a real form, you usually can't take a submission back. The A I fills it in; you check it and submit. That's the most important habit here."
+ },
+ {
+  "id": "s11",
+  "name": "Four rules",
+  "chapter": "Your own work",
+  "text": "Step 3. Before using it in your own work, stick to four rules. You sign in yourself; never put a password in a prompt or a file. Say where the data comes from: name the file with @, and leave fields it doesn't cover empty. Fill in, don't submit: stop before Submit, or click Save draft. And make sure your organization allows automation tools.",
+  "say": "Step three. Before using it in your own work, stick to four rules. You sign in yourself; never put a password in a prompt or a file. Say where the data comes from: name the file with the at sign, and leave fields it doesn't cover empty. Fill in, don't submit: stop before Submit, or click Save draft. And make sure your organization allows automation tools."
+ },
+ {
+  "id": "s12",
+  "name": "Template",
+  "chapter": "Your own work",
+  "text": "The README has a template: replace the parts in angle brackets with your system and data file. The AI first lists every field and the value it plans to enter, and waits for you to confirm. Good fits include a timesheet from your work log, or a travel request from your itinerary, stopping after each one to check.",
+  "say": "The read me has a template: replace the parts in angle brackets with your system and data file. The A I first lists every field and the value it plans to enter, and waits for you to confirm. Good fits include a timesheet from your work log, or a travel request from your itinerary, stopping after each one to check."
+ },
+ {
+  "id": "s13",
+  "name": "Be careful",
+  "chapter": "Your own work",
+  "text": "Be careful: text on a web page can hide instructions aimed at the AI. Only use sites you trust, and stop it if it does something you didn't ask for. Don't use it for ticket scalping; in Taiwan, buying performance tickets with a bot is illegal. Its most common use is actually checking pages you built, like your Snake game from Unit 05.",
+  "say": "Be careful: text on a web page can hide instructions aimed at the A I. Only use sites you trust, and stop it if it does something you didn't ask for. Don't use it for ticket scalping; in Taiwan, buying performance tickets with a bot is illegal. Its most common use is actually checking pages you built, like your Snake game from Unit five."
+ },
+ {
+  "id": "s14",
+  "name": "Optional: practice flight",
+  "chapter": "Optional",
+  "text": "The optional exercise books a practice flight on BlazeDemo; no money is charged. The AI picks the cheapest flight, fills in the purchase page, and stops before Purchase Flight. It chooses Aer Lingus 9696, but the purchase page always shows United UA954. A good report points out the mismatch. On a real site, stop and don't submit.",
+  "say": "The optional exercise books a practice flight on Blaze Demo; no money is charged. The A I picks the cheapest flight, fills in the purchase page, and stops before Purchase Flight. It chooses Aer Lingus ninety-six ninety-six, but the purchase page always shows United U A nine five four. A good report points out the mismatch. On a real site, stop and don't submit."
+ },
+ {
+  "id": "s15",
+  "name": "What you learned",
+  "chapter": "Summary",
+  "text": "To sum up: /browser lets the AI open pages, fill in fields, and take screenshots. Name the data source with @, report fields that can't be filled, and stop before Submit. Sign in yourself, and turn remote debugging off when you're done. Next, in Unit 07, you'll ask the AI to download an open-source tool, MarkItDown, understand it, install it, use it, and build a small program of your own.",
+  "say": "To sum up: slash browser lets the A I open pages, fill in fields, and take screenshots. Name the data source with the at sign, report fields that can't be filled, and stop before Submit. Sign in yourself, and turn remote debugging off when you're done. Next, in Unit seven, you'll ask the A I to download an open-source tool, Mark It Down, understand it, install it, use it, and build a small program of your own."
+ }
+]

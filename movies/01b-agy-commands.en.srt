@@ -1,0 +1,340 @@
+1
+00:00:00,800 --> 00:00:05,074
+Does the AI start changing files
+before it understands what you want?
+
+2
+00:00:05,074 --> 00:00:08,852
+Do you repeat the same instruction
+in every new conversation?
+
+3
+00:00:08,852 --> 00:00:13,992
+This unit covers the Antigravity commands
+and built-in skills you'll use every day.
+
+4
+00:00:14,933 --> 00:00:20,541
+Four steps: the three symbols in the
+chat box, three everyday slash commands,
+
+5
+00:00:20,541 --> 00:00:23,964
+built-in skills,
+and saving a rule with /learn.
+
+6
+00:00:23,964 --> 00:00:29,499
+Use Open Folder to open this unit's 01b
+folder, not the outer course folder.
+
+7
+00:00:30,433 --> 00:00:33,201
+The practice files are
+in the example folder:
+
+8
+00:00:33,201 --> 00:00:36,092
+notes from a lab meeting
+with four to-do items,
+
+9
+00:00:36,092 --> 00:00:39,044
+one missing an owner and
+one missing a due date;
+
+10
+00:00:39,044 --> 00:00:41,566
+and the lab's rules for a weekly summary.
+
+11
+00:00:41,566 --> 00:00:42,857
+Can't find a command?
+
+12
+00:00:42,857 --> 00:00:46,917
+Update Antigravity, or just describe
+what you want in plain words.
+
+13
+00:00:47,867 --> 00:00:50,084
+Three symbols in the chat box.
+
+14
+00:00:50,084 --> 00:00:54,813
++ attaches a file, image,
+or PDF from anywhere on your computer.
+
+15
+00:00:54,813 --> 00:00:59,616
+@ mentions a file in the open folder,
+or an earlier conversation.
+
+16
+00:00:59,616 --> 00:01:04,345
+And / at the very start of a
+message picks a command or a skill.
+
+17
+00:01:05,300 --> 00:01:09,836
+Try + first: click +, then Files,
+and pick the meeting notes.
+
+18
+00:01:09,836 --> 00:01:15,413
+Ask for a to-do list, with "Not specified"
+for a missing owner or due date.
+
+19
+00:01:15,413 --> 00:01:16,379
+Do not guess.
+
+20
+00:01:16,379 --> 00:01:21,808
+The due date of item 2 and the owner
+of item 3 come back "Not specified".
+
+21
+00:01:22,767 --> 00:01:28,579
+Next, try @: ask the AI to check the
+meeting notes against the summary rules,
+
+22
+00:01:28,579 --> 00:01:30,617
+without changing any files.
+
+23
+00:01:30,617 --> 00:01:32,353
+It names items 2 and 3.
+
+24
+00:01:32,353 --> 00:01:37,260
+But @ only finds files in the
+folder you opened with Open Folder.
+
+25
+00:01:37,260 --> 00:01:39,147
+For anything else, use +.
+
+26
+00:01:40,100 --> 00:01:45,165
+Slash commands go at the very start of
+the message; the rest is plain words.
+
+27
+00:01:45,165 --> 00:01:48,697
+/plan makes the AI read the
+files and propose a plan,
+
+28
+00:01:48,697 --> 00:01:51,029
+changing nothing until you approve.
+
+29
+00:01:51,029 --> 00:01:56,627
+For example, plan an HTML task board from
+the meeting notes, then reply "Looks good,
+
+30
+00:01:56,627 --> 00:01:57,294
+go ahead".
+
+31
+00:01:58,233 --> 00:02:00,664
+Have an idea, but not the details?
+
+32
+00:02:00,664 --> 00:02:01,665
+Use /grill-me.
+
+33
+00:02:01,665 --> 00:02:07,027
+The AI interviews you one question at
+a time, each with a suggested answer.
+
+34
+00:02:07,027 --> 00:02:08,028
+Short on time?
+
+35
+00:02:08,028 --> 00:02:12,389
+Say "Use your suggestions for
+the rest." Combined with /plan,
+
+36
+00:02:12,389 --> 00:02:16,535
+it interviews you first,
+then gives you a plan to approve.
+
+37
+00:02:17,500 --> 00:02:21,088
+/goal keeps the AI working
+until the task is done,
+
+38
+00:02:21,088 --> 00:02:23,958
+checking its own result before it stops.
+
+39
+00:02:23,958 --> 00:02:26,756
+So the key is to say what "done" means.
+
+40
+00:02:26,756 --> 00:02:30,201
+For the weekly summary:
+three sections in order,
+
+41
+00:02:30,201 --> 00:02:35,941
+every item with an owner and a due date
+or "Not specified", and under 200 words.
+
+42
+00:02:35,941 --> 00:02:39,098
+The AI checks each one
+and fixes what fails.
+
+43
+00:02:40,033 --> 00:02:40,824
+Which one?
+
+44
+00:02:40,824 --> 00:02:44,780
+If a mistake would be
+annoying to undo, use /plan.
+
+45
+00:02:44,780 --> 00:02:47,866
+If the task isn't clear yet, /grill-me.
+
+46
+00:02:47,866 --> 00:02:50,873
+If you can say what done means, /goal.
+
+47
+00:02:50,873 --> 00:02:57,202
+And during a long task, /btw asks a quick
+side question without interrupting it.
+
+48
+00:02:57,202 --> 00:02:59,418
+Questions only, not changes.
+
+49
+00:03:00,367 --> 00:03:03,291
+A Skill is an operating
+manual for the AI Agent.
+
+50
+00:03:03,291 --> 00:03:07,676
+Antigravity has some built in:
+nothing to install, no need to name them.
+
+51
+00:03:07,676 --> 00:03:11,452
+Describe the task, and the
+matching skill loads automatically.
+
+52
+00:03:11,452 --> 00:03:13,584
+First, ask which Skills it can use,
+
+53
+00:03:13,584 --> 00:03:17,177
+split into built-in ones and
+ones installed in this folder.
+
+54
+00:03:18,133 --> 00:03:19,638
+Four are worth knowing.
+
+55
+00:03:19,638 --> 00:03:23,629
+antigravity-guide answers
+questions about Antigravity itself.
+
+56
+00:03:23,629 --> 00:03:27,948
+document_deliverables makes Word,
+Excel, PowerPoint, or PDF files.
+
+57
+00:03:27,948 --> 00:03:32,332
+agy-customizations explains how to
+write your own Rules and Skills.
+
+58
+00:03:32,332 --> 00:03:35,603
+And conversations manages
+your past conversations.
+
+59
+00:03:35,603 --> 00:03:39,464
+Try one, then ask:
+"Which Skills did you use in this case?"
+
+60
+00:03:40,400 --> 00:03:43,895
+Tired of repeating yourself
+in every new conversation?
+
+61
+00:03:43,895 --> 00:03:46,613
+/learn turns that instruction into a Rule.
+
+62
+00:03:46,613 --> 00:03:51,596
+The AI shows the rule and where it goes,
+usually this folder's .agents/rules,
+
+63
+00:03:51,596 --> 00:03:53,926
+and saves it only after you approve.
+
+64
+00:03:53,926 --> 00:03:58,844
+Test it in a new conversation: it writes
+"Not specified" without being told.
+
+65
+00:03:59,800 --> 00:04:00,979
+So, Rule or Skill?
+
+66
+00:04:00,979 --> 00:04:04,450
+One thing to always remember,
+like "reply in English"
+
+67
+00:04:04,450 --> 00:04:09,690
+or "never edit the data folder", is a
+Rule: save it with /learn in one sentence.
+
+68
+00:04:09,690 --> 00:04:14,471
+A multi-step procedure with its own
+rules and scripts belongs in a Skill.
+
+69
+00:04:14,471 --> 00:04:16,305
+You'll build one in Unit 04.
+
+70
+00:04:17,267 --> 00:04:22,559
+Not covered here: /swarm comes in Unit 05,
+and /browser in Unit 06.
+
+71
+00:04:22,559 --> 00:04:27,220
+Remember three things:
++ and @ decide what the AI looks at,
+
+72
+00:04:27,220 --> 00:04:33,223
+slash commands decide how it works,
+and /learn makes it remember your rules.
+
+73
+00:04:33,223 --> 00:04:36,620
+Next, in Unit 02,
+install your first skill.

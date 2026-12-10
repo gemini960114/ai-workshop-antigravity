@@ -1,0 +1,107 @@
+[
+ {
+  "id": "s1",
+  "name": "Opening",
+  "chapter": "OPENING",
+  "text": "When you hear a cough, can you tell which pen the pig is in? The last unit is a team project: use a few phones and one laptop to build a system that hears where a sound came from, and names the pen.",
+  "say": "When you hear a cough, can you tell which pen the pig is in? The last unit is a team project: use a few phones and one laptop to build a system that hears where a sound came from, and names the pen."
+ },
+ {
+  "id": "s2",
+  "name": "No single right answer",
+  "chapter": "OPENING",
+  "text": "Every earlier unit had steps and expected results. This one does not. The handbook gives you the scenario, a paper, clues, and cautions; your team decides the method. Half a day gets you to Levels 1 to 2; a full day, Levels 3 to 4.",
+  "say": "Every earlier unit had steps and expected results. This one does not. The handbook gives you the scenario, a paper, clues, and cautions; your team decides the method. Half a day gets you to Levels one to two; a full day, Levels three to four."
+ },
+ {
+  "id": "s3",
+  "name": "Why the AI can't do this",
+  "chapter": "OPENING",
+  "text": "The AI can write the code, but it doesn't know where a sound in your classroom came from. The answer exists only in the real world. So the AI writes the code; your team designs the experiments, collects the data, and decides what is right.",
+  "say": "The A I can write the code, but it doesn't know where a sound in your classroom came from. The answer exists only in the real world. So the A I writes the code; your team designs the experiments, collects the data, and decides what is right."
+ },
+ {
+  "id": "s4",
+  "name": "Coughs in a pig barn",
+  "chapter": "SCENARIO",
+  "text": "First, the scenario. Coughing is an early sign of respiratory disease, a common problem on pig farms. But barns are large, and nobody can listen all day. Since the 2000s, teams at KU Leuven and elsewhere have hung microphones in barns so computers can recognize coughs automatically.",
+  "say": "First, the scenario. Coughing is an early sign of respiratory disease, a common problem on pig farms. But barns are large, and nobody can listen all day. Since the two thousands, teams at K U Leuven and elsewhere have hung microphones in barns so computers can recognize coughs automatically."
+ },
+ {
+  "id": "s5",
+  "name": "Which pen, not which pig",
+  "chapter": "SCENARIO",
+  "text": "Some studies use the differences in arrival time of the same cough at several microphones to work out where it came from. A 2007 study used 7 microphones, with an average error of about 61 and 34 centimeters. Good enough, said the authors: what matters is the pen, not necessarily the pig.",
+  "say": "Some studies use the differences in arrival time of the same cough at several microphones to work out where it came from. A study from two thousand seven used seven microphones, with an average error of about sixty-one and thirty-four centimeters. Good enough, said the authors: what matters is the pen, not necessarily the pig."
+ },
+ {
+  "id": "s6",
+  "name": "The classroom: 6 pens",
+  "chapter": "CLASSROOM TASK",
+  "text": "In class, tape 6 pens on the floor, each 1.5 meters square, numbered A1 to B3. One phone is the coughing pig; the other phones are microphones, placed wherever you think works best. The laptop runs the server and shows which pen is coughing.",
+  "say": "In class, tape six pens on the floor, each one point five meters square, numbered A one to B three. One phone is the coughing pig; the other phones are microphones, placed wherever you think works best. The laptop runs the server and shows which pen is coughing."
+ },
+ {
+  "id": "s7",
+  "name": "How it is checked",
+  "chapter": "CLASSROOM TASK",
+  "text": "There are three checks. Location test: put the coughing pig in a random pen 10 times, and record how many are right. Interference test, for Level 4 only: talking, clapping, or a door must not count as a cough. And a 3-minute presentation: how it works, where it goes wrong most, and why.",
+  "say": "There are three checks. Location test: put the coughing pig in a random pen ten times, and record how many are right. Interference test, for Level four only: talking, clapping, or a door must not count as a cough. And a three-minute presentation: how it works, where it goes wrong most, and why."
+ },
+ {
+  "id": "s8",
+  "name": "Equipment and cough sounds",
+  "chapter": "TEAMS",
+  "text": "Teams have 4 to 5 people, one phone each; iPhone and Android can mix. Add a laptop, a tape measure, and masking tape. The example folder has four 5-second real pig-barn cough clips, or test with human coughs: the locating method is the same.",
+  "say": "Teams have four to five people, one phone each; iPhone and Android can mix. Add a laptop, a tape measure, and masking tape. The example folder has four five-second real pig-barn cough clips, or test with human coughs: the locating method is the same."
+ },
+ {
+  "id": "s9",
+  "name": "Agree on interfaces first",
+  "chapter": "TEAMS",
+  "text": "Suggested roles: phone app, server, locating, and display and experiments. Each person builds their own part with their own AI. But first, the whole team agrees on the messages between phones and server, in docs/protocol.md, so the parts fit together at the end.",
+  "say": "Suggested roles: phone app, server, locating, and display and experiments. Each person builds their own part with their own A I. But first, the whole team agrees on the messages between phones and server, in docs slash protocol dot M D, so the parts fit together at the end."
+ },
+ {
+  "id": "s10",
+  "name": "Read these first",
+  "chapter": "READ FIRST",
+  "text": "Read two things first. The BeepBeep paper: two phones that are not time-synchronized can still measure their distance with sound, to within about 1 to 2 centimeters. That's the key idea. Then beep-locator, which Simon Willison built with an AI coding agent. You may borrow its code; keep the Apache-2.0 license notice.",
+  "say": "Read two things first. The Beep Beep paper: two phones that are not time-synchronized can still measure their distance with sound, to within about one to two centimeters. That's the key idea. Then beep locator, which Simon Willison built with an A I coding agent. You may borrow its code; keep the Apache two point oh license notice."
+ },
+ {
+  "id": "s11",
+  "name": "Suggested levels",
+  "chapter": "LEVELS",
+  "text": "Work up one level at a time. Level 0: see each phone's live loudness. Level 1: one phone per pen; the loudest marks the pen. Level 2: measure a distance the BeepBeep way. Level 3: locate by time difference. Level 4: listen only for coughs. Level 3 asks: can fewer microphones do the same job?",
+  "say": "Work up one level at a time. Level zero: see each phone's live loudness. Level one: one phone per pen; the loudest marks the pen. Level two: measure a distance the Beep Beep way. Level three: locate by time difference. Level four: listen only for coughs. Level three asks: can fewer microphones do the same job?"
+ },
+ {
+  "id": "s12",
+  "name": "Starter prompts: understand",
+  "chapter": "STARTER PROMPTS",
+  "text": "Adapt the starter prompts to your team before using them. Ask the AI to explain the paper and the reference implementation, with no code yet. Then use /grill-me: the AI asks you questions one at a time and writes up docs/requirements.md.",
+  "say": "Adapt the starter prompts to your team before using them. Ask the A I to explain the paper and the reference implementation, with no code yet. Then use slash grill me: the A I asks you questions one at a time and writes up docs slash requirements dot M D."
+ },
+ {
+  "id": "s13",
+  "name": "Starter prompts: simulate",
+  "chapter": "STARTER PROMPTS",
+  "text": "Next, use /plan to agree on interfaces and split the work. Then simulate first: without phones, use pyroomacoustics to model a classroom and check every pen. After real tests, give the AI your log of 10 tests, and ask for the single thing to change next.",
+  "say": "Next, use slash plan to agree on interfaces and split the work. Then simulate first: without phones, use pyroom acoustics to model a classroom and check every pen. After real tests, give the A I your log of ten tests, and ask for the single thing to change next."
+ },
+ {
+  "id": "s14",
+  "name": "Clues and cautions",
+  "chapter": "CAUTIONS",
+  "text": "When you get stuck, open the clues: browsers allow the microphone only on HTTPS pages, and don't use the phone's clock, since 1 millisecond is 34 centimeters. Cautions: don't go into a real pig barn to record; the example clips are CC BY-NC 4.0, so no commercial use, and credit is required; and leave pigs' health to a veterinarian.",
+  "say": "When you get stuck, open the clues: browsers allow the microphone only on H T T P S pages, and don't use the phone's clock, since one millisecond is thirty-four centimeters. Cautions: don't go into a real pig barn to record; the example clips are C C B Y N C four point oh, so no commercial use, and credit is required; and leave pigs' health to a veterinarian."
+ },
+ {
+  "id": "s15",
+  "name": "What this project practices",
+  "chapter": "SUMMARY",
+  "text": "This project practices four things. Real-world answers come only from measurement. Read a paper first, then ask the AI to build it. Agree on interfaces first. And failures are data too: change one thing at a time. This is the last unit; every prompt from the course is in the Prompt Cheat Sheet. Have fun building!",
+  "say": "This project practices four things. Real-world answers come only from measurement. Read a paper first, then ask the A I to build it. Agree on interfaces first. And failures are data too: change one thing at a time. This is the last unit; every prompt from the course is in the Prompt Cheat Sheet. Have fun building!"
+ }
+]

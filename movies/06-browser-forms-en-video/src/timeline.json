@@ -1,0 +1,125 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "name": "Opening",
+   "chapter": "Opening",
+   "lead": 0.8,
+   "audio": 18.316,
+   "tail": 0.7
+  },
+  {
+   "id": "s2",
+   "name": "Three steps",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 18.4,
+   "tail": 0.7
+  },
+  {
+   "id": "s3",
+   "name": "Practice sites",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 12.3,
+   "tail": 0.7
+  },
+  {
+   "id": "s4",
+   "name": "Requirements",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 14.39,
+   "tail": 0.7
+  },
+  {
+   "id": "s5",
+   "name": "Safety",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 12.243,
+   "tail": 0.7
+  },
+  {
+   "id": "s6",
+   "name": "Remote debugging",
+   "chapter": "Connect Chrome",
+   "lead": 0.5,
+   "audio": 14.733,
+   "tail": 0.7
+  },
+  {
+   "id": "s7",
+   "name": "List the fields",
+   "chapter": "Connect Chrome",
+   "lead": 0.5,
+   "audio": 17.951,
+   "tail": 0.7
+  },
+  {
+   "id": "s8",
+   "name": "If it can't connect",
+   "chapter": "Connect Chrome",
+   "lead": 0.5,
+   "audio": 15.148,
+   "tail": 0.7
+  },
+  {
+   "id": "s9",
+   "name": "Fill in the form",
+   "chapter": "Fill the form",
+   "lead": 0.5,
+   "audio": 23.068,
+   "tail": 0.7
+  },
+  {
+   "id": "s10",
+   "name": "You check, then submit",
+   "chapter": "Fill the form",
+   "lead": 0.5,
+   "audio": 18.434,
+   "tail": 0.7
+  },
+  {
+   "id": "s11",
+   "name": "Four rules",
+   "chapter": "Your own work",
+   "lead": 0.5,
+   "audio": 22.209,
+   "tail": 0.7
+  },
+  {
+   "id": "s12",
+   "name": "Template",
+   "chapter": "Your own work",
+   "lead": 0.5,
+   "audio": 17.38,
+   "tail": 0.7
+  },
+  {
+   "id": "s13",
+   "name": "Be careful",
+   "chapter": "Your own work",
+   "lead": 0.5,
+   "audio": 19.218,
+   "tail": 0.7
+  },
+  {
+   "id": "s14",
+   "name": "Optional: practice flight",
+   "chapter": "Optional",
+   "lead": 0.5,
+   "audio": 23.029,
+   "tail": 0.7
+  },
+  {
+   "id": "s15",
+   "name": "What you learned",
+   "chapter": "Summary",
+   "lead": 0.5,
+   "audio": 26.766,
+   "tail": 4.0
+  }
+ ]
+}
