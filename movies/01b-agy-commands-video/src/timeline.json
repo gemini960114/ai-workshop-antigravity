@@ -1,0 +1,125 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "name": "開場",
+   "chapter": "開場",
+   "lead": 0.8,
+   "audio": 10.52,
+   "tail": 0.7
+  },
+  {
+   "id": "s2",
+   "name": "四個步驟",
+   "chapter": "開場",
+   "lead": 0.5,
+   "audio": 14.855,
+   "tail": 0.7
+  },
+  {
+   "id": "s3",
+   "name": "練習檔",
+   "chapter": "開場",
+   "lead": 0.5,
+   "audio": 14.719,
+   "tail": 0.7
+  },
+  {
+   "id": "s4",
+   "name": "三個符號",
+   "chapter": "三個符號",
+   "lead": 0.5,
+   "audio": 16.905,
+   "tail": 0.7
+  },
+  {
+   "id": "s5",
+   "name": "用 + 附加檔案",
+   "chapter": "三個符號",
+   "lead": 0.5,
+   "audio": 13.267,
+   "tail": 0.7
+  },
+  {
+   "id": "s6",
+   "name": "用 @ 點名檔案",
+   "chapter": "三個符號",
+   "lead": 0.5,
+   "audio": 14.444,
+   "tail": 0.7
+  },
+  {
+   "id": "s7",
+   "name": "/plan",
+   "chapter": "斜線指令",
+   "lead": 0.5,
+   "audio": 14.915,
+   "tail": 0.7
+  },
+  {
+   "id": "s8",
+   "name": "/grill-me",
+   "chapter": "斜線指令",
+   "lead": 0.5,
+   "audio": 15.582,
+   "tail": 0.7
+  },
+  {
+   "id": "s9",
+   "name": "/goal",
+   "chapter": "斜線指令",
+   "lead": 0.5,
+   "audio": 20.654,
+   "tail": 0.7
+  },
+  {
+   "id": "s10",
+   "name": "怎麼選",
+   "chapter": "斜線指令",
+   "lead": 0.5,
+   "audio": 18.613,
+   "tail": 0.7
+  },
+  {
+   "id": "s11",
+   "name": "內建 Skills",
+   "chapter": "內建 Skills",
+   "lead": 0.5,
+   "audio": 14.877,
+   "tail": 0.7
+  },
+  {
+   "id": "s12",
+   "name": "四個內建 skill",
+   "chapter": "內建 Skills",
+   "lead": 0.5,
+   "audio": 22.126,
+   "tail": 0.7
+  },
+  {
+   "id": "s13",
+   "name": "/learn",
+   "chapter": "/learn 規則",
+   "lead": 0.5,
+   "audio": 17.55,
+   "tail": 0.7
+  },
+  {
+   "id": "s14",
+   "name": "Rule 還是 Skill",
+   "chapter": "/learn 規則",
+   "lead": 0.5,
+   "audio": 16.482,
+   "tail": 0.7
+  },
+  {
+   "id": "s15",
+   "name": "其他指令與總結",
+   "chapter": "總結",
+   "lead": 0.5,
+   "audio": 19.108,
+   "tail": 4.0
+  }
+ ]
+}

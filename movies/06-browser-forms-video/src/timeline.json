@@ -1,0 +1,125 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "name": "開場",
+   "chapter": "開場",
+   "lead": 0.8,
+   "audio": 15.903,
+   "tail": 0.7
+  },
+  {
+   "id": "s2",
+   "name": "三個步驟",
+   "chapter": "開場",
+   "lead": 0.5,
+   "audio": 16.237,
+   "tail": 0.7
+  },
+  {
+   "id": "s3",
+   "name": "練習網站",
+   "chapter": "開場",
+   "lead": 0.5,
+   "audio": 12.246,
+   "tail": 0.7
+  },
+  {
+   "id": "s4",
+   "name": "電腦需求",
+   "chapter": "開場",
+   "lead": 0.5,
+   "audio": 12.14,
+   "tail": 0.7
+  },
+  {
+   "id": "s5",
+   "name": "安全提醒",
+   "chapter": "開場",
+   "lead": 0.5,
+   "audio": 12.236,
+   "tail": 0.7
+  },
+  {
+   "id": "s6",
+   "name": "打開遠端除錯",
+   "chapter": "連上 Chrome",
+   "lead": 0.5,
+   "audio": 17.181,
+   "tail": 0.7
+  },
+  {
+   "id": "s7",
+   "name": "列出欄位",
+   "chapter": "連上 Chrome",
+   "lead": 0.5,
+   "audio": 16.545,
+   "tail": 0.7
+  },
+  {
+   "id": "s8",
+   "name": "連不上時",
+   "chapter": "連上 Chrome",
+   "lead": 0.5,
+   "audio": 13.247,
+   "tail": 0.7
+  },
+  {
+   "id": "s9",
+   "name": "照資料檔填表",
+   "chapter": "填練習表單",
+   "lead": 0.5,
+   "audio": 22.726,
+   "tail": 0.7
+  },
+  {
+   "id": "s10",
+   "name": "你來核對再送出",
+   "chapter": "填練習表單",
+   "lead": 0.5,
+   "audio": 16.833,
+   "tail": 0.7
+  },
+  {
+   "id": "s11",
+   "name": "四個原則",
+   "chapter": "用在工作上",
+   "lead": 0.5,
+   "audio": 19.711,
+   "tail": 0.7
+  },
+  {
+   "id": "s12",
+   "name": "範本",
+   "chapter": "用在工作上",
+   "lead": 0.5,
+   "audio": 18.076,
+   "tail": 0.7
+  },
+  {
+   "id": "s13",
+   "name": "要小心的事",
+   "chapter": "用在工作上",
+   "lead": 0.5,
+   "audio": 20.391,
+   "tail": 0.7
+  },
+  {
+   "id": "s14",
+   "name": "選做：模擬訂機票",
+   "chapter": "選做",
+   "lead": 0.5,
+   "audio": 21.319,
+   "tail": 0.7
+  },
+  {
+   "id": "s15",
+   "name": "學到的事",
+   "chapter": "學到的事",
+   "lead": 0.5,
+   "audio": 21.666,
+   "tail": 4.0
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# 01b agy-commands — direction
+- Voice: Kira, gemini-3.8-flash-tts, zh-TW, one-call take (same as units 00–05)
+- Style: 冷靜、自信、親切的台灣科技節目主持人，向研究人員介紹 AI 工作坊的示範。台灣華語，自然口語，中音，節奏比平常稍快、清楚，句子之間短暫停頓。英文詞照英文念：Antigravity 照英文念；Skills 念 skills；skill 念 skill；Open Folder 照英文念；example 念 example；Files 念 files；plan 念 plan；grill me 念 grill me；goal 是英文單字「目標」，要念完整的 goal，尾音 L 要清楚發出來，絕對不要念成 go；B T W 逐字母念；learn 念 learn；Agent 念 agent；antigravity guide 照英文念；document deliverables 照英文念；A G Y 逐字母念；customizations 念 customizations；conversations 念 conversations；Word、Excel、PowerPoint 照英文念；Rule 念 rule；Case 念 case；agents 念 agents；rules 念 rules；data 念 data；swarm 念 swarm；browser 念 browser；boost 念 boost；teamwork 念 teamwork；H T M L 和 P D F 逐字母念。「小老鼠」是 @ 符號的俗稱，照中文念。口語自然流暢，「順口問個小問題」照字念清楚。
+- Visual: kraft paper + sticky notes, fade transitions (same as units 00–05); brand "AI 工作坊 · 單元 01 補充"
+- Source: ai-workshop-agy/01b-ai-workshop-agy-commands/README.zh-TW.md, PPTX/01b-agy-commands.pptx (16 slides + speaker notes). No screen recordings.

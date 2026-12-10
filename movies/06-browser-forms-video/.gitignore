@@ -1,0 +1,22 @@
+node_modules
+dist
+.DS_Store
+
+# API keys — never commit (explainer-video reads GEMINI_API_KEY from ./.env; template: .env.example)
+.env
+.env.*
+!.env.example
+apikey
+*.key
+
+# Videos never go into git: renders (out/), source clips, any video file
+out
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.avi
+# Large intermediates, regenerable with the skill scripts: source-clip JPEG sequences, voice pieces
+public/seq/
+public/vo/

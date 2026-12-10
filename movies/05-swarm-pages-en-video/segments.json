@@ -1,0 +1,100 @@
+[
+ {
+  "id": "s1",
+  "name": "Opening",
+  "chapter": "Opening",
+  "text": "Does the game you built only run on your own computer? In this unit, a small team of AI helpers builds a Snake game together, and then you publish it to GitHub Pages, so a friend can play it from a single link.",
+  "say": "Does the game you built only run on your own computer? In this unit, a small team of A I helpers builds a Snake game together, and then you publish it to GitHub Pages, so a friend can play it from a single link."
+ },
+ {
+  "id": "s2",
+  "name": "Three steps",
+  "chapter": "Opening",
+  "text": "There are three steps today: build Snake with /swarm, install GitHub CLI and sign in, and publish the game online. There's also an optional flight-game challenge. This unit doesn't use the course folder: create an empty folder called my-snake-game in Documents, and open it with Open Folder.",
+  "say": "There are three steps today: build Snake with slash swarm, install GitHub C L I and sign in, and publish the game online. There's also an optional flight-game challenge. This unit doesn't use the course folder: create an empty folder called my snake game in Documents, and open it with Open Folder."
+ },
+ {
+  "id": "s3",
+  "name": "Before you start",
+  "chapter": "Opening",
+  "text": "Before you start, you need three things: Git and Node.js from Unit 01, a free GitHub account, and the slash commands from the Unit 01 Supplement. /swarm works the same way: type it at the very start of the message.",
+  "say": "Before you start, you need three things: Git and Node J S from Unit one, a free GitHub account, and the slash commands from the Unit one Supplement. slash swarm works the same way: type it at the very start of the message."
+ },
+ {
+  "id": "s4",
+  "name": "What /swarm does",
+  "chapter": "/swarm",
+  "text": "/swarm sends a team of AI helpers to work at the same time. A coordinator splits the work and checks the final result, and each role edits only its own files, so nobody overwrites anyone else.",
+  "say": "slash swarm sends a team of A I helpers to work at the same time. A coordinator splits the work and checks the final result, and each role edits only its own files, so nobody overwrites anyone else."
+ },
+ {
+  "id": "s5",
+  "name": "Three roles",
+  "chapter": "/swarm",
+  "text": "The Snake game has three roles. We named them in the prompt; if you don't, the coordinator decides on its own how many helpers to add and which files each one owns. @logic edits only snake.js: movement, food, collisions, and score. @ui edits only the files for the screen. And @verifier only writes tests, running them until every one passes.",
+  "say": "The Snake game has three roles. We named them in the prompt; if you don't, the coordinator decides on its own how many helpers to add and which files each one owns. logic edits only snake dot J S: movement, food, collisions, and score. U I edits only the files for the screen. And verifier only writes tests, running them until every one passes."
+ },
+ {
+  "id": "s6",
+  "name": "The prompt",
+  "chapter": "/swarm",
+  "text": "The first half of the prompt describes the game: plain HTML, CSS, and JavaScript, no npm or external CDN, and it must open by double-clicking index.html. Arrow keys steer, and the screen shows the score, the best score, and a Play Again button. The second half splits the work, and asks for a list of files and the test results.",
+  "say": "The first half of the prompt describes the game: plain H T M L, C S S, and JavaScript, no N P M or external C D N, and it must open by double-clicking index dot H T M L. Arrow keys steer, and the screen shows the score, the best score, and a Play Again button. The second half splits the work, and asks for a list of files and the test results."
+ },
+ {
+  "id": "s7",
+  "name": "Play a round",
+  "chapter": "/swarm",
+  "text": "Passing tests doesn't mean the game is fun. Double-click index.html and play around. Check five things: the snake turns, grows when it eats, stops when it crashes, keeps the best score after a refresh, and restarts with Play Again. If something's wrong, just tell the AI what you see.",
+  "say": "Passing tests doesn't mean the game is fun. Double-click index dot H T M L and play around. Check five things: the snake turns, grows when it eats, stops when it crashes, keeps the best score after a refresh, and restarts with Play Again. If something's wrong, just tell the A I what you see."
+ },
+ {
+  "id": "s8",
+  "name": "Preview",
+  "chapter": "/swarm",
+  "text": "/swarm is a Preview feature, and it uses your quota faster than a normal conversation. If /swarm doesn't appear when you type a slash, delete it from the start of the prompt, and a single AI will build the same game on its own.",
+  "say": "slash swarm is a Preview feature, and it uses your quota faster than a normal conversation. If slash swarm doesn't appear when you type a slash, delete it from the start of the prompt, and a single A I will build the same game on its own."
+ },
+ {
+  "id": "s9",
+  "name": "Install gh",
+  "chapter": "GitHub CLI",
+  "text": "Step 2: install GitHub CLI, or gh. It's GitHub's official command-line tool, and the AI uses it to sign you in, create a repository, and turn on Pages. If you installed it in Unit 01, the AI just reports the version. If it was just installed, close Antigravity completely and reopen it.",
+  "say": "Step 2: install GitHub C L I, or G H. It's GitHub's official command-line tool, and the A I uses it to sign you in, create a repository, and turn on Pages. If you installed it in Unit one, the A I just reports the version. If it was just installed, close Anti-gravity completely and reopen it."
+ },
+ {
+  "id": "s10",
+  "name": "Sign in",
+  "chapter": "GitHub CLI",
+  "text": "Next, the AI signs you in with gh, with no Personal Access Token. It shows you a one-time code and a sign-in link. Enter the code in your browser and approve, and the AI confirms you're signed in, then sets git's email to GitHub's noreply address.",
+  "say": "Next, the A I signs you in with G H, with no Personal Access Token. It shows you a one-time code and a sign-in link. Enter the code in your browser and approve, and the A I confirms you're signed in, then sets git's email to GitHub's no-reply address."
+ },
+ {
+  "id": "s11",
+  "name": "Publish",
+  "chapter": "Publish",
+  "text": "Step 3: publish to GitHub Pages. The Snake game is plain HTML, so there's no build step. The prompt has four steps: check the sign-in, make the first commit, create a public repository and push, and turn on Pages. The AI asks you to confirm the repository name first, then gives you the link. It goes live in a minute or two.",
+  "say": "Step 3: publish to GitHub Pages. The Snake game is plain H T M L, so there's no build step. The prompt has four steps: check the sign-in, make the first commit, create a public repository and push, and turn on Pages. The A I asks you to confirm the repository name first, then gives you the link. It goes live in a minute or two."
+ },
+ {
+  "id": "s12",
+  "name": "Cautions",
+  "chapter": "Publish",
+  "text": "Two cautions. A public repository is visible to everyone, so keep passwords, keys, and private data out of it. And on a shared computer, ask the AI to run gh auth logout when you're done. To publish the Memory Match game from Unit 01, remember it's a Vite project: build it first, then publish with GitHub Actions.",
+  "say": "Two cautions. A public repository is visible to everyone, so keep passwords, keys, and private data out of it. And on a shared computer, ask the A I to run G H auth logout when you're done. To publish the Memory Match game from Unit one, remember it's a Vite project: build it first, then publish with GitHub Actions."
+ },
+ {
+  "id": "s13",
+  "name": "Challenge",
+  "chapter": "Challenge",
+  "text": "The optional challenge is Sky Glider, a flight game made for practicing /swarm. Four roles each own their own files, and add an aurora sky, updrafts, a timed leaderboard, and the matching tests. It uses ES modules, so ask the AI to start a local web server to play it.",
+  "say": "The optional challenge is Sky Glider, a flight game made for practicing slash swarm. Four roles each own their own files, and add an aurora sky, updrafts, a timed leaderboard, and the matching tests. It uses E S modules, so ask the A I to start a local web server to play it."
+ },
+ {
+  "id": "s14",
+  "name": "Recap",
+  "chapter": "Recap",
+  "text": "To recap: /swarm gives each helper its own files, and reports only after the checks pass. gh lets the AI sign you in, create a repository, and turn on Pages. In the next unit, /browser lets the AI fill in a web form for you.",
+  "say": "To recap: slash swarm gives each helper its own files, and reports only after the checks pass. G H lets the A I sign you in, create a repository, and turn on Pages. In the next unit, slash browser lets the A I fill in a web form for you."
+ }
+]

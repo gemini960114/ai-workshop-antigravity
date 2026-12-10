@@ -1,0 +1,320 @@
+1
+00:00:00,800 --> 00:00:04,182
+Does the game you built only
+run on your own computer?
+
+2
+00:00:04,182 --> 00:00:08,566
+In this unit, a small team of AI
+helpers builds a Snake game together,
+
+3
+00:00:08,566 --> 00:00:11,071
+and then you publish it to GitHub Pages,
+
+4
+00:00:11,071 --> 00:00:13,765
+so a friend can play
+it from a single link.
+
+5
+00:00:14,700 --> 00:00:18,129
+There are three steps today:
+build Snake with /swarm,
+
+6
+00:00:18,129 --> 00:00:22,010
+install GitHub CLI and sign in,
+and publish the game online.
+
+7
+00:00:22,010 --> 00:00:25,051
+There's also an optional
+flight-game challenge.
+
+8
+00:00:25,051 --> 00:00:27,638
+This unit doesn't use the course folder:
+
+9
+00:00:27,638 --> 00:00:31,326
+create an empty folder called
+my-snake-game in Documents,
+
+10
+00:00:31,326 --> 00:00:33,202
+and open it with Open Folder.
+
+11
+00:00:34,167 --> 00:00:38,555
+Before you start, you need three things:
+Git and Node.js from Unit 01,
+
+12
+00:00:38,555 --> 00:00:43,194
+a free GitHub account, and the slash
+commands from the Unit 01 Supplement.
+
+13
+00:00:43,194 --> 00:00:47,457
+/swarm works the same way:
+type it at the very start of the message.
+
+14
+00:00:48,400 --> 00:00:52,206
+/swarm sends a team of AI
+helpers to work at the same time.
+
+15
+00:00:52,206 --> 00:00:55,947
+A coordinator splits the work
+and checks the final result,
+
+16
+00:00:55,947 --> 00:01:00,657
+and each role edits only its own files,
+so nobody overwrites anyone else.
+
+17
+00:01:01,600 --> 00:01:03,698
+The Snake game has three roles.
+
+18
+00:01:03,698 --> 00:01:06,541
+We named them in the prompt; if you don't,
+
+19
+00:01:06,541 --> 00:01:11,888
+the coordinator decides on its own how
+many helpers to add and which files each
+
+20
+00:01:11,888 --> 00:01:12,497
+one owns.
+
+21
+00:01:12,497 --> 00:01:16,965
+@logic edits only snake.js: movement,
+food, collisions, and score.
+
+22
+00:01:16,965 --> 00:01:19,672
+@ui edits only the files for the screen.
+
+23
+00:01:19,672 --> 00:01:24,342
+And @verifier only writes tests,
+running them until every one passes.
+
+24
+00:01:25,300 --> 00:01:30,578
+The first half of the prompt describes
+the game: plain HTML, CSS, and JavaScript,
+
+25
+00:01:30,578 --> 00:01:35,204
+no npm or external CDN, and it must
+open by double-clicking index.html.
+
+26
+00:01:35,204 --> 00:01:39,439
+Arrow keys steer, and the screen
+shows the score, the best score,
+
+27
+00:01:39,439 --> 00:01:41,002
+and a Play Again button.
+
+28
+00:01:41,002 --> 00:01:46,410
+The second half splits the work, and asks
+for a list of files and the test results.
+
+29
+00:01:47,367 --> 00:01:50,376
+Passing tests doesn't
+mean the game is fun.
+
+30
+00:01:50,376 --> 00:01:53,174
+Double-click index.html and play around.
+
+31
+00:01:53,174 --> 00:01:58,632
+Check five things: the snake turns,
+grows when it eats, stops when it crashes,
+
+32
+00:01:58,632 --> 00:02:03,320
+keeps the best score after a refresh,
+and restarts with Play Again.
+
+33
+00:02:03,320 --> 00:02:06,958
+If something's wrong,
+just tell the AI what you see.
+
+34
+00:02:07,900 --> 00:02:09,617
+/swarm is a Preview feature,
+
+35
+00:02:09,617 --> 00:02:13,113
+and it uses your quota faster
+than a normal conversation.
+
+36
+00:02:13,113 --> 00:02:15,995
+If /swarm doesn't appear
+when you type a slash,
+
+37
+00:02:15,995 --> 00:02:18,387
+delete it from the start of the prompt,
+
+38
+00:02:18,387 --> 00:02:21,576
+and a single AI will build
+the same game on its own.
+
+39
+00:02:22,533 --> 00:02:24,829
+Step 2: install GitHub CLI, or gh.
+
+40
+00:02:24,829 --> 00:02:29,960
+It's GitHub's official command-line tool,
+and the AI uses it to sign you in,
+
+41
+00:02:29,960 --> 00:02:32,593
+create a repository, and turn on Pages.
+
+42
+00:02:32,593 --> 00:02:36,914
+If you installed it in Unit 01,
+the AI just reports the version.
+
+43
+00:02:36,914 --> 00:02:41,573
+If it was just installed, close
+Antigravity completely and reopen it.
+
+44
+00:02:42,533 --> 00:02:46,591
+Next, the AI signs you in with gh,
+with no Personal Access Token.
+
+45
+00:02:46,591 --> 00:02:49,588
+It shows you a one-time
+code and a sign-in link.
+
+46
+00:02:49,588 --> 00:02:52,272
+Enter the code in your
+browser and approve,
+
+47
+00:02:52,272 --> 00:02:54,582
+and the AI confirms you're signed in,
+
+48
+00:02:54,582 --> 00:02:57,704
+then sets git's email to
+GitHub's noreply address.
+
+49
+00:02:58,667 --> 00:03:00,719
+Step 3: publish to GitHub Pages.
+
+50
+00:03:00,719 --> 00:03:04,246
+The Snake game is plain HTML,
+so there's no build step.
+
+51
+00:03:04,246 --> 00:03:08,606
+The prompt has four steps:
+check the sign-in, make the first commit,
+
+52
+00:03:08,606 --> 00:03:12,133
+create a public repository and push,
+and turn on Pages.
+
+53
+00:03:12,133 --> 00:03:17,135
+The AI asks you to confirm the repository
+name first, then gives you the link.
+
+54
+00:03:17,135 --> 00:03:19,187
+It goes live in a minute or two.
+
+55
+00:03:20,133 --> 00:03:21,005
+Two cautions.
+
+56
+00:03:21,005 --> 00:03:25,564
+A public repository is visible to
+everyone, so keep passwords, keys,
+
+57
+00:03:25,564 --> 00:03:27,374
+and private data out of it.
+
+58
+00:03:27,374 --> 00:03:32,470
+And on a shared computer, ask the AI
+to run gh auth logout when you're done.
+
+59
+00:03:32,470 --> 00:03:37,566
+To publish the Memory Match game from
+Unit 01, remember it's a Vite project:
+
+60
+00:03:37,566 --> 00:03:40,852
+build it first,
+then publish with GitHub Actions.
+
+61
+00:03:41,800 --> 00:03:47,060
+The optional challenge is Sky Glider,
+a flight game made for practicing /swarm.
+
+62
+00:03:47,060 --> 00:03:51,655
+Four roles each own their own files,
+and add an aurora sky, updrafts,
+
+63
+00:03:51,655 --> 00:03:54,585
+a timed leaderboard,
+and the matching tests.
+
+64
+00:03:54,585 --> 00:03:59,446
+It uses ES modules, so ask the AI to
+start a local web server to play it.
+
+65
+00:04:00,400 --> 00:04:04,015
+To recap: /swarm gives
+each helper its own files,
+
+66
+00:04:04,015 --> 00:04:06,893
+and reports only after the checks pass.
+
+67
+00:04:06,893 --> 00:04:11,836
+gh lets the AI sign you in,
+create a repository, and turn on Pages.
+
+68
+00:04:11,836 --> 00:04:16,705
+In the next unit, /browser lets
+the AI fill in a web form for you.

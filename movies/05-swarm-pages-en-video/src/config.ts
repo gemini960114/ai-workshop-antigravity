@@ -1,0 +1,11 @@
+// One place for the choices made in the Q&A. Everything visual reads from here.
+export type ThemeName = "broadcast" | "blueprint" | "kraft" | "light";
+export type TransitionName = "fade" | "fadeScale" | "cut" | "slide" | "scanline";
+
+export const CONFIG = {
+  theme: "kraft" as ThemeName,
+  transition: "fade" as TransitionName, // soft 8-frame fade in/out (default; the user's favourite)
+  brand: "AI Workshop · Unit 05", // small footer tag on the backdrop
+  sourceTag: "", // e.g. "Source: SAFES × NCHC brochure · SC26" (top-left on every scene when non-empty)
+  cjk: false, // true when any on-screen text is Chinese: run scripts/subset_font.py first
+};

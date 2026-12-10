@@ -1,0 +1,125 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "name": "開場",
+   "chapter": "開場",
+   "lead": 0.8,
+   "audio": 12.373,
+   "tail": 0.7
+  },
+  {
+   "id": "s2",
+   "name": "沒有標準答案",
+   "chapter": "開場",
+   "lead": 0.5,
+   "audio": 14.098,
+   "tail": 0.7
+  },
+  {
+   "id": "s3",
+   "name": "AI 不能代勞",
+   "chapter": "開場",
+   "lead": 0.5,
+   "audio": 12.917,
+   "tail": 0.7
+  },
+  {
+   "id": "s4",
+   "name": "豬舍裡的咳嗽聲",
+   "chapter": "情境",
+   "lead": 0.5,
+   "audio": 15.225,
+   "tail": 0.7
+  },
+  {
+   "id": "s5",
+   "name": "找出哪一欄",
+   "chapter": "情境",
+   "lead": 0.5,
+   "audio": 15.66,
+   "tail": 0.7
+  },
+  {
+   "id": "s6",
+   "name": "課堂版：6 個豬欄",
+   "chapter": "課堂任務",
+   "lead": 0.5,
+   "audio": 15.446,
+   "tail": 0.7
+  },
+  {
+   "id": "s7",
+   "name": "怎麼驗收",
+   "chapter": "課堂任務",
+   "lead": 0.5,
+   "audio": 16.452,
+   "tail": 0.7
+  },
+  {
+   "id": "s8",
+   "name": "器材與咳嗽聲",
+   "chapter": "分組",
+   "lead": 0.5,
+   "audio": 15.54,
+   "tail": 0.7
+  },
+  {
+   "id": "s9",
+   "name": "先約定介面",
+   "chapter": "分組",
+   "lead": 0.5,
+   "audio": 16.916,
+   "tail": 0.7
+  },
+  {
+   "id": "s10",
+   "name": "先讀這些",
+   "chapter": "先讀",
+   "lead": 0.5,
+   "audio": 18.441,
+   "tail": 0.7
+  },
+  {
+   "id": "s11",
+   "name": "建議的關卡",
+   "chapter": "關卡",
+   "lead": 0.5,
+   "audio": 21.459,
+   "tail": 0.7
+  },
+  {
+   "id": "s12",
+   "name": "起手 prompt：讀懂、釐清",
+   "chapter": "起手 PROMPT",
+   "lead": 0.5,
+   "audio": 13.857,
+   "tail": 0.7
+  },
+  {
+   "id": "s13",
+   "name": "起手 prompt：模擬、分析",
+   "chapter": "起手 PROMPT",
+   "lead": 0.5,
+   "audio": 15.15,
+   "tail": 0.7
+  },
+  {
+   "id": "s14",
+   "name": "線索與注意事項",
+   "chapter": "注意",
+   "lead": 0.5,
+   "audio": 19.162,
+   "tail": 0.7
+  },
+  {
+   "id": "s15",
+   "name": "這個專題要練的事",
+   "chapter": "總結",
+   "lead": 0.5,
+   "audio": 19.854,
+   "tail": 4.0
+  }
+ ]
+}

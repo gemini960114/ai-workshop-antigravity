@@ -1,0 +1,117 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "name": "Opening",
+   "chapter": "Opening",
+   "lead": 0.8,
+   "audio": 12.715,
+   "tail": 0.7
+  },
+  {
+   "id": "s2",
+   "name": "Three steps",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 18.252,
+   "tail": 0.7
+  },
+  {
+   "id": "s3",
+   "name": "Before you start",
+   "chapter": "Opening",
+   "lead": 0.5,
+   "audio": 13.04,
+   "tail": 0.7
+  },
+  {
+   "id": "s4",
+   "name": "What /swarm does",
+   "chapter": "/swarm",
+   "lead": 0.5,
+   "audio": 12.007,
+   "tail": 0.7
+  },
+  {
+   "id": "s5",
+   "name": "Three roles",
+   "chapter": "/swarm",
+   "lead": 0.5,
+   "audio": 22.492,
+   "tail": 0.7
+  },
+  {
+   "id": "s6",
+   "name": "The prompt",
+   "chapter": "/swarm",
+   "lead": 0.5,
+   "audio": 20.86,
+   "tail": 0.7
+  },
+  {
+   "id": "s7",
+   "name": "Play a round",
+   "chapter": "/swarm",
+   "lead": 0.5,
+   "audio": 19.341,
+   "tail": 0.7
+  },
+  {
+   "id": "s8",
+   "name": "Preview",
+   "chapter": "/swarm",
+   "lead": 0.5,
+   "audio": 13.426,
+   "tail": 0.7
+  },
+  {
+   "id": "s9",
+   "name": "Install gh",
+   "chapter": "GitHub CLI",
+   "lead": 0.5,
+   "audio": 18.79,
+   "tail": 0.7
+  },
+  {
+   "id": "s10",
+   "name": "Sign in",
+   "chapter": "GitHub CLI",
+   "lead": 0.5,
+   "audio": 14.921,
+   "tail": 0.7
+  },
+  {
+   "id": "s11",
+   "name": "Publish",
+   "chapter": "Publish",
+   "lead": 0.5,
+   "audio": 20.27,
+   "tail": 0.7
+  },
+  {
+   "id": "s12",
+   "name": "Cautions",
+   "chapter": "Publish",
+   "lead": 0.5,
+   "audio": 20.469,
+   "tail": 0.7
+  },
+  {
+   "id": "s13",
+   "name": "Challenge",
+   "chapter": "Challenge",
+   "lead": 0.5,
+   "audio": 17.396,
+   "tail": 0.7
+  },
+  {
+   "id": "s14",
+   "name": "Recap",
+   "chapter": "Recap",
+   "lead": 0.5,
+   "audio": 16.055,
+   "tail": 4.0
+  }
+ ]
+}

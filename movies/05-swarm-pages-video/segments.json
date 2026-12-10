@@ -1,0 +1,100 @@
+[
+ {
+  "id": "s1",
+  "name": "開場",
+  "chapter": "開場",
+  "text": "做好的遊戲只能在自己電腦上玩？這個單元請一組 AI 小幫手分工做出貪食蛇，再把它發布到 GitHub Pages，給朋友一個網址就能玩。",
+  "say": "做好的遊戲只能在自己電腦上玩？這個單元請一組 A I 小幫手分工做出貪食蛇，再把它發布到 GitHub Pages，給朋友一個網址就能玩。"
+ },
+ {
+  "id": "s2",
+  "name": "三個步驟",
+  "chapter": "開場",
+  "text": "今天分三步：用 /swarm 分工做貪食蛇、安裝 GitHub CLI 並登入、把遊戲發布上網，最後還有一個選做的飛行遊戲挑戰。這個單元不在課程資料夾裡操作，請在「文件」裡建一個空資料夾 my-snake-game，用 Open Folder 開啟。",
+  "say": "今天分三步：用斜線 swarm 分工做貪食蛇、安裝 GitHub C L I 並登入、把遊戲發布上網，最後還有一個選做的飛行遊戲挑戰。這個單元不在課程資料夾裡操作，請在「文件」裡建一個空資料夾 my snake game，用 Open Folder 開啟。"
+ },
+ {
+  "id": "s3",
+  "name": "開始之前",
+  "chapter": "開場",
+  "text": "開始之前準備三件事：單元 01 裝好的 Git 和 Node.js、一個免費的 GitHub 帳號，還有單元 01 補充學過的斜線指令。/swarm 的用法一樣，打在句子最前面。",
+  "say": "開始之前準備三件事：單元零一裝好的 Git 和 Node 點 J S、一個免費的 GitHub 帳號，還有單元零一補充學過的斜線指令。斜線 swarm 的用法一樣，打在句子最前面。"
+ },
+ {
+  "id": "s4",
+  "name": "什麼是 /swarm",
+  "chapter": "/swarm 分工",
+  "text": "/swarm 會派出一組 AI 小幫手同時工作。協調者負責拆工作和最後驗收，每個角色只能改自己負責的檔案，避免互相覆蓋。",
+  "say": "斜線 swarm 會派出一組 A I 小幫手同時工作。協調者負責拆工作和最後驗收，每個角色只能改自己負責的檔案，避免互相覆蓋。"
+ },
+ {
+  "id": "s5",
+  "name": "三個角色",
+  "chapter": "/swarm 分工",
+  "text": "貪食蛇分成三個角色，這是我們在 prompt 裡指定的；沒指定的話，協調者會自己決定派幾個、各管哪些檔案。@logic 只改 snake.js，管移動、食物、碰撞和計分；@ui 只改畫面相關的檔案；@verifier 只寫測試，執行到全部通過才回報。",
+  "say": "貪食蛇分成三個角色，這是我們在 prompt 裡指定的；沒指定的話，協調者會自己決定派幾個、各管哪些檔案。logic 只改 snake 點 J S，管移動、食物、碰撞和計分；U I 只改畫面相關的檔案；verifier 只寫測試，執行到全部通過才回報。"
+ },
+ {
+  "id": "s6",
+  "name": "Prompt",
+  "chapter": "/swarm 分工",
+  "text": "Prompt 前半段寫遊戲需求：純 HTML、CSS、JavaScript，不用 npm 或外部 CDN，雙擊 index.html 就能開；方向鍵控制，畫面要有分數、最高分和再玩一次。後半段寫分工，最後要求列出檔案清單和測試結果。",
+  "say": "Prompt 前半段寫遊戲需求：純 H T M L、C S S、JavaScript，不用 N P M 或外部 C D N，雙擊 index 點 H T M L 就能開；方向鍵控制，畫面要有分數、最高分和再玩一次。後半段寫分工，最後要求列出檔案清單和測試結果。"
+ },
+ {
+  "id": "s7",
+  "name": "自己玩一輪",
+  "chapter": "/swarm 分工",
+  "text": "測試通過不代表好玩。請自己雙擊 index.html 玩一輪，檢查五件事：方向鍵能轉彎、吃到會變長、撞到會結束、重新整理後最高分還在、再玩一次能重開。哪裡不對，就把看到的狀況告訴 AI。",
+  "say": "測試通過不代表好玩。請自己雙擊 index 點 H T M L 玩一輪，檢查五件事：方向鍵能轉彎、吃到會變長、撞到會結束、重新整理後最高分還在、再玩一次能重開。哪裡不對，就把看到的狀況告訴 A I。"
+ },
+ {
+  "id": "s8",
+  "name": "Preview 功能",
+  "chapter": "/swarm 分工",
+  "text": "/swarm 目前是 Preview 功能，額度消耗比一般對話快。如果打了斜線卻找不到 /swarm，把前面的 /swarm 刪掉，由一個 AI 自己做完同一個遊戲。",
+  "say": "斜線 swarm 目前是 Preview 功能，額度消耗比一般對話快。如果打了斜線卻找不到斜線 swarm，把前面的斜線 swarm 刪掉，由一個 A I 自己做完同一個遊戲。"
+ },
+ {
+  "id": "s9",
+  "name": "安裝 gh",
+  "chapter": "GitHub CLI",
+  "text": "Step 2 安裝 GitHub CLI，也就是 gh，GitHub 官方的命令列工具，AI 用它幫你登入、建立 repo、開啟 Pages。單元 01 裝過的話，AI 只會回報版本；剛裝好的話，請完全關閉 Antigravity 再重新開啟。",
+  "say": "Step 2 安裝 GitHub C L I，也就是 G H，GitHub 官方的命令列工具，A I 用它幫你登入、建立 repo、開啟 Pages。單元零一裝過的話，A I 只會回報版本；剛裝好的話，請完全關閉 Antigravity 再重新開啟。"
+ },
+ {
+  "id": "s10",
+  "name": "登入 GitHub",
+  "chapter": "GitHub CLI",
+  "text": "接著請 AI 用 gh 登入，不需要 Personal Access Token。AI 會給你一組一次性驗證碼和登入網址，在瀏覽器輸入並授權後，AI 會確認登入成功，並把 git 的 email 設成 GitHub 提供的 noreply 信箱。",
+  "say": "接著請 A I 用 G H 登入，不需要 Personal Access Token。A I 會給你一組一次性驗證碼和登入網址，在瀏覽器輸入並授權後，A I 會確認登入成功，並把 git 的 email 設成 GitHub 提供的 no reply 信箱。"
+ },
+ {
+  "id": "s11",
+  "name": "發布到 Pages",
+  "chapter": "發布上網",
+  "text": "Step 3 發布到 GitHub Pages。貪食蛇是純 HTML，不需要建置。Prompt 分四步：確認已登入、建立第一次 commit、建立公開 repo 並推送、開啟 Pages。AI 會先讓你確認 repo 名稱，最後給你網址，大約一到兩分鐘後生效。",
+  "say": "Step 3 發布到 GitHub Pages。貪食蛇是純 H T M L，不需要建置。Prompt 分四步：確認已登入、建立第一次 commit、建立公開 repo 並推送、開啟 Pages。A I 會先讓你確認 repo 名稱，最後給你網址，大約一到兩分鐘後生效。"
+ },
+ {
+  "id": "s12",
+  "name": "發布注意事項",
+  "chapter": "發布上網",
+  "text": "發布前後要注意：公開 repo 任何人都看得到，密碼、金鑰、私人資料不要放進去；在公用電腦上，用完請 AI 執行 gh auth logout 登出。想發布單元 01 的記憶翻牌，它是 Vite 專案，要先建置，再用 GitHub Actions 發布。",
+  "say": "發布前後要注意：公開 repo 任何人都看得到，密碼、金鑰、私人資料不要放進去；在公用電腦上，用完請 A I 執行 G H auth logout 登出。想發布單元零一的記憶翻牌，它是 Vite 專案，要先建置，再用 GitHub Actions 發布。"
+ },
+ {
+  "id": "s13",
+  "name": "挑戰：天際滑翔",
+  "chapter": "挑戰",
+  "text": "選做挑戰是天際滑翔，一個專為練習 /swarm 做的飛行遊戲。四個角色各管各的檔案，分別加上極光夜空、上升氣流、計時排行榜和對應的測試。它用 ES modules，要請 AI 啟動本機伺服器才能玩。",
+  "say": "選做挑戰是天際滑翔，一個專為練習斜線 swarm 做的飛行遊戲。四個角色各管各的檔案，分別加上極光夜空、上升氣流、計時排行榜和對應的測試。它用 E S modules，要請 A I 啟動本機伺服器才能玩。"
+ },
+ {
+  "id": "s14",
+  "name": "學到的事",
+  "chapter": "結尾",
+  "text": "整理一下：/swarm 讓小幫手各管各的檔案，驗收通過才回報；gh 讓 AI 幫你登入、建立 repo、開啟 Pages。下一個單元，我們用 /browser 讓 AI 幫你填網頁表單。",
+  "say": "整理一下：斜線 swarm 讓小幫手各管各的檔案，驗收通過才回報；G H 讓 A I 幫你登入、建立 repo、開啟 Pages。下一個單元，我們用斜線 browser 讓 A I 幫你填網頁表單。"
+ }
+]
