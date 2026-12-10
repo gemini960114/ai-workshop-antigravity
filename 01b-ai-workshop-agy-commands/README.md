@@ -8,7 +8,7 @@ Learn the handful of Antigravity commands you will use every day: three symbols 
 
 > 📥 **Unit Slides**: [Download 01b-agy-commands.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01b-agy-commands.pptx) (16 slides, with speaker notes; Chinese only, no English version yet)
 
-> 📝 This unit has no tutorial video yet; follow this page step by step.
+> 🎬 **Tutorial Video**: [Unit 01 Supplement | Antigravity Commands & Built-in Skills](https://youtu.be/XtWJV4g-83o) (YouTube, 4 min 40 sec, English narration with English subtitles; [Chinese version](https://youtu.be/KugWeuQGfqY))
 
 | Step | Content | Est. Time |
 | :--- | :--- | :---: |

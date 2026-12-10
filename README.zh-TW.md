@@ -45,17 +45,17 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | --- | --- | --- |
 | 00 | [00-cloud-vs-local.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.pptx) | [YouTube](https://youtu.be/QkUmEnTtMl4) |
 | 01 | [01-antigravity.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.pptx) | [YouTube](https://youtu.be/PQEkjWiNC5o) |
-| 01 補充 | [01b-agy-commands.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01b-agy-commands.pptx) | — |
+| 01 補充 | [01b-agy-commands.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01b-agy-commands.pptx) | [YouTube](https://youtu.be/KugWeuQGfqY) |
 | 02 | [02-frontend-design.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.pptx) | [YouTube](https://youtu.be/qVPdYf5CD2A) |
 | 03 | [03-office-skills.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.pptx) | [YouTube](https://youtu.be/FwIpKAJ2-vk) |
 | 04 | [04-voucher-ocr.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.pptx) | [YouTube](https://youtu.be/XOs_Pf7QyjA) |
-| 05 | [05-swarm-pages.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/05-swarm-pages.pptx) | — |
-| 06 | [06-browser-forms.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-browser-forms.pptx) | — |
-| 07 | [07-codebase.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-codebase.pptx) | — |
-| 08 | [08-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx) | — |
-| 09 | [09-sound-localization.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-sound-localization.pptx) | — |
+| 05 | [05-swarm-pages.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/05-swarm-pages.pptx) | [YouTube](https://youtu.be/TO8hLFYpBo0) |
+| 06 | [06-browser-forms.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-browser-forms.pptx) | [YouTube](https://youtu.be/5Whgi3MvX2g) |
+| 07 | [07-codebase.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-codebase.pptx) | [YouTube](https://youtu.be/JWwgXe90UF4) |
+| 08 | [08-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx) | [YouTube](https://youtu.be/Zr0-bcUNFyE) |
+| 09 | [09-sound-localization.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-sound-localization.pptx) | [YouTube](https://youtu.be/g_-fL8TNlGk) |
 
-單元 01 補充和單元 05–09 的簡報只有中文版，目前還沒有影片。
+單元 01 補充和單元 05–09 的簡報只有中文版；每個單元都有中文和英文的教學影片。
 
 
 ## 事前準備

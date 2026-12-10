@@ -6,7 +6,9 @@ Every earlier unit had steps and expected results. This one does not. Each team 
 
 > 📥 **Unit Slides**: [Download 09-sound-localization.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-sound-localization.pptx) (15 slides, with speaker notes; Chinese only, no English version yet)
 
-> 📝 This is an open-ended project with no video and no single right answer. As a guide, half a day (about 3 hours) is enough for Levels 1–2, and a full day lets you try Levels 3–4.
+> 🎬 **Tutorial Video**: [Unit 09 | Team Project: Locate a Sound](https://youtu.be/1ZrlVmRaub8) (YouTube, 4 min 49 sec, English narration with English subtitles; [Chinese version](https://youtu.be/g_-fL8TNlGk))
+
+> 📝 This is an open-ended project with no single right answer. As a guide, half a day (about 3 hours) is enough for Levels 1–2, and a full day lets you try Levels 3–4.
 
 | Section | What it covers |
 | :--- | :--- |

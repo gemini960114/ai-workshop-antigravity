@@ -39,21 +39,21 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 
 ## Slides & Tutorial Videos
 
-Units 00–04 have **English and Traditional Chinese versions** of their slide decks (with speaker notes) and narrated tutorial videos. The Unit 01 Supplement and Units 05–09 have a Traditional Chinese slide deck (with speaker notes) but no English deck or video yet. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
+Every unit has narrated tutorial videos in **English and Traditional Chinese**. Units 00–04 also have English and Traditional Chinese slide decks (with speaker notes); the Unit 01 Supplement and Units 05–09 have a Traditional Chinese slide deck only. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
 
 | Unit | Slides | Video |
 | --- | --- | --- |
 | 00 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/00-cloud-vs-local.pptx) | [English](https://youtu.be/sLCBtmZAz2c) (2:00, English subtitles) · [中文](https://youtu.be/QkUmEnTtMl4) |
 | 01 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01-antigravity.pptx) | [English](https://youtu.be/72oCyg8MDLg) (3:59, English subtitles) · [中文](https://youtu.be/PQEkjWiNC5o) |
-| 01 Supplement | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01b-agy-commands.pptx) (Chinese only) | — |
+| 01 Supplement | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01b-agy-commands.pptx) (Chinese only) | [English](https://youtu.be/XtWJV4g-83o) (4:40, English subtitles) · [中文](https://youtu.be/KugWeuQGfqY) |
 | 02 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/02-frontend-design.pptx) | [English](https://youtu.be/86bsVsh2tXw) (3:02, English subtitles) · [中文](https://youtu.be/qVPdYf5CD2A) |
 | 03 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/03-office-skills.pptx) | [English](https://youtu.be/sOIg3osiPU4) (3:34, English subtitles) · [中文](https://youtu.be/FwIpKAJ2-vk) |
 | 04 | [English](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.en.pptx) · [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/04-voucher-ocr.pptx) | [English](https://youtu.be/Kq0HLK2kIQg) (4:45, English subtitles) · [中文](https://youtu.be/XOs_Pf7QyjA) |
-| 05 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/05-swarm-pages.pptx) (Chinese only) | — |
-| 06 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-browser-forms.pptx) (Chinese only) | — |
-| 07 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-codebase.pptx) (Chinese only) | — |
-| 08 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx) (Chinese only) | — |
-| 09 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-sound-localization.pptx) (Chinese only) | — |
+| 05 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/05-swarm-pages.pptx) (Chinese only) | [English](https://youtu.be/qDTxW0jUAQY) (4:20, English subtitles) · [中文](https://youtu.be/TO8hLFYpBo0) |
+| 06 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-browser-forms.pptx) (Chinese only) | [English](https://youtu.be/AyYjy6OnowE) (4:55, English subtitles) · [中文](https://youtu.be/5Whgi3MvX2g) |
+| 07 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-codebase.pptx) (Chinese only) | [English](https://youtu.be/2aQK5H-qPf0) (4:29, English subtitles) · [中文](https://youtu.be/JWwgXe90UF4) |
+| 08 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx) (Chinese only) | [English](https://youtu.be/KW6RUEg_Eok) (5:18, English subtitles) · [中文](https://youtu.be/Zr0-bcUNFyE) |
+| 09 | [中文](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-sound-localization.pptx) (Chinese only) | [English](https://youtu.be/1ZrlVmRaub8) (4:49, English subtitles) · [中文](https://youtu.be/g_-fL8TNlGk) |
 
 English videos have English narration and English subtitles. Screen recordings and screenshots in them show the original Chinese demo, with English captions. Chinese videos have Traditional Chinese subtitles.
 

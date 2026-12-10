@@ -8,7 +8,7 @@
 
 > 📥 **本單元上課簡報**：[下載 06-browser-forms.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-browser-forms.pptx)（14 頁，含講者備註）
 
-> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
+> 🎬 **本單元教學影片**：[單元 06｜用 /browser 填網頁表單](https://youtu.be/5Whgi3MvX2g)（YouTube，4 分 38 秒，附繁體中文字幕；[英文版](https://youtu.be/AyYjy6OnowE)）
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |

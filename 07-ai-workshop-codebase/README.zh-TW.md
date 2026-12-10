@@ -8,7 +8,7 @@ GitHub 上有很多好用的開源工具，但 README 多半寫給工程師看�
 
 > 📥 **本單元上課簡報**：[下載 07-codebase.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-codebase.pptx)（11 頁，含講者備註）
 
-> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
+> 🎬 **本單元教學影片**：[單元 07｜讀懂並使用別人的程式碼](https://youtu.be/JWwgXe90UF4)（YouTube，3 分 51 秒，附繁體中文字幕；[英文版](https://youtu.be/2aQK5H-qPf0)）
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |

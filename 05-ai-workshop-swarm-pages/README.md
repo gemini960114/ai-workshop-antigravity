@@ -8,7 +8,7 @@ Send a small team of AI helpers to build a Snake game with `/swarm`, then instal
 
 > 📥 **Unit Slides**: [Download 05-swarm-pages.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/05-swarm-pages.pptx) (12 slides, with speaker notes; Chinese only, no English version yet)
 
-> 📝 This unit has no tutorial video yet; follow this page step by step.
+> 🎬 **Tutorial Video**: [Unit 05 | /swarm and GitHub Pages](https://youtu.be/qDTxW0jUAQY) (YouTube, 4 min 20 sec, English narration with English subtitles; [Chinese version](https://youtu.be/TO8hLFYpBo0))
 
 | Step | Content | Est. Time |
 | :--- | :--- | :---: |

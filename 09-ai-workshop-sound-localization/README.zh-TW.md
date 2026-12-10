@@ -6,7 +6,9 @@
 
 > 📥 **本單元上課簡報**：[下載 09-sound-localization.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-sound-localization.pptx)（15 頁，含講者備註）
 
-> 📝 本單元是開放式專題，沒有影片，也沒有標準答案。參考時間：半天（約 3 小時）可以做到關卡 1–2，一整天可以挑戰關卡 3–4。
+> 🎬 **本單元教學影片**：[單元 09｜分組專題：聽聲辨位](https://youtu.be/g_-fL8TNlGk)（YouTube，4 分 24 秒，附繁體中文字幕；[英文版](https://youtu.be/1ZrlVmRaub8)）
+
+> 📝 本單元是開放式專題，沒有標準答案。參考時間：半天（約 3 小時）可以做到關卡 1–2，一整天可以挑戰關卡 3–4。
 
 | 內容 | 說明 |
 | :--- | :--- |

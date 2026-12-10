@@ -6,7 +6,7 @@ Earlier units produced web pages, Excel workbooks, and slides. This unit goes on
 
 > 📥 **Unit Slides**: [Download 08-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx) (16 slides, with speaker notes; Chinese only, no English version yet)
 
-> 📝 This unit has no tutorial video yet; follow this page step by step.
+> 🎬 **Tutorial Video**: [Unit 08 | Make Animated Videos with Remotion](https://youtu.be/KW6RUEg_Eok) (YouTube, 5 min 18 sec, English narration with English subtitles; [Chinese version](https://youtu.be/Zr0-bcUNFyE))
 
 | Step | Content | Est. Time |
 | :--- | :--- | :---: |

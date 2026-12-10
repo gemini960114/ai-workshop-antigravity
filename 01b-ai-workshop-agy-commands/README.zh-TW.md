@@ -8,7 +8,7 @@
 
 > 📥 **本單元上課簡報**：[下載 01b-agy-commands.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/01b-agy-commands.pptx)（16 頁，含講者備註）
 
-> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
+> 🎬 **本單元教學影片**：[單元 01 補充｜Antigravity 常用指令與內建 Skills](https://youtu.be/KugWeuQGfqY)（YouTube，4 分 26 秒，附繁體中文字幕；[英文版](https://youtu.be/XtWJV4g-83o)）
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |

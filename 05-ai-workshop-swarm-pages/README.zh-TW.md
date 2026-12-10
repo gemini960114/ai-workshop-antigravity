@@ -8,7 +8,7 @@
 
 > 📥 **本單元上課簡報**：[下載 05-swarm-pages.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/05-swarm-pages.pptx)（12 頁，含講者備註）
 
-> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
+> 🎬 **本單元教學影片**：[單元 05｜/swarm 與 GitHub Pages](https://youtu.be/TO8hLFYpBo0)（YouTube，4 分 02 秒，附繁體中文字幕；[英文版](https://youtu.be/qDTxW0jUAQY)）
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |

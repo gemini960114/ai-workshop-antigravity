@@ -8,7 +8,7 @@ Timesheets, travel requests, event sign-ups… a lot of work is just copying inf
 
 > 📥 **Unit Slides**: [Download 06-browser-forms.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/06-browser-forms.pptx) (14 slides, with speaker notes; Chinese only, no English version yet)
 
-> 📝 This unit has no tutorial video yet; follow this page step by step.
+> 🎬 **Tutorial Video**: [Unit 06 | Filling Web Forms with /browser](https://youtu.be/AyYjy6OnowE) (YouTube, 4 min 55 sec, English narration with English subtitles; [Chinese version](https://youtu.be/5Whgi3MvX2g))
 
 | Step | Content | Est. Time |
 | :--- | :--- | :---: |

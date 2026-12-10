@@ -8,7 +8,7 @@ The project is Microsoft's **[MarkItDown](https://github.com/microsoft/markitdow
 
 > 📥 **Unit Slides**: [Download 07-codebase.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/07-codebase.pptx) (11 slides, with speaker notes; Chinese only, no English version yet)
 
-> 📝 This unit has no tutorial video yet; follow this page step by step.
+> 🎬 **Tutorial Video**: [Unit 07 | Understand and Use Someone Else's Code](https://youtu.be/2aQK5H-qPf0) (YouTube, 4 min 29 sec, English narration with English subtitles; [Chinese version](https://youtu.be/JWwgXe90UF4))
 
 | Step | Content | Est. Time |
 | :--- | :--- | :---: |

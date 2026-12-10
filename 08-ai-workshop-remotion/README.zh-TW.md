@@ -6,7 +6,7 @@
 
 > 📥 **本單元上課簡報**：[下載 08-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx)（16 頁，含講者備註）
 
-> 📝 本單元目前沒有教學影片，照這份手冊一步一步做即可。
+> 🎬 **本單元教學影片**：[單元 08｜用 Remotion 做動畫影片](https://youtu.be/Zr0-bcUNFyE)（YouTube，4 分 34 秒，附繁體中文字幕；[英文版](https://youtu.be/KW6RUEg_Eok)）
 
 | 步驟 | 內容 | 預估時間 |
 | :--- | :--- | :---: |
