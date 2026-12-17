@@ -77,4 +77,9 @@ features:
     details: 讀取機票行程單、航班取消／改簽信與登機證照片，比對衝突並填入沒有互動欄位的旅遊不便險理賠 PDF，再轉成圖片檢查。
     link: /zh-TW/guide/10_pdf_form
     linkText: 進入單元 10
+  - icon: 🏝️
+    title: 11. 參考現有網站做自己的互動網頁
+    details: 觀察範例網站的互動架構，不複製原始碼與素材，改用自己的 JSON 資料做出 2D 互動探索島，再迭代改版並加上資料檢查腳本。
+    link: /zh-TW/guide/11_web_inspired
+    linkText: 進入單元 11
 ---

@@ -77,4 +77,9 @@ features:
     details: Read an e-ticket, cancellation/rebooking emails, and a boarding pass photo to resolve conflicting details, fill a flat travel-delay insurance PDF form, and verify rendered pages by eye.
     link: /guide/10_pdf_form
     linkText: Go to Unit 10
+  - icon: 🏝️
+    title: 11. Build an Interactive App from a Reference Site
+    details: Study a live interactive island website's layout without copying its assets, build your own 2D interactive island map from JSON, iterate on UX, and add a data validation script.
+    link: /guide/11_web_inspired
+    linkText: Go to Unit 11
 ---

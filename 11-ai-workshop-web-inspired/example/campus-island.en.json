@@ -1,0 +1,140 @@
+{
+  "title": "Science Park Open House — Explorer Island",
+  "subtitle": "Six interactive stations and daily schedule (fictional workshop sample data)",
+  "eventDate": "2026-11-21",
+  "defaultWeather": "sunny",
+  "weatherOptions": [
+    "sunny",
+    "sunset",
+    "rain"
+  ],
+  "statusLabels": {
+    "open": "Open",
+    "scheduled": "Upcoming",
+    "delayed": "Delayed",
+    "closed": "Closed"
+  },
+  "spots": [
+    {
+      "id": "main-gate",
+      "name": "Welcome Promenade",
+      "category": "Info Desk",
+      "x": 20,
+      "y": 72,
+      "icon": "🏛️",
+      "hours": "09:00–17:00",
+      "status": "open",
+      "highlight": "Pick up your explorer map & stamp card",
+      "summary": "Main entrance check-in and accessibility desk with printed guides, lockers, and first-aid information."
+    },
+    {
+      "id": "ai-lab",
+      "name": "Future Computing Pavilion",
+      "category": "Indoor Exhibit",
+      "x": 38,
+      "y": 38,
+      "icon": "🤖",
+      "hours": "09:30–16:30",
+      "status": "open",
+      "highlight": "Hourly robotic-arm live demos",
+      "summary": "Air-conditioned indoor hall showcasing edge computing, interactive language-model kiosks, and automated inspection benches."
+    },
+    {
+      "id": "green-lawn",
+      "name": "Breeze Lawn Stage",
+      "category": "Outdoor Stage",
+      "x": 54,
+      "y": 64,
+      "icon": "🎵",
+      "hours": "10:00–16:30",
+      "status": "scheduled",
+      "highlight": "Acoustic music & short science talks",
+      "summary": "Open-air stage on the central lawn. Moves indoors or gets delayed in heavy rain—check live status before heading over."
+    },
+    {
+      "id": "maker-dock",
+      "name": "Maker Craft Pier",
+      "category": "Hands-on Lab",
+      "x": 76,
+      "y": 54,
+      "icon": "🛠️",
+      "hours": "10:00–16:00",
+      "status": "open",
+      "highlight": "30-minute laser-cut bookmark workshop",
+      "summary": "Beginner-friendly maker workshop open to families and visitors, capped at 20 seats per session."
+    },
+    {
+      "id": "eco-pond",
+      "name": "Eco Retention Wetland",
+      "category": "Outdoor Trail",
+      "x": 66,
+      "y": 26,
+      "icon": "🌿",
+      "hours": "09:00–17:00",
+      "status": "open",
+      "highlight": "Live water-sensor dashboard",
+      "summary": "Boardwalk loop combining rainwater retention with live environmental sensors showing dissolved oxygen and water temperature."
+    },
+    {
+      "id": "food-market",
+      "name": "Local Farm Food Market",
+      "category": "Food & Rest",
+      "x": 30,
+      "y": 56,
+      "icon": "🍱",
+      "hours": "11:00–16:30",
+      "status": "open",
+      "highlight": "Bring a reusable cup for a drink discount",
+      "summary": "Shaded seating area with local farm snacks, pour-over drinks, and rest stations."
+    }
+  ],
+  "schedule": [
+    {
+      "time": "10:00",
+      "spotId": "main-gate",
+      "title": "Opening Welcome & Stamp Card Pickup",
+      "status": "open"
+    },
+    {
+      "time": "11:30",
+      "spotId": "ai-lab",
+      "title": "Live AI Agent Showcase",
+      "status": "scheduled"
+    },
+    {
+      "time": "13:30",
+      "spotId": "green-lawn",
+      "title": "Science Stand-Up on the Lawn (Outdoor)",
+      "status": "scheduled"
+    },
+    {
+      "time": "15:00",
+      "spotId": "maker-dock",
+      "title": "Afternoon Laser-Cutting Session",
+      "status": "scheduled"
+    }
+  ],
+  "mascotTeam": [
+    {
+      "id": "chip-owl",
+      "name": "Chippy Owl",
+      "role": "Compute Navigator",
+      "icon": "🦉",
+      "bio": "A fictional park mascot stationed at the Future Computing Pavilion to introduce chips and software workflows."
+    },
+    {
+      "id": "dew-drop",
+      "name": "Dewdrop Pip",
+      "role": "Eco Observer",
+      "icon": "💧",
+      "bio": "A fictional water sprite at the Eco Retention Wetland who shares weather updates and water-saving tips."
+    },
+    {
+      "id": "gear-fox",
+      "name": "Sprocket Fox",
+      "role": "Maker Captain",
+      "icon": "🦊",
+      "bio": "A fictional mascot at the Maker Craft Pier who always carries a tape measure and toolbox for first-time builders."
+    }
+  ]
+}

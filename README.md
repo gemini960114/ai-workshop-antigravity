@@ -34,13 +34,14 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | [08 Make Animated Videos with Code](08-ai-workshop-remotion/) | Install the Remotion skill, make an intro, turn a CSV into a data animation, and export MP4 | Videos made with code: exact numbers, changes in one sentence, a new video from new data |
 | [09 Team Project: Locate a Sound](09-ai-workshop-sound-localization/) | Teams use a few phones to build a sound-source locator that finds which pen a coughing pig is in | Find a method in a paper, agree on interfaces before splitting work; the AI writes the code, you verify it by experiment |
 | [10 Filling In PDF Forms](10-ai-workshop-pdf-form/) | Read an e-ticket, cancellation/rebooking emails, and a boarding pass photo to fill in a blank travel-delay insurance PDF form | Cross-checking conflicting documents, filling flat non-interactive PDF forms, visual inspection, and keeping signatures blank |
+| [11 Build an Interactive App from a Reference Site](11-ai-workshop-web-inspired/) | Study a live interactive island website's layout, build your own 2D interactive island map from a JSON data file, iterate on UX, and add a data validation script | Draw inspiration without copying assets, separate JSON data from code, iterate step by step, and automate checks |
 
 
-> 📋 **Prompt Cheat Sheet**: All prompts used across the twelve units are collected in [`tutorial.md`](tutorial.md) so you can copy and paste them in order during the workshop.
+> 📋 **Prompt Cheat Sheet**: All prompts used across the thirteen units are collected in [`tutorial.md`](tutorial.md) so you can copy and paste them in order during the workshop.
 
 ## Slides & Tutorial Videos
 
-Every unit has narrated tutorial videos in **English and Traditional Chinese**. Units 00–04 also have English and Traditional Chinese slide decks (with speaker notes); the Unit 01 Supplement and Units 05–09 have a Traditional Chinese slide deck only. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
+Units 00–09 have narrated tutorial videos in **English and Traditional Chinese** (Units 10–11 do not have slide decks or videos yet). Units 00–04 also have English and Traditional Chinese slide decks (with speaker notes); the Unit 01 Supplement and Units 05–09 have a Traditional Chinese slide deck only. Each unit's README links to the English versions first; decks are in [`PPTX/`](PPTX/) and videos are on YouTube.
 
 | Unit | Slides | Video |
 | --- | --- | --- |
@@ -74,3 +75,4 @@ English videos have English narration and English subtitles. Screen recordings a
 - Unit 04's public repository only includes de-identified sample vouchers; real vouchers and accounting records are never stored on GitHub.
 - Unit 09 records sound with phone microphones: record only the clips you need, don't upload them to outside services, and delete them after practice. Don't visit a real pig barn to record sound either; pig farms have strict biosecurity rules.
 - Unit 10's public repository only includes de-identified sample itineraries, emails, and boarding passes; real insurance forms and personal data are never stored on GitHub.
+- In Unit 11, do not copy code, audio files, or character images from the reference site; use fictional data, your own or license-free assets, or Web Audio synthesized sounds.

@@ -21,6 +21,7 @@ const CHAPTERS = {
   '08-ai-workshop-remotion': '08_remotion',
   '09-ai-workshop-sound-localization': '09_sound_localization',
   '10-ai-workshop-pdf-form': '10_pdf_form',
+  '11-ai-workshop-web-inspired': '11_web_inspired',
 }
 
 // Page names from before the units were renumbered (when Antigravity

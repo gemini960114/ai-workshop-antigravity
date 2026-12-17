@@ -1,0 +1,140 @@
+{
+  "title": "科學園區開放日・探索島",
+  "subtitle": "六大主題站點與當日活動導覽（虛構教學範例資料）",
+  "eventDate": "2026-11-21",
+  "defaultWeather": "sunny",
+  "weatherOptions": [
+    "sunny",
+    "sunset",
+    "rain"
+  ],
+  "statusLabels": {
+    "open": "開放中",
+    "scheduled": "即將開始",
+    "delayed": "延後",
+    "closed": "暫停開放"
+  },
+  "spots": [
+    {
+      "id": "main-gate",
+      "name": "迎賓光廊廣場",
+      "category": "服務台",
+      "x": 20,
+      "y": 72,
+      "icon": "🏛️",
+      "hours": "09:00–17:00",
+      "status": "open",
+      "highlight": "領取探索地圖與集章手冊",
+      "summary": "園區入口報到處與無障礙服務中心，提供紙本導覽、寄物櫃與急救站資訊。"
+    },
+    {
+      "id": "ai-lab",
+      "name": "未來運算實驗館",
+      "category": "室內展館",
+      "x": 38,
+      "y": 38,
+      "icon": "🤖",
+      "hours": "09:30–16:30",
+      "status": "open",
+      "highlight": "每小時整點開放機械手臂示範",
+      "summary": "展示邊緣運算、語言模型互動終端機與自動化檢測示範台，冷氣室內場館。"
+    },
+    {
+      "id": "green-lawn",
+      "name": "微風草地舞台",
+      "category": "戶外活動",
+      "x": 54,
+      "y": 64,
+      "icon": "🎵",
+      "hours": "10:00–16:30",
+      "status": "scheduled",
+      "highlight": "不插電音樂表演與科普短講",
+      "summary": "中央草坪露天舞台，遇雨將改至大禮堂或延後開演，建議出發前確認即時狀態。"
+    },
+    {
+      "id": "maker-dock",
+      "name": "創客木工碼頭",
+      "category": "手作體驗",
+      "x": 76,
+      "y": 54,
+      "icon": "🛠️",
+      "hours": "10:00–16:00",
+      "status": "open",
+      "highlight": "30 分鐘雷射切割書籤體驗",
+      "summary": "親子與初學者都能動手做的創客工坊，現場每梯次限額 20 名。"
+    },
+    {
+      "id": "eco-pond",
+      "name": "生態滯洪濕地",
+      "category": "戶外步道",
+      "x": 66,
+      "y": 26,
+      "icon": "🌿",
+      "hours": "09:00–17:00",
+      "status": "open",
+      "highlight": "感測器水質即時看板",
+      "summary": "結合雨水回收與環境感測節點的環湖木棧道，可即時讀取溶氧與水溫。"
+    },
+    {
+      "id": "food-market",
+      "name": "小農餐車市集",
+      "category": "餐飲補給",
+      "x": 30,
+      "y": 56,
+      "icon": "🍱",
+      "hours": "11:00–16:30",
+      "status": "open",
+      "highlight": "自備環保杯享飲品折價",
+      "summary": "集結在地小農輕食、手沖飲品與遮陽座位區的休息補給站。"
+    }
+  ],
+  "schedule": [
+    {
+      "time": "10:00",
+      "spotId": "main-gate",
+      "title": "開園迎賓與集章卡發放",
+      "status": "open"
+    },
+    {
+      "time": "11:30",
+      "spotId": "ai-lab",
+      "title": "AI Agent 現場實機導覽",
+      "status": "scheduled"
+    },
+    {
+      "time": "13:30",
+      "spotId": "green-lawn",
+      "title": "草地科學脫口秀（戶外場次）",
+      "status": "scheduled"
+    },
+    {
+      "time": "15:00",
+      "spotId": "maker-dock",
+      "title": "下午場雷射切割手作體驗",
+      "status": "scheduled"
+    }
+  ],
+  "mascotTeam": [
+    {
+      "id": "chip-owl",
+      "name": "晶晶貓頭鷹",
+      "role": "算力領航員",
+      "icon": "🦉",
+      "bio": "虛構的園區吉祥物，負責在未來運算實驗館帶大家認識晶片與程式運作。"
+    },
+    {
+      "id": "dew-drop",
+      "name": "小露珠阿滴",
+      "role": "生態觀察員",
+      "icon": "💧",
+      "bio": "虛構的水資源小精靈，常駐生態滯洪濕地，提醒大家注意天氣與節水。"
+    },
+    {
+      "id": "gear-fox",
+      "name": "齒輪小狐",
+      "role": "手作隊長",
+      "icon": "🦊",
+      "bio": "虛構的創客工坊代表，最喜歡拿捲尺和工具箱協助第一次動手做的訪客。"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 > 🌐 **語言**：[English](tutorial.md) | 繁體中文
 
-十二個單元會用到的自然語言 prompt，照上課順序排好，直接複製貼給 AI Agent 即可。
+十三個單元會用到的自然語言 prompt，照上課順序排好，直接複製貼給 AI Agent 即可。
 詳細說明與預期結果請看各單元的 README。
 
 > 每個單元都要用 **Open Folder** 打開「該單元的資料夾」，不要打開外層的 `ai-workshop-antigravity`。
@@ -638,4 +638,78 @@ npx skills add anthropics/skills@pdf -a antigravity -a claude-code --copy -y
 
 ```text
 請幫我把匯款帳戶補填進剛剛 output/ 裡的申請書，勾選「匯款本人帳戶」：戶名 王大明，中華郵政（700），台北府前郵局，帳號 00010060123451，並重新把兩頁轉成圖片讓我檢查。
+```
+
+---
+
+## 11 參考現有網站做自己的互動網頁
+
+資料夾：`11-ai-workshop-web-inspired/`
+
+**Step 1：觀察參考網站，用 `/plan` 拆解互動架構**（先自己打開 `https://gemini960114.github.io/taiwan-series-island/` 看過一遍）
+
+```text
+/plan 請先分析這個參考網站的版面與互動架構：https://gemini960114.github.io/taiwan-series-island/
+
+我們要借鏡它的互動概念（島嶼地圖＋浮動地標名牌＋側邊索引清單＋時段／天氣切換＋點擊展開資訊卡），但**完全不複製它的程式碼、主題、圖片或音檔**，而是改成做一個輕量的 **2D 互動探索島網頁（HTML/CSS/JS + SVG 或 Canvas）**，放在 app/ 資料夾，所有內容改由單一 JSON 檔（data/island.json）讀取。
+
+請先讀取 @[example/campus-island.json] 的資料結構，幫我規劃：
+1. 畫面區塊配置與使用者互動流程（桌機版與手機版）。
+2. app/ 資料夾內的檔案分工（HTML、CSS、JS、data/island.json 如何分離）。
+3. 本回合先做哪些核心功能，哪些留到下一輪迭代再加。
+
+先給我計畫，我確認後再開始寫程式。
+```
+
+**Step 2：換成自己的主題，做出 2D 互動地圖初版**
+
+```text
+計畫沒問題，請開始在 app/ 資料夾實作第一版：
+1. 先把 @[example/campus-island.json] 複製為 app/data/island.json（如果你想換成別的主題也可以先幫我換好，但保持相同的 JSON 結構）。
+2. 用純前端（Vite 或直接 HTML/CSS/JS 都可以）做出 2D 互動島嶼地圖：使用 SVG 或 Canvas 繪製島嶼輪廓、海岸線與小徑，並把 JSON 裡的每個地標（x、y 百分比位置、icon、名稱）變成可點擊的浮動地標。
+3. 嚴格做到資料與程式分離：地標、活動時程表、天氣選項與吉祥物介紹都要從 app/data/island.json 動態讀取，不要把資料寫死在 HTML 或 JS 裡。
+4. 做一個側邊（或標籤分頁）索引清單，含「地標導覽」「活動時程」「吉祥物介紹」，點地圖或點清單都能同步高亮並顯示詳細資訊卡。
+5. 每個地標和活動的 status 都要顯示成狀態標籤：標籤文字從 JSON 的 statusLabels 讀取，open／scheduled／delayed／closed 四種狀態要用不同顏色區分（即使目前資料只用到其中幾種）。
+6. 加上時段／天氣切換按鈕（sunny、sunset、rain），切換時 2D 島嶼會改變背景色調與天氣效果（例如雨滴或夕陽漸層）。
+7. 全部使用 Emoji 與自己繪製的向量圖形，不要複製任何外部圖片或音檔。
+
+做完後幫我啟動本機測試伺服器，給我網址在瀏覽器打開檢查。
+```
+
+**Step 3：看畫面迭代改版（精簡首屏、手機版、合成音效）**
+
+```text
+我打開畫面看過第一版了，請幫我做這一輪 UX 改版（不用動 app/data/island.json 的結構）：
+1. 精簡首屏：一打開網頁就直接進入 2D 互動島嶼，不要放整頁遮罩或跳出介紹卡，標題與控制列精簡貼齊上方即可。
+2. 手機版響應式排版：螢幕寬度小於 768px 時，側邊清單自動改為下方抽屜或底部面板，地標名牌不要互相重疊遮擋。
+3. 加入可開關的互動音效（預設靜音或提供一鍵開關按鈕）：請用瀏覽器內建的 Web Audio API 程式合成清脆的點擊聲與天氣切換音效，不要使用任何外部 MP3 音檔。
+4. 整理上方控制按鈕與簡單的操作說明彈窗（Help）。
+
+改完後請幫我確認畫面和 console 沒有錯誤，再讓我重新整理檢查。
+```
+
+**Step 4：體驗資料與程式分離（修改 JSON 模擬事件更新）**
+
+```text
+現在模擬活動當天突然下雨，戶外舞台的節目要移到室內。請「只修改 app/data/island.json」，不要改任何 HTML、CSS 或 JavaScript 程式碼：
+1. 把 defaultWeather 從 "sunny" 改成 "rain"。
+2. 在 spots 陣列新增第 7 個地標「大禮堂」（雨備場地），填入不重複的 id、座標 x/y、icon、開放時間與簡介。
+3. 把 schedule 裡原本在「微風草地舞台（green-lawn）」的那場戶外活動移到大禮堂：spotId 改成大禮堂的 id、status 改成 "delayed"、時間延後 30 分鐘，標題加上「（改至大禮堂）」。
+
+改完後告訴我改了哪幾行，我去重新整理網頁確認新地標、延後狀態和雨天預設畫面是否自動生效。
+```
+
+**Step 5：加上自動化資料檢查腳本（`npm run check`）**
+
+```text
+請幫我在 app/ 加上自動化資料檢查腳本 app/scripts/check-data.mjs（如果 app/ 還沒有 package.json，也請一併建立並設定 "check": "node scripts/check-data.mjs"）：
+腳本要檢查 app/data/island.json：
+1. 是否為合法 JSON，且包含 title、defaultWeather、weatherOptions、statusLabels、spots、schedule、mascotTeam。
+2. spots 裡每個 id 不能重複，且 x、y 座標都必須是 0 到 100 之間的數字。
+3. schedule 裡每一筆的 spotId，都必須找得到對應的 spot.id。
+4. defaultWeather 必須存在於 weatherOptions 陣列中。
+5. spots 和 schedule 裡每一筆的 status，都必須是 statusLabels 裡有定義的狀態。
+檢查通過印出摘要並結束（exit code 0），有任何錯誤就列出原因並回傳非零結束碼。
+
+寫完後先跑一次 npm run check 給我看結果；接著請示範故意把一筆 schedule 的 spotId 改錯，跑一次確認腳本抓得到錯誤，然後再改回正確的值。
 ```

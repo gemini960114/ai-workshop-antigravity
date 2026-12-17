@@ -34,9 +34,10 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | [08 用程式做動畫影片](08-ai-workshop-remotion/README.zh-TW.md) | 安裝 Remotion skill，做片頭、把 CSV 做成數據動畫，輸出 MP4 | 用程式做影片：數字精準、說一句就改、換資料就是新影片 |
 | [09 分組專題：聽聲辨位](09-ai-workshop-sound-localization/README.zh-TW.md) | 分組用幾支手機做一套聲源定位系統，找出豬舍裡是哪一欄的豬在咳嗽 | 讀論文找方法、先約定介面再分工；AI 寫程式，人用實驗驗證 |
 | [10 填寫 PDF 申請表](10-ai-workshop-pdf-form/README.zh-TW.md) | 讀機票行程單、航班取消／改簽信與登機證照片，填寫空白旅遊不便險理賠 PDF | 多文件交叉比對與衝突判斷、填寫無互動欄位的平面 PDF、轉圖驗收與簽章留白 |
+| [11 參考現有網站做自己的互動網頁](11-ai-workshop-web-inspired/README.zh-TW.md) | 觀察棒球島範例網站的互動架構，改用自己的 JSON 資料做出 2D 互動探索島，再迭代改版並加上資料檢查腳本 | 借鏡架構不抄襲素材、JSON 資料與程式分離、逐步迭代改版與自動化檢查 |
 
 
-> 📋 **提示詞速查表**：十二個單元會用到的 prompt 都整理在 [`tutorial.zh-TW.md`](tutorial.zh-TW.md)，上課時照順序複製貼上即可。
+> 📋 **提示詞速查表**：十三個單元會用到的 prompt 都整理在 [`tutorial.zh-TW.md`](tutorial.zh-TW.md)，上課時照順序複製貼上即可。
 
 ## 上課簡報與影片
 
@@ -56,7 +57,7 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | 08 | [08-remotion.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/08-remotion.pptx) | [YouTube](https://youtu.be/Zr0-bcUNFyE) |
 | 09 | [09-sound-localization.pptx](https://github.com/gemini960114/ai-workshop-antigravity/raw/main/PPTX/09-sound-localization.pptx) | [YouTube](https://youtu.be/g_-fL8TNlGk) |
 
-單元 01 補充和單元 05–09 的簡報只有中文版；每個單元都有中文和英文的教學影片。
+單元 01 補充和單元 05–09 的簡報只有中文版；單元 00–09 皆有中文和英文的教學影片（單元 10–11 尚未製作簡報與影片）。
 
 
 ## 事前準備
@@ -75,3 +76,4 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 - 04 的公開版只附去識別化的練習憑證；真實憑證與帳務資料不放在 GitHub。
 - 09 會用手機麥克風收音：只錄需要的片段，不上傳到外部服務，練習結束後刪除；也不要為了錄音進入真的豬舍（養豬場有嚴格的防疫規定）。
 - 10 的公開版只附去識別化的模擬行程、信件與登機證樣本；真實保單與個人資料不放在 GitHub。
+- 11 的練習請勿複製範例網站的原始碼、音檔或人物圖片，一律使用虛構資料、自有／無版權素材或 Web Audio 合成音效。

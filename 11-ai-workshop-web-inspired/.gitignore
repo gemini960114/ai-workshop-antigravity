@@ -1,0 +1,7 @@
+# 學員自行產出的專案與套件
+node_modules/
+dist/
+app/
+.agents/
+.claude/
+skills-lock.json
