@@ -2,7 +2,7 @@
 
 > 🌐 **Language**: English | [繁體中文](tutorial.zh-TW.md)
 
-Natural language prompts used across all eleven units, arranged in workshop order so you can copy and paste them directly to your AI Agent.
+Natural language prompts used across all twelve units, arranged in workshop order so you can copy and paste them directly to your AI Agent.
 See each unit's README for detailed instructions and expected results.
 
 > For every unit, use **Open Folder** to open that specific unit's folder—do not open the outer `ai-workshop-antigravity` folder.
@@ -566,4 +566,76 @@ Without phones for now: use Python and pyroomacoustics to simulate a 6 m × 4 m 
 
 ```text
 Here is the log of our 10 tests (actual pen, system answer, microphone positions, conditions at the time). Put it in a table, compute the accuracy, analyze which pens are wrong most often and why, and suggest the single thing to change next.
+```
+
+---
+
+## 10 Filling In PDF Forms (Travel Insurance Claim)
+
+Folder: `10-ai-workshop-pdf-form/`
+
+**Install the `pdf` Skill (Optional, Recommended)**
+
+```bash
+npx skills add anthropics/skills@pdf -a antigravity -a claude-code --copy -y
+```
+
+**Example 1: Fill the Claim Form in One Prompt**
+
+```text
+Please help me fill out the travel inconvenience insurance claim form @[example/11301For.pdf]. Save the completed file into the output/ folder and do not overwrite the original file.
+
+[Applicant Details]
+- Name: 王大明
+- Date of birth: 1980/05/15 (ROC year 69, month 05, day 15)
+- National ID: A123456789
+- Residential address: 110 台北市信義區市府路1號
+- Home/office phone: 02-27208889 ext. 123
+- Mobile phone: 0912345678
+- E-mail: daming.wang.demo@gmail.com
+
+[Payout Method]
+- Bank transfer to applicant's own account (匯款至本人帳戶)
+- Account holder: 王大明
+- Financial institution: 中華郵政（700）
+- Branch name: 台北府前郵局
+- Account number: 00010060123451
+
+[Supporting Documents]
+- Original e-ticket itinerary: @[example/04-機票行程單_eng.pdf]
+- Cancellation notice, rebooking email, and actual boarding pass: read all files in the `example` folder.
+
+[Filling Rules]
+1. Under application type, check "旅遊不便" (Travel Inconvenience); under claim category, check "班機延誤" (Flight Delay).
+2. Delay hours = time from "original flight scheduled departure" to "rebooked flight actual departure", both in the departure airport's local time; the email send timestamp is in Taiwan time—do not use it in the calculation.
+3. If the rebooking email and the boarding pass disagree, treat the boarding pass as the actual flight taken, and add this note in "其他補述說明" on Page 2: 「收到改簽通知後，於 CID 機場櫃檯改搭較早班次 AA3989。」
+4. Use ROC calendar years everywhere, and center every checkmark inside its checkbox.
+5. Leave all signature/seal fields blank for the applicant to sign in person.
+6. When finished, convert both pages to PNG images in output/ so I can inspect them, and list the flight details you filled in along with your delay-hour calculation.
+```
+
+**Example 2: Two-Stage Interactive Workflow — Step 1 (Form First)**
+
+```text
+Please fill out @[example/11301For.pdf] and save it to the output/ folder without overwriting the original. Use ROC calendar years everywhere and leave signature fields blank.
+
+Applicant details: 王大明, 1980/05/15, A123456789, residential address: 110 台北市信義區市府路1號, phone 02-27208889 ext. 123, mobile 0912345678, Email: daming.wang.demo@gmail.com
+
+See @[example/04-機票行程單_eng.pdf] for the original ticket, and read all files in the `example` folder for the cancellation notice, rebooking email, and boarding pass.
+Calculate delay hours using original scheduled departure and rebooked actual departure in local departure time; if the rebooking email and boarding pass disagree, follow the boarding pass.
+I will provide the bank account details in a moment—leave that section blank for now.
+```
+
+**Example 2: Two-Stage Interactive Workflow — Step 2 (Add Bank Account, Choose One)**
+
+With a passbook or banking app screenshot (drag the image in first):
+
+```text
+Based on this image, please fill the bank account details into the claim form we just saved in output/, check "匯款本人帳戶", and re-render both pages as images for me to inspect.
+```
+
+Without an image:
+
+```text
+Please add these bank account details to the claim form we just saved in output/ and check "匯款本人帳戶": account holder 王大明, 中華郵政（700）, 台北府前郵局, account number 00010060123451. Re-render both pages as images for me to inspect.
 ```

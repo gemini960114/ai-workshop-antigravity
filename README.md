@@ -33,9 +33,10 @@ git clone https://github.com/gemini960114/ai-workshop-antigravity.git
 | [07 Using Someone Else's Code](07-ai-workshop-codebase/) | Download Microsoft's MarkItDown, understand it, install it, convert files, and build a batch converter | Read an open-source project with the AI's help and turn it into a tool of your own |
 | [08 Make Animated Videos with Code](08-ai-workshop-remotion/) | Install the Remotion skill, make an intro, turn a CSV into a data animation, and export MP4 | Videos made with code: exact numbers, changes in one sentence, a new video from new data |
 | [09 Team Project: Locate a Sound](09-ai-workshop-sound-localization/) | Teams use a few phones to build a sound-source locator that finds which pen a coughing pig is in | Find a method in a paper, agree on interfaces before splitting work; the AI writes the code, you verify it by experiment |
+| [10 Filling In PDF Forms](10-ai-workshop-pdf-form/) | Read an e-ticket, cancellation/rebooking emails, and a boarding pass photo to fill in a blank travel-delay insurance PDF form | Cross-checking conflicting documents, filling flat non-interactive PDF forms, visual inspection, and keeping signatures blank |
 
 
-> 📋 **Prompt Cheat Sheet**: All prompts used across the eleven units are collected in [`tutorial.md`](tutorial.md) so you can copy and paste them in order during the workshop.
+> 📋 **Prompt Cheat Sheet**: All prompts used across the twelve units are collected in [`tutorial.md`](tutorial.md) so you can copy and paste them in order during the workshop.
 
 ## Slides & Tutorial Videos
 
@@ -72,3 +73,4 @@ English videos have English narration and English subtitles. Screen recordings a
 - In Unit 06, `/browser` controls your own Chrome: close unrelated tabs before you practice, and turn remote debugging off when you're done.
 - Unit 04's public repository only includes de-identified sample vouchers; real vouchers and accounting records are never stored on GitHub.
 - Unit 09 records sound with phone microphones: record only the clips you need, don't upload them to outside services, and delete them after practice. Don't visit a real pig barn to record sound either; pig farms have strict biosecurity rules.
+- Unit 10's public repository only includes de-identified sample itineraries, emails, and boarding passes; real insurance forms and personal data are never stored on GitHub.

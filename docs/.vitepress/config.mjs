@@ -13,6 +13,7 @@ const enUnits = [
   { text: "07. Using Someone Else's Code", link: '/guide/07_codebase' },
   { text: '08. Make Animated Videos with Remotion', link: '/guide/08_remotion' },
   { text: '09. Team Project: Locate a Sound', link: '/guide/09_sound_localization' },
+  { text: '10. Filling In PDF Forms', link: '/guide/10_pdf_form' },
 ]
 
 const zhUnits = [
@@ -27,6 +28,7 @@ const zhUnits = [
   { text: '07. 讀懂並使用別人的程式碼', link: '/zh-TW/guide/07_codebase' },
   { text: '08. 用 Remotion 做動畫影片', link: '/zh-TW/guide/08_remotion' },
   { text: '09. 分組專題：聽聲辨位', link: '/zh-TW/guide/09_sound_localization' },
+  { text: '10. 填寫 PDF 申請表', link: '/zh-TW/guide/10_pdf_form' },
 ]
 
 export default defineConfig({
@@ -50,7 +52,7 @@ export default defineConfig({
         nav: [
           { text: 'Home', link: '/' },
           { text: 'Overview', link: '/guide/overview' },
-          { text: '11 Units', items: enUnits },
+          { text: '12 Units', items: enUnits },
           { text: 'Appendix: Prompt Cheat Sheet', link: '/guide/prompts' },
         ],
         sidebar: [
@@ -74,7 +76,7 @@ export default defineConfig({
         nav: [
           { text: '首頁', link: '/zh-TW/' },
           { text: '課程總覽', link: '/zh-TW/guide/overview' },
-          { text: '十一個單元', items: zhUnits },
+          { text: '十二個單元', items: zhUnits },
           { text: '附錄：提示詞速查表', link: '/zh-TW/guide/prompts' },
         ],
         sidebar: [

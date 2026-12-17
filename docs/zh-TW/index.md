@@ -72,4 +72,9 @@ features:
     details: 分組把幾支手機變成麥克風陣列，從一篇論文和一組線索出發，做出找得到「哪一欄的豬在咳嗽」的系統。
     link: /zh-TW/guide/09_sound_localization
     linkText: 進入單元 09
+  - icon: ✈️
+    title: 10. 填寫 PDF 申請表
+    details: 讀取機票行程單、航班取消／改簽信與登機證照片，比對衝突並填入沒有互動欄位的旅遊不便險理賠 PDF，再轉成圖片檢查。
+    link: /zh-TW/guide/10_pdf_form
+    linkText: 進入單元 10
 ---

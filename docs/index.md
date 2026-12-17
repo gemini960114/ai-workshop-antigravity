@@ -72,4 +72,9 @@ features:
     details: Teams turn a few phones into a microphone array and build a system that finds which pen a coughing pig is in, starting from a paper and a set of clues.
     link: /guide/09_sound_localization
     linkText: Go to Unit 09
+  - icon: ✈️
+    title: 10. Filling In PDF Forms
+    details: Read an e-ticket, cancellation/rebooking emails, and a boarding pass photo to resolve conflicting details, fill a flat travel-delay insurance PDF form, and verify rendered pages by eye.
+    link: /guide/10_pdf_form
+    linkText: Go to Unit 10
 ---
