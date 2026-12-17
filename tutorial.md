@@ -713,3 +713,15 @@ Print a concise summary and exit 0 when valid, or list every error clearly and e
 
 Run npm run check once to show it passes. Then temporarily break one spotId to verify the script catches the mistake, and restore it afterward.
 ```
+
+**Challenge (Optional): Let the AI Film an Intro Video** (after finishing Steps 1–5)
+
+```text
+I'd like a 30–40 second intro video of the finished app in app/. Do not change app/data/island.json:
+1. First add URL parameters to the page: #<spot id> opens that spot's detail card directly, and ?weather=sunny, sunset, or rain switches the weather.
+2. Install Playwright in app/ (Chromium only), write app/scripts/record-video.mjs, and add "video": "node scripts/record-video.mjs" to app/package.json.
+3. The script opens the local page in a headless browser at 1280×720 (start the local server for me first if it isn't running), waits until the page has loaded, and then films in order: the whole island for 3 seconds → each spot's detail card for 3 seconds → sunny, sunset, and rain for 3 seconds each → back to the whole island for 3 seconds.
+4. When recording finishes, convert it to MP4 with ffmpeg and save it as app/output/intro.mp4.
+
+When you're done, run npm run video and tell me where the video is and how long it is, so I can open it myself.
+```

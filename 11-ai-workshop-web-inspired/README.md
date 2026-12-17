@@ -163,9 +163,26 @@ Run npm run check once to show it passes. Then temporarily break one spotId to v
 ## Stretch Goals (Optional)
 
 - **Deploy to GitHub Pages**: Follow [Unit 05: `/swarm` and GitHub Pages](../05-ai-workshop-swarm-pages/) to publish your site with `gh` or GitHub Actions—and add `npm run check` as a step before `build` so broken JSON never deploys.
-- **Let the AI film an intro video (no manual screen recording)**: First ask the AI to add URL parameters to your app, such as `#spot-id` to open a detail card directly and `?weather=rain` to switch the weather. Then ask the AI to write a script that drives the page step by step in a headless browser and records the screen. If a plain recording is all you need, you're done; to add an intro, title cards, narration, or subtitles, follow [Unit 08: Make Animated Videos with Code](../08-ai-workshop-remotion/) and composite it with Remotion.
+- **Let the AI film an intro video (no manual screen recording)**: First ask the AI to add URL parameters to your app, such as `#spot-id` to open a detail card directly and `?weather=rain` to switch the weather. Then ask the AI to write a script that drives the page step by step in a headless browser and records the screen. If a plain recording is all you need, you're done; to add an intro, title cards, narration, or subtitles, follow [Unit 08: Make Animated Videos with Code](../08-ai-workshop-remotion/) and composite it with Remotion. The full prompt is in "Let the AI Film an Intro Video" below.
 - **Advanced challenge — Upgrade to a low-poly 3D island (Three.js)**: In a new chat, ask the AI: "**Keep `app/data/island.json` unchanged**, and replace the 2D SVG/Canvas map in `app/` with a Vite + Three.js low-poly 3D island reading the exact same JSON file." Experience swapping the entire visual layer without touching the data layer.
 - **Pick your own real-world topic**: Try a "Campus Food Island", "Festival Stage Map", or "Research Lab Showcase Island".
+
+### Let the AI Film an Intro Video
+
+After finishing Steps 1–5, send:
+
+```text
+I'd like a 30–40 second intro video of the finished app in app/. Do not change app/data/island.json:
+1. First add URL parameters to the page: #<spot id> opens that spot's detail card directly, and ?weather=sunny, sunset, or rain switches the weather.
+2. Install Playwright in app/ (Chromium only), write app/scripts/record-video.mjs, and add "video": "node scripts/record-video.mjs" to app/package.json.
+3. The script opens the local page in a headless browser at 1280×720 (start the local server for me first if it isn't running), waits until the page has loaded, and then films in order: the whole island for 3 seconds → each spot's detail card for 3 seconds → sunny, sunset, and rain for 3 seconds each → back to the whole island for 3 seconds.
+4. When recording finishes, convert it to MP4 with ffmpeg and save it as app/output/intro.mp4.
+
+When you're done, run npm run video and tell me where the video is and how long it is, so I can open it myself.
+```
+
+- **Expected Behavior**: The AI adds the URL parameters, writes and runs the recording script, and produces a silent 30–40 second video at `app/output/intro.mp4` showing the whole island, each spot's detail card, and the three weather modes. The first Playwright install downloads one to two hundred MB of Chromium, so allow a few minutes.
+- To add an intro, title cards, narration, or subtitles, hand `intro.mp4` to Remotion as in [Unit 08](../08-ai-workshop-remotion/).
 
 ---
 

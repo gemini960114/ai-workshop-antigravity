@@ -713,3 +713,15 @@ npx skills add anthropics/skills@pdf -a antigravity -a claude-code --copy -y
 
 寫完後先跑一次 npm run check 給我看結果；接著請示範故意把一筆 schedule 的 spotId 改錯，跑一次確認腳本抓得到錯誤，然後再改回正確的值。
 ```
+
+**挑戰（選做）：讓 AI 拍作品介紹影片**（做完 Step 1–5 之後）
+
+```text
+我想幫做好的 app/ 拍一支 30～40 秒的介紹影片，請不要改動 app/data/island.json：
+1. 先在網頁加上網址參數：#地標id 會直接打開那個地標的資訊卡，?weather=sunny、sunset、rain 會切換天氣。
+2. 在 app/ 安裝 Playwright（只裝 Chromium），寫一支 app/scripts/record-video.mjs，並在 app/package.json 加上 "video": "node scripts/record-video.mjs"。
+3. 腳本用無頭瀏覽器以 1280×720 開啟本機網頁（如果本機伺服器沒開，請先幫我啟動），等畫面載入完成後依序拍攝：全島畫面 3 秒 → 每個地標的資訊卡各停 3 秒 → 晴天、夕陽、雨天各 3 秒 → 回到全島畫面 3 秒。
+4. 錄完用 ffmpeg 轉成 MP4，存到 app/output/intro.mp4。
+
+寫完後執行 npm run video，告訴我影片的位置和長度，我自己打開來看。
+```
