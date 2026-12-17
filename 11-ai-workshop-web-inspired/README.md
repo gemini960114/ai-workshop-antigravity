@@ -163,7 +163,7 @@ Run npm run check once to show it passes. Then temporarily break one spotId to v
 ## Stretch Goals (Optional)
 
 - **Deploy to GitHub Pages**: Follow [Unit 05: `/swarm` and GitHub Pages](../05-ai-workshop-swarm-pages/) to publish your site with `gh` or GitHub Actions—and add `npm run check` as a step before `build` so broken JSON never deploys.
-- **Make an intro video from your app**: Follow [Unit 08: Make Animated Videos with Code](../08-ai-workshop-remotion/) to turn screenshots or screen recordings of your interactive island into a narrated video.
+- **Let the AI film an intro video (no manual screen recording)**: First ask the AI to add URL parameters to your app, such as `#spot-id` to open a detail card directly and `?weather=rain` to switch the weather. Then ask the AI to write a script that drives the page step by step in a headless browser and records the screen. If a plain recording is all you need, you're done; to add an intro, title cards, narration, or subtitles, follow [Unit 08: Make Animated Videos with Code](../08-ai-workshop-remotion/) and composite it with Remotion.
 - **Advanced challenge — Upgrade to a low-poly 3D island (Three.js)**: In a new chat, ask the AI: "**Keep `app/data/island.json` unchanged**, and replace the 2D SVG/Canvas map in `app/` with a Vite + Three.js low-poly 3D island reading the exact same JSON file." Experience swapping the entire visual layer without touching the data layer.
 - **Pick your own real-world topic**: Try a "Campus Food Island", "Festival Stage Map", or "Research Lab Showcase Island".
 

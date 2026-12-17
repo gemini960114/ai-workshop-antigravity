@@ -163,7 +163,7 @@
 ## 自由延伸（選做）
 
 - **把作品發布到 GitHub Pages**：直接參考 [單元 05：`/swarm` 與 GitHub Pages](../05-ai-workshop-swarm-pages/README.zh-TW.md) 的發布步驟；也可以把 `npm run check` 加進 GitHub Actions workflow，檢查通過才自動部署上線。
-- **錄製或製作介紹短片**：參考 [單元 08：用程式做動畫影片](../08-ai-workshop-remotion/README.zh-TW.md)，把你做好的互動網頁截圖或錄影，配上字幕與旁白做成作品介紹影片。
+- **讓 AI 拍作品介紹影片（不用自己螢幕錄影）**：先請 AI 在網頁加上網址參數，例如 `#地標id` 直接打開資訊卡、`?weather=rain` 切換天氣。再請 AI 寫程式，用無頭瀏覽器依序操作網頁並錄下畫面。如果只需要錄下畫面，做到這裡就完成了；想加片頭、字卡、旁白或字幕，再參考 [單元 08：用程式做動畫影片](../08-ai-workshop-remotion/README.zh-TW.md)，用 Remotion 合成。
 - **進階挑戰 — 升級成低多邊形 3D 島嶼（Three.js）**：課後如果想挑戰 3D，可以開新對話對 AI 說：「**不要改動 `app/data/island.json` 的格式**，請用 Vite + Three.js 把 `app/` 裡的 2D 地圖升級成低多邊形 3D 島嶼，一樣讀取同一份 JSON。」親眼看看資料層不變、只換掉表現層的威力。
 - **換成你自己的真實主題**：例如「校園美食導覽島」、「音樂祭舞台地圖」、「研究室專題成果島」。
 
