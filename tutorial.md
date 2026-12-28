@@ -466,19 +466,24 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 Use Remotion to create a new video project in video/ inside this folder (blank template, no Tailwind). When it is installed, start Remotion Studio and give me the preview URL.
 ```
 
-**Step 3: Make a 10-Second Intro**
+**Step 3.1: Make a 10-Second Intro and Preview It**
 
 ```text
 Use Remotion to make a 10-second intro, 1920×1080 at 30 frames per second:
 1. A dark background with a slowly shifting gradient.
 2. The title "Put AI Agents to Work" appears one word at a time, and at 3 seconds the subtitle "Unit 08: Make Animated Videos with Code" appears.
 3. The whole picture fades out in the last 2 seconds.
-Text must be clear and easy to read.
-When it is done, do not open a preview. Render it straight to output/intro.mp4 in the background without switching my window, then tell me the length and file size.
+Text must be clear and easy to read. Preview it for me in Remotion Studio when it is done.
 ```
 
 ```text
-Make the title a bit larger and slower to appear, and have the subtitle slide in from below. Then export output/intro.mp4 again.
+Make the title a bit larger and slower to appear, and have the subtitle slide in from below.
+```
+
+**Step 3.2: Export the Intro as MP4**
+
+```text
+Render Intro to MP4 in the background, save it as output/intro.mp4, and do not switch my window. When done, tell me the length and file size of the video.
 ```
 
 **Step 4: Turn the CSV into a Data Animation**

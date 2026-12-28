@@ -12,7 +12,8 @@ Earlier units produced web pages, Excel workbooks, and slides. This unit goes on
 | :--- | :--- | :---: |
 | **Step 1** | [Install the official Remotion skill](#step-1-install-the-official-remotion-skill) | 3 min |
 | **Step 2** | [Create a video project and open the preview](#step-2-create-a-video-project-and-open-the-preview) | 10 min |
-| **Step 3** | [Make a 10-second intro](#step-3-make-a-10-second-intro) | 12 min |
+| **Step 3.1** | [Make a 10-second intro and preview it](#step-31-make-the-intro-and-preview-it) | 10 min |
+| **Step 3.2** | [Export the intro as MP4](#step-32-export-mp4) | 2 min |
 | **Step 4** | [Turn the CSV into a data animation](#step-4-turn-the-csv-into-a-data-animation) | 18 min |
 | **Challenge A** | [Turn slides into a video (optional)](#challenge-a-turn-slides-into-a-video-optional) | 20 min |
 | **Challenge B** | [Save it as your own skill (optional)](#challenge-b-save-it-as-your-own-skill-optional) | 10 min |
@@ -102,30 +103,40 @@ Use Remotion to create a new video project in video/ inside this folder (blank t
 
 ## Step 3: Make a 10-Second Intro
 
+### Step 3.1: Make the Intro and Preview It
+
 ```text
 Use Remotion to make a 10-second intro, 1920×1080 at 30 frames per second:
 1. A dark background with a slowly shifting gradient.
 2. The title "Put AI Agents to Work" appears one word at a time, and at 3 seconds the subtitle "Unit 08: Make Animated Videos with Code" appears.
 3. The whole picture fades out in the last 2 seconds.
-Text must be clear and easy to read.
-When it is done, do not open a preview. Render it straight to output/intro.mp4 in the background without switching my window, then tell me the length and file size.
+Text must be clear and easy to read. Preview it for me in Remotion Studio when it is done.
 ```
 
-- **Expected Behavior**: After writing the animation, the AI runs `npx remotion render <video name> <output path>` to export `output/intro.mp4`. Remotion renders in the background with a headless browser (a browser with no window). If no compatible browser is there on the first render, it downloads one automatically, which needs a network connection.
+- **Expected Behavior**: A new video appears on the left of Studio. Press play to see the title appear word by word, then the subtitle, then the fade-out.
 - If you don't like something, just say so, for example:
 
   ```text
-  Make the title a bit larger and slower to appear, and have the subtitle slide in from below. Then export output/intro.mp4 again.
+  Make the title a bit larger and slower to appear, and have the subtitle slide in from below.
   ```
 
-- **What to Check**: Open the MP4 in a player and confirm it is 10 seconds long. Jump to 0, 3, and 9 seconds and confirm things appear in the order the prompt asked for.
+  The picture updates as soon as the change is made; you don't need to reopen the preview.
+- **What to Check**: Drag the timeline to 0, 3, and 9 seconds and confirm things appear in the order the prompt asked for.
 - **Chinese text shows as boxes** (if you use Chinese titles): the computer is missing a Chinese font. Ask the AI to "load Noto Sans TC with @remotion/google-fonts".
 
 > [!TIP]
-> You can also use these two sentences on their own. The AI works in the background and no window pops up:
->
-> - **Preview only**: "Start Remotion Studio in the background without opening the browser, and give me the URL." The AI will use `npx remotion studio --no-open`.
-> - **Export only**: "Render Intro to MP4 in the background without switching my window."
+> To start only the preview without any window popping up, say: "Start Remotion Studio in the background without opening the browser, and give me the URL." The AI will use `npx remotion studio --no-open`.
+
+### Step 3.2: Export MP4
+
+Skip the preview and export the intro straight to a video file:
+
+```text
+Render Intro to MP4 in the background, save it as output/intro.mp4, and do not switch my window. When done, tell me the length and file size of the video.
+```
+
+- **Expected Behavior**: The AI runs `npx remotion render <video name> <output path>`. Remotion renders in the background with a headless browser (a browser with no window). If no compatible browser is there on the first render, it downloads one automatically, which needs a network connection.
+- **What to Check**: Open the MP4 in a player and confirm it is 10 seconds long, the text displays correctly, and the animation matches the Studio preview.
 
 ---
 

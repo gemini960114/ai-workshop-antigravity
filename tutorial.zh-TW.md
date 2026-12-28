@@ -466,19 +466,24 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 請用 Remotion 在這個資料夾的 video/ 建立一個新的影片專案（空白範本，不要 Tailwind）。裝好後啟動 Remotion Studio，給我預覽的網址。
 ```
 
-**Step 3：做一支 10 秒片頭**
+**Step 3.1：做一支 10 秒片頭並預覽**
 
 ```text
 用 Remotion 做一支 10 秒的片頭，1920×1080、每秒 30 格：
 1. 深色背景，加上慢慢變化的漸層。
 2. 標題「讓 AI Agent 動手幫你做事」一個字一個字出現，第 3 秒出現副標題「單元 08：用程式做動畫影片」。
 3. 最後 2 秒整個畫面淡出。
-中文要清楚好讀，不能出現方框。
-做好後不用開預覽，直接在背景渲染成 output/intro.mp4，不要切換我的視窗。輸出完告訴我影片的長度和檔案大小。
+中文要清楚好讀，不能出現方框。做好後在 Remotion Studio 讓我預覽。
 ```
 
 ```text
-標題再大一點，出現的速度慢一點；副標題改成從下往上滑入。改好後重新輸出 output/intro.mp4。
+標題再大一點，出現的速度慢一點；副標題改成從下往上滑入。
+```
+
+**Step 3.2：把片頭輸出成 MP4**
+
+```text
+在背景把 Intro 渲染成 MP4，存到 output/intro.mp4，不要切換我的視窗。輸出完告訴我影片的長度和檔案大小。
 ```
 
 **Step 4：把 CSV 做成數據動畫**
