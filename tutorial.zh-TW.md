@@ -473,11 +473,12 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 1. 深色背景，加上慢慢變化的漸層。
 2. 標題「讓 AI Agent 動手幫你做事」一個字一個字出現，第 3 秒出現副標題「單元 08：用程式做動畫影片」。
 3. 最後 2 秒整個畫面淡出。
-中文要清楚好讀，不能出現方框。做好後在 Remotion Studio 讓我預覽。
+中文要清楚好讀，不能出現方框。
+做好後不用開預覽，直接在背景渲染成 output/intro.mp4，不要切換我的視窗。輸出完告訴我影片的長度和檔案大小。
 ```
 
 ```text
-標題再大一點，出現的速度慢一點；副標題改成從下往上滑入。
+標題再大一點，出現的速度慢一點；副標題改成從下往上滑入。改好後重新輸出 output/intro.mp4。
 ```
 
 **Step 4：把 CSV 做成數據動畫**
@@ -488,13 +489,8 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 2. 兩條折線從左到右慢慢畫出來，在 50 的地方畫一條虛線，標上「榮枯線」。
 3. 標出 PMI 最高和最低的年份，並顯示數值。
 4. 最後 5 秒用一句話總結近年的走勢。
-影片裡的數字要從 CSV 讀出來，不要寫死在程式裡。做好後在 Remotion Studio 讓我預覽。
-```
-
-**Step 5：輸出 MP4**
-
-```text
-把片頭和數據動畫各輸出成 MP4，存到 output/（例如 output/intro.mp4、output/pmi.mp4）。輸出完告訴我每支影片的長度和檔案大小。
+影片裡的數字要從 CSV 讀出來，不要寫死在程式裡。
+做好後不用開預覽，直接在背景渲染成 output/pmi.mp4，不要切換我的視窗。輸出完告訴我影片的長度和檔案大小。
 ```
 
 **挑戰 A（選做）：把簡報做成影片**（先把簡報複製成 `example/slides.pptx`）

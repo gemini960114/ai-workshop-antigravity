@@ -473,11 +473,12 @@ Use Remotion to make a 10-second intro, 1920×1080 at 30 frames per second:
 1. A dark background with a slowly shifting gradient.
 2. The title "Put AI Agents to Work" appears one word at a time, and at 3 seconds the subtitle "Unit 08: Make Animated Videos with Code" appears.
 3. The whole picture fades out in the last 2 seconds.
-Text must be clear and easy to read. Preview it for me in Remotion Studio when it is done.
+Text must be clear and easy to read.
+When it is done, do not open a preview. Render it straight to output/intro.mp4 in the background without switching my window, then tell me the length and file size.
 ```
 
 ```text
-Make the title a bit larger and slower to appear, and have the subtitle slide in from below.
+Make the title a bit larger and slower to appear, and have the subtitle slide in from below. Then export output/intro.mp4 again.
 ```
 
 **Step 4: Turn the CSV into a Data Animation**
@@ -488,13 +489,8 @@ Use Remotion to turn example/臺灣採購經理人指數(pmi及nmi).csv into a 3
 2. Draw the two lines slowly from left to right, with a dashed line at 50 labeled "Expansion/contraction line".
 3. Mark the years with the highest and lowest PMI and show their values.
 4. In the last 5 seconds, summarize the recent trend in one sentence.
-Read the numbers in the video from the CSV; do not hard-code them. Preview it for me in Remotion Studio when it is done.
-```
-
-**Step 5: Export MP4**
-
-```text
-Export the intro and the data animation as separate MP4 files in output/ (for example output/intro.mp4 and output/pmi.mp4). When done, tell me the length and file size of each video.
+Read the numbers in the video from the CSV; do not hard-code them.
+When it is done, do not open a preview. Render it straight to output/pmi.mp4 in the background without switching my window, then tell me the length and file size.
 ```
 
 **Challenge A (Optional): Turn Slides into a Video** (first copy your slides to `example/slides.pptx`)
