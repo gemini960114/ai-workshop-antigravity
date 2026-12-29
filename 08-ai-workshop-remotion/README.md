@@ -169,10 +169,10 @@ When it is done, do not open a preview. Render it straight to output/pmi.mp4 in 
 
 ## Challenge A: Turn Slides into a Video (Optional)
 
-Copy `output/pmi.pptx` from Unit 03 (or your own slides) into this folder as `example/slides.pptx`, then say:
+Copy `output/pmi.pptx` from Unit 03 (or your own slides) into this folder as `example/pmi.pptx`, then say:
 
 ```text
-/plan Use Remotion to turn example/slides.pptx into an explainer video in the style of 3M Post-it notes: put the key points of each slide on sticky notes, stick them onto the screen one at a time, and explain them with on-screen text.
+/plan Use Remotion to turn example/pmi.pptx into an explainer video in the style of 3M Post-it notes: put the key points of each slide on sticky notes, stick them onto the screen one at a time, and explain them with on-screen text.
 Show me the plan first and start only after I approve it. Export the result as output/slides.mp4.
 ```
 
@@ -185,7 +185,7 @@ Show me the plan first and start only after I approve it. Export the result as o
 Continuing from Challenge A, have the local voices built into Windows read the speaker notes aloud. There is no API key or fee, and the text is not sent over the network. You need a Windows computer. Check that "Settings → Time & language → Speech" lists a voice for your language, then say:
 
 ```text
-Use the local voices built into this Windows computer (for example Zira or David) to narrate each slide's speaker notes in the video from Challenge A. Do not use any cloud speech service. Match how long each page stays to the length of its narration, and export the result as output/slides-voice.mp4.
+Use the local voices built into this Windows computer (for example Zira or David) to narrate each slide's speaker notes in output/slides.mp4. Do not use any cloud speech service. Match how long each page stays to the length of its narration, and export the result as output/slides-voice.mp4.
 ```
 
 - **Expected Behavior**: The AI turns each page's notes into an audio file with a local voice, adds it to the video, and adjusts how long each page stays to match the narration.

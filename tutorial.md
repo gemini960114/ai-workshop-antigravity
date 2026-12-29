@@ -498,17 +498,17 @@ Read the numbers in the video from the CSV; do not hard-code them.
 When it is done, do not open a preview. Render it straight to output/pmi.mp4 in the background without switching my window, then tell me the length and file size.
 ```
 
-**Challenge A (Optional): Turn Slides into a Video** (first copy your slides to `example/slides.pptx`)
+**Challenge A (Optional): Turn Slides into a Video** (first copy your slides to `example/pmi.pptx`)
 
 ```text
-/plan Use Remotion to turn example/slides.pptx into an explainer video in the style of 3M Post-it notes: put the key points of each slide on sticky notes, stick them onto the screen one at a time, and explain them with on-screen text.
+/plan Use Remotion to turn example/pmi.pptx into an explainer video in the style of 3M Post-it notes: put the key points of each slide on sticky notes, stick them onto the screen one at a time, and explain them with on-screen text.
 Show me the plan first and start only after I approve it. Export the result as output/slides.mp4.
 ```
 
 **Challenge B (Optional): Narrate with Local Windows Voices**
 
 ```text
-Use the local voices built into this Windows computer (for example Zira or David) to narrate each slide's speaker notes in the video from Challenge A. Do not use any cloud speech service. Match how long each page stays to the length of its narration, and export the result as output/slides-voice.mp4.
+Use the local voices built into this Windows computer (for example Zira or David) to narrate each slide's speaker notes in output/slides.mp4. Do not use any cloud speech service. Match how long each page stays to the length of its narration, and export the result as output/slides-voice.mp4.
 ```
 
 ---

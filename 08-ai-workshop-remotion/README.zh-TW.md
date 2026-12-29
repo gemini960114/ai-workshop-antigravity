@@ -169,10 +169,10 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 
 ## 挑戰 A：把簡報做成影片（選做）
 
-把單元 03 做的 `output/pmi.pptx`（或你自己的簡報）複製到本資料夾的 `example/slides.pptx`，再說：
+把單元 03 做的 `output/pmi.pptx`（或你自己的簡報）複製到本資料夾的 `example/pmi.pptx`，再說：
 
 ```text
-/plan 請用 Remotion 把 example/slides.pptx 做成一支解說影片，採用 3M Post-it 便利貼風格：把每頁的重點整理在便利貼上，一張一張貼上畫面，搭配文字解說。
+/plan 請用 Remotion 把 example/pmi.pptx 做成一支解說影片，採用 3M Post-it 便利貼風格：把每頁的重點整理在便利貼上，一張一張貼上畫面，搭配文字解說。
 先給我看計畫，我同意後再做。最後輸出成 output/slides.mp4。
 ```
 
@@ -185,7 +185,7 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 接著挑戰 A，用 Windows 內建的地端語音朗讀講者備註。不用 API 金鑰、不用付費，文字也不會傳到網路上。需要 Windows 電腦，先確認「設定 → 時間與語言 → 語音」裡有中文（繁體，台灣）的語音，再說：
 
 ```text
-請用這台 Windows 電腦內建的地端語音（繁體中文，例如 Yating、Hanhan 或 Zhiwei），把挑戰 A 影片每頁的講者備註配成旁白，不要使用雲端語音服務。每頁停留的時間配合旁白長度，輸出成 output/slides-voice.mp4。
+請用這台 Windows 電腦內建的地端語音（繁體中文，例如 Yating、Hanhan 或 Zhiwei），把 output/slides.mp4 影片每頁的講者備註配成旁白，不要使用雲端語音服務。每頁停留的時間配合旁白長度，輸出成 output/slides-voice.mp4。
 ```
 
 - **預期行為**：AI 用本機的語音把每頁備註轉成聲音檔，再放進影片，每頁停留的時間跟著旁白長短調整。

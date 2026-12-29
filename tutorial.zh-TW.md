@@ -498,17 +498,17 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 做好後不用開預覽，直接在背景渲染成 output/pmi.mp4，不要切換我的視窗。輸出完告訴我影片的長度和檔案大小。
 ```
 
-**挑戰 A（選做）：把簡報做成影片**（先把簡報複製成 `example/slides.pptx`）
+**挑戰 A（選做）：把簡報做成影片**（先把簡報複製成 `example/pmi.pptx`）
 
 ```text
-/plan 請用 Remotion 把 example/slides.pptx 做成一支解說影片，採用 3M Post-it 便利貼風格：把每頁的重點整理在便利貼上，一張一張貼上畫面，搭配文字解說。
+/plan 請用 Remotion 把 example/pmi.pptx 做成一支解說影片，採用 3M Post-it 便利貼風格：把每頁的重點整理在便利貼上，一張一張貼上畫面，搭配文字解說。
 先給我看計畫，我同意後再做。最後輸出成 output/slides.mp4。
 ```
 
 **挑戰 B（選做）：用 Windows 地端語音配音**
 
 ```text
-請用這台 Windows 電腦內建的地端語音（繁體中文，例如 Yating、Hanhan 或 Zhiwei），把挑戰 A 影片每頁的講者備註配成旁白，不要使用雲端語音服務。每頁停留的時間配合旁白長度，輸出成 output/slides-voice.mp4。
+請用這台 Windows 電腦內建的地端語音（繁體中文，例如 Yating、Hanhan 或 Zhiwei），把 output/slides.mp4 影片每頁的講者備註配成旁白，不要使用雲端語音服務。每頁停留的時間配合旁白長度，輸出成 output/slides-voice.mp4。
 ```
 
 ---
