@@ -16,7 +16,7 @@
 | **Step 3.2** | [把片頭輸出成 MP4](#step-32輸出-mp4) | 2 分鐘 |
 | **Step 4** | [把 CSV 做成數據動畫](#step-4把-csv-做成數據動畫) | 18 分鐘 |
 | **挑戰 A** | [把簡報做成影片（選做）](#挑戰-a把簡報做成影片選做) | 20 分鐘 |
-| **挑戰 B** | [存成自己的 skill（選做）](#挑戰-b存成自己的-skill選做) | 10 分鐘 |
+| **挑戰 B** | [用 Windows 地端語音配音（選做）](#挑戰-b用-windows-地端語音配音選做) | 10 分鐘 |
 
 > [!IMPORTANT]
 > 請用 Antigravity 的 **Open Folder** 開啟 `08-ai-workshop-remotion` 這個資料夾，不要開外層的 `ai-workshop-antigravity`。
@@ -180,19 +180,17 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 - **檢查重點**：便利貼上的重點是 AI 整理的，請對照原簡報，確認文字和數字沒有錯、重要內容沒有漏掉。字太多看不完時，請 AI「每張便利貼只留一個重點」。
 - **配音**：用 AI 語音朗讀講者備註，需要另外申請語音服務的 API 金鑰，也可能產生費用，本單元不要求。
 
-## 挑戰 B：存成自己的 skill（選做）
+## 挑戰 B：用 Windows 地端語音配音（選做）
 
-照單元 04 的做法，把 Step 4 的流程存成 skill，下次一句話就能做出數據動畫：
-
-```text
-請把剛剛「CSV 做成數據動畫影片」的做法，整理成這個資料夾裡的 skill，名稱叫 csv-to-video。規則要包含：先算好數字給我確認再做影片、數字一定要從資料檔讀取不能寫死、缺值不能當成 0、影片輸出到 output/。也請給我幾個平常可以怎麼跟你說的使用範例。
-```
-
-開一個新的對話，試試看：
+接著挑戰 A，用 Windows 內建的地端語音朗讀講者備註。不用 API 金鑰、不用付費，文字也不會傳到網路上。需要 Windows 電腦，先確認「設定 → 時間與語言 → 語音」裡有中文（繁體，台灣）的語音，再說：
 
 ```text
-請用 csv-to-video，把 example/臺灣採購經理人指數(pmi及nmi).csv 只取 2020 年以後的資料，做一支 20 秒的影片。
+請用這台 Windows 電腦內建的地端語音（繁體中文，例如 Yating、Hanhan 或 Zhiwei），把挑戰 A 影片每頁的講者備註配成旁白，不要使用雲端語音服務。每頁停留的時間配合旁白長度，輸出成 output/slides-voice.mp4。
 ```
+
+- **預期行為**：AI 用本機的語音把每頁備註轉成聲音檔，再放進影片，每頁停留的時間跟著旁白長短調整。
+- **檢查重點**：完整聽一次，確認每頁的聲音和畫面對得上、句子沒有被切掉，專有名詞和數字唸得正確。
+- **想要更自然的聲音**：Windows「朗讀程式」可以下載「**自然語音**」(Natural voices)，下載後能離線使用。但[官方清單](https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-a-supported-languages-and-voices)沒有列出台灣中文的自然語音，AI 寫的程式也無法直接使用它。雲端語音服務的聲音比較自然，但需要 API 金鑰，也可能產生費用。
 
 ---
 

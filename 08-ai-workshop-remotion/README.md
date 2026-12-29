@@ -16,7 +16,7 @@ Earlier units produced web pages, Excel workbooks, and slides. This unit goes on
 | **Step 3.2** | [Export the intro as MP4](#step-32-export-mp4) | 2 min |
 | **Step 4** | [Turn the CSV into a data animation](#step-4-turn-the-csv-into-a-data-animation) | 18 min |
 | **Challenge A** | [Turn slides into a video (optional)](#challenge-a-turn-slides-into-a-video-optional) | 20 min |
-| **Challenge B** | [Save it as your own skill (optional)](#challenge-b-save-it-as-your-own-skill-optional) | 10 min |
+| **Challenge B** | [Narrate with local Windows voices (optional)](#challenge-b-narrate-with-local-windows-voices-optional) | 10 min |
 
 > [!IMPORTANT]
 > Use Antigravity's **Open Folder** to open the `08-ai-workshop-remotion` folder. Do not open the outer `ai-workshop-antigravity` folder.
@@ -180,19 +180,17 @@ Show me the plan first and start only after I approve it. Export the result as o
 - **What to Check**: The key points on the notes are the AI's summary, so compare them with the original slides: the text and numbers must be correct and nothing important missing. If there is too much to read, ask the AI to "keep only one point on each note".
 - **Narration**: Reading the speaker notes aloud with an AI voice needs an API key for a speech service and may cost money, so this unit does not require it.
 
-## Challenge B: Save It as Your Own Skill (Optional)
+## Challenge B: Narrate with Local Windows Voices (Optional)
 
-Following Unit 04, save the Step 4 workflow as a skill so one sentence makes a data animation next time:
-
-```text
-Turn the workflow we just used, "CSV to data animation video", into a skill in this folder named csv-to-video. The rules must include: compute the numbers and have me confirm them before making the video, always read numbers from the data file and never hard-code them, never treat missing values as 0, and export videos to output/. Also give me a few examples of how I can ask you to use it.
-```
-
-Start a new conversation and try it:
+Continuing from Challenge A, have the local voices built into Windows read the speaker notes aloud. There is no API key or fee, and the text is not sent over the network. You need a Windows computer. Check that "Settings → Time & language → Speech" lists a voice for your language, then say:
 
 ```text
-Use csv-to-video to make a 20-second video from example/臺灣採購經理人指數(pmi及nmi).csv using only data from 2020 onward.
+Use the local voices built into this Windows computer (for example Zira or David) to narrate each slide's speaker notes in the video from Challenge A. Do not use any cloud speech service. Match how long each page stays to the length of its narration, and export the result as output/slides-voice.mp4.
 ```
+
+- **Expected Behavior**: The AI turns each page's notes into an audio file with a local voice, adds it to the video, and adjusts how long each page stays to match the narration.
+- **What to Check**: Listen to the whole video once. The voice on each page must match the picture, no sentence may be cut off, and names and numbers must be read correctly.
+- **For a more natural voice**: Windows Narrator can download "**Natural voices**", which work offline once downloaded. However, a program written by the AI cannot use them directly. Cloud speech services sound more natural too, but need an API key and may cost money.
 
 ---
 

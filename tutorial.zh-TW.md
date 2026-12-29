@@ -505,14 +505,10 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 先給我看計畫，我同意後再做。最後輸出成 output/slides.mp4。
 ```
 
-**挑戰 B（選做）：存成自己的 skill**
+**挑戰 B（選做）：用 Windows 地端語音配音**
 
 ```text
-請把剛剛「CSV 做成數據動畫影片」的做法，整理成這個資料夾裡的 skill，名稱叫 csv-to-video。規則要包含：先算好數字給我確認再做影片、數字一定要從資料檔讀取不能寫死、缺值不能當成 0、影片輸出到 output/。也請給我幾個平常可以怎麼跟你說的使用範例。
-```
-
-```text
-請用 csv-to-video，把 example/臺灣採購經理人指數(pmi及nmi).csv 只取 2020 年以後的資料，做一支 20 秒的影片。
+請用這台 Windows 電腦內建的地端語音（繁體中文，例如 Yating、Hanhan 或 Zhiwei），把挑戰 A 影片每頁的講者備註配成旁白，不要使用雲端語音服務。每頁停留的時間配合旁白長度，輸出成 output/slides-voice.mp4。
 ```
 
 ---
