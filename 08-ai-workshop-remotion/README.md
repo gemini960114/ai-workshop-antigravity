@@ -251,6 +251,22 @@ Use gemini-tts to add a narration track to output/pmi.mp4 and save it as output/
 - Use the default Kira voice with a calm, confident presenter style.
 ```
 
+**Tip — Tuning Taiwan Mandarin accent & lead-in silence** (the live voice catalog does not currently include a native `zh-TW` prebuilt voice; steering `en-us-kira` with a style description usually sounds more natural for Taiwanese audiences than using a `zh-CN` voice):
+
+```text
+Use gemini-tts to regenerate the Traditional Chinese narration for output/pmi.mp4 and save it as output/pmi-voice-tw.mp4 without overwriting the original:
+- My API key is in .env in this folder.
+- Start with en-us-kira (optionally also generate an audition clip with zh-cn-concierge-1 to compare).
+- Use this style description: "台灣國語口音，親切自然、語調柔和不誇張，咬字清楚但不過度捲舌、不要兒化音，像台灣財經 Podcast 主持人一樣沉穩自信。"
+- Reuse the script from the previous take and add a 0.8-second pause at the beginning.
+```
+
+**Reusable style prompt for Taiwan Mandarin** (works with any Chinese script):
+
+```text
+台灣國語口音，親切自然、語調柔和不誇張，咬字清楚但不過度捲舌、不要兒化音，像台灣財經 Podcast 主持人一樣沉穩自信。
+```
+
 ### 4. Notes & Choosing the Right Skill
 
 - **Daily quota**: Each generated audio file uses one TTS API call, which has a daily limit. Stop retrying on a daily-quota 429 error. **Listing available voices does not consume TTS quota.**
