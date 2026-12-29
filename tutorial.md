@@ -520,10 +520,13 @@ Use the local voices built into this Windows computer (for example Zira or David
 npx skills add gemini960114/skills --skill gemini-tts -a claude-code -a antigravity --copy -y
 ```
 
-3. Browse voices and generate audition clips (listing voices uses no TTS quota):
+3. Browse voices and generate audition clips (listing voices uses no TTS quota—filter by overview, country/accent, style/persona, or pitch):
 
 ```text
-My API key is in .env in this folder. Use gemini-tts to list Japanese female voices.
+My API key is in .env in this folder. Use gemini-tts to:
+- Show total available voices, counts by language/country, and the 30 classic voices
+- List British English (en-GB) or Japanese female voices
+- List medium-pitched female voices for training/host or storyteller style
 ```
 
 ```text

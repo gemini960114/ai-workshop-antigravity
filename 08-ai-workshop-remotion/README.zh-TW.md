@@ -233,9 +233,14 @@ npx skills add gemini960114/skills --skill gemini-tts -a claude-code -a antigrav
 | 指定聲音 | `用 ja-jp-training-1 唸：こんにちは` |
 | 指定語氣 | `用活潑一點的口氣唸這段` |
 | 唸整個文字檔 | `把 script.txt 做成 output/narration.mp3` |
-| 查聲音清單（不耗 TTS 額度） | `列出日文女聲` ／ `列出低音的英文男聲` |
+| 查目前所有聲音與語言分布（不耗 TTS 額度） | `用 gemini-tts 列出目前可用的聲音總數、各語言／國家數量，以及 30 個經典聲音` |
+| 依國家／口音與性別篩選 | `列出英式英文（en-GB）的聲音` ／ `列出日文女聲` ／ `列出中文和粵語的聲音` |
+| 依風格／用途與音高篩選 | `列出教學主持（training / host）或說故事（storyteller）風格的中音女聲` ／ `列出沉穩（calm）或 Podcast 風格的低音男聲` |
 | 試聽比較 | `試聽 kore、puck、en-us-kira，用同一句話` |
 | 加到現有影片 | `幫 output/pmi.mp4 加這段解說，原聲壓低，存成 output/pmi-voice.mp4` |
+
+> [!TIP]
+> 查詢時 `gemini-tts` 會呼叫 `list_voices.py` **即時向 API 取得清單**（目前有 2,150 個以上聲音、橫跨 50 多個語言／地區代碼），可依國家／語言、性別、音高與英文風格關鍵字篩選，而且**不會消耗每日 TTS 額度**。
 
 也可以直接接著 Step 4 的成果試試看：
 

@@ -233,9 +233,14 @@ No need to memorize CLI commands—ask naturally:
 | Choose a specific voice | `Read this with ja-jp-training-1: こんにちは` |
 | Set speaking style | `Read this in a lively, upbeat tone` |
 | Read a whole script file | `Turn script.txt into output/narration.mp3` |
-| Browse voices (uses no TTS quota) | `List Japanese female voices` / `List low-pitched English male voices` |
+| List all voices & language counts (uses no TTS quota) | `Use gemini-tts to show total available voices, counts by language/country, and the 30 classic voices` |
+| Filter by country/accent & gender | `List British English (en-GB) voices` / `List Japanese female voices` / `List Mandarin and Cantonese voices` |
+| Filter by style/persona & pitch | `List medium-pitched female voices for training/host or storyteller style` / `List calm or podcast-style low-pitched male voices` |
 | Compare audition clips | `Generate audition clips of kore, puck, and en-us-kira with the same sentence` |
 | Add narration to a video | `Add this narration to output/pmi.mp4, duck the original audio, and save as output/pmi-voice.mp4` |
+
+> [!TIP]
+> When browsing voices, `gemini-tts` runs `list_voices.py` to query the **live API catalog** (2,150+ voices across 50+ language/region codes), filtering by country/language, gender, pitch, and style keywords—with **zero TTS quota used**.
 
 You can also narrate the video you exported in Step 4:
 

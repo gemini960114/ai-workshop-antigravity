@@ -520,10 +520,13 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 npx skills add gemini960114/skills --skill gemini-tts -a claude-code -a antigravity --copy -y
 ```
 
-3. 查聲音與試聽（查聲音不會消耗 TTS 每日額度）：
+3. 查聲音與試聽（查聲音不會消耗 TTS 每日額度，可依總覽、國家／口音、風格／用途與音高篩選）：
 
 ```text
-API key 在這個資料夾的 .env。請用 gemini-tts 列出日文女聲。
+API key 在這個資料夾的 .env。請用 gemini-tts：
+- 列出目前可用的聲音總數、各語言／國家數量，以及 30 個經典聲音
+- 列出英式英文（en-GB）或日文女聲
+- 列出教學主持（training / host）或說故事（storyteller）風格的中音女聲
 ```
 
 ```text
