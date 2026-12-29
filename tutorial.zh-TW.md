@@ -511,6 +511,34 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 請用這台 Windows 電腦內建的地端語音（繁體中文，例如 Yating、Hanhan 或 Zhiwei），把 output/slides.mp4 影片每頁的講者備註配成旁白，不要使用雲端語音服務。每頁停留的時間配合旁白長度，輸出成 output/slides-voice.mp4。
 ```
 
+**補充（選做）：用 Gemini TTS 幫影片配音（`gemini-tts` skill）**
+
+1. 在 `https://aistudio.google.com/api-keys` 申請金鑰，寫進 `08-ai-workshop-remotion/.env`（`GEMINI_API_KEY=你的金鑰`）。
+2. 安裝 skill（裝好後開新對話）：
+
+```bash
+npx skills add gemini960114/skills --skill gemini-tts -a claude-code -a antigravity --copy -y
+```
+
+3. 查聲音與試聽（查聲音不會消耗 TTS 每日額度）：
+
+```text
+API key 在這個資料夾的 .env。請用 gemini-tts 列出日文女聲。
+```
+
+```text
+請用 gemini-tts 試聽 kore、puck、en-us-kira，用同一句話唸出來。
+```
+
+4. 幫 `output/pmi.mp4` 加上配音旁白：
+
+```text
+請用 gemini-tts 幫 output/pmi.mp4 加上繁體中文解說旁白，另存成 output/pmi-voice.mp4，不要覆蓋原片：
+- API key 在這個資料夾的 .env。
+- 先依影片長度幫我草擬一段簡短解說稿，我確認後再呼叫 TTS 產生配音。
+- 聲音用預設 Kira，語氣用「沉穩自信的主持人口吻，親切、不誇張」。
+```
+
 ---
 
 ## 09 分組專題：聽聲辨位

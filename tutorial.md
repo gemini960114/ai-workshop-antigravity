@@ -511,6 +511,34 @@ Show me the plan first and start only after I approve it. Export the result as o
 Use the local voices built into this Windows computer (for example Zira or David) to narrate each slide's speaker notes in output/slides.mp4. Do not use any cloud speech service. Match how long each page stays to the length of its narration, and export the result as output/slides-voice.mp4.
 ```
 
+**Supplement (Optional): Narrate Videos with Gemini TTS (`gemini-tts` skill)**
+
+1. Get a key at `https://aistudio.google.com/api-keys` and save it in `08-ai-workshop-remotion/.env` (`GEMINI_API_KEY=your_api_key_here`).
+2. Install the skill (then start a new chat):
+
+```bash
+npx skills add gemini960114/skills --skill gemini-tts -a claude-code -a antigravity --copy -y
+```
+
+3. Browse voices and generate audition clips (listing voices uses no TTS quota):
+
+```text
+My API key is in .env in this folder. Use gemini-tts to list Japanese female voices.
+```
+
+```text
+Use gemini-tts to generate audition clips of kore, puck, and en-us-kira with the same sentence.
+```
+
+4. Add narration to `output/pmi.mp4`:
+
+```text
+Use gemini-tts to add a narration track to output/pmi.mp4 and save it as output/pmi-voice.mp4 without overwriting the original:
+- My API key is in .env in this folder.
+- Draft a short script sized to the video length first, and generate TTS only after I approve it.
+- Use the default Kira voice with a calm, confident presenter style.
+```
+
 ---
 
 ## 09 Team Project: Locate a Sound

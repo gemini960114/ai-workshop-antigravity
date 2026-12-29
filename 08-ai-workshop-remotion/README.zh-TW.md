@@ -17,6 +17,7 @@
 | **Step 4** | [把 CSV 做成數據動畫](#step-4把-csv-做成數據動畫) | 18 分鐘 |
 | **挑戰 A** | [把簡報做成影片（選做）](#挑戰-a把簡報做成影片選做) | 20 分鐘 |
 | **挑戰 B** | [用 Windows 地端語音配音（選做）](#挑戰-b用-windows-地端語音配音選做) | 10 分鐘 |
+| **補充** | [用 Gemini TTS 幫影片配音（選做）](#補充用-gemini-tts-幫影片配音選做) | 10 分鐘 |
 
 > [!IMPORTANT]
 > 請用 Antigravity 的 **Open Folder** 開啟 `08-ai-workshop-remotion` 這個資料夾，不要開外層的 `ai-workshop-antigravity`。
@@ -33,11 +34,11 @@
 | **Node.js 20.19 以上**（含 npm） | 執行 Remotion、安裝 skill | 必要 |
 | **Remotion 套件**（`remotion`、`@remotion/cli` 等） | 做動畫、開預覽、輸出影片 | **不用自己裝**：Step 2 建立專案時，AI 用 npm 裝在 `video/` 裡 |
 | **算圖用的瀏覽器**（Chrome Headless Shell） | 把每一格畫面畫出來 | **不用自己裝**：第一次輸出時自動下載 |
-| **ffmpeg**（含 ffprobe） | 查影片長度和大小、把幾支影片接起來、轉檔 | 建議。Remotion 輸出 MP4 不需要它 |
+| **ffmpeg**（含 ffprobe） | 查影片長度和大小、把幾支影片接起來、轉檔 | 建議；補充（Gemini TTS 轉 mp3 與加到影片）需要。Remotion 輸出 MP4 不需要它 |
 | **中文字型**（Noto Sans TC） | 畫面上的中文 | 建議。沒有的話，請 AI 用 `@remotion/google-fonts` 載入 |
 | **LibreOffice** | 把簡報轉成 PDF | 挑戰 A |
 | **Poppler**（`pdftoppm`） | 把 PDF 每一頁轉成圖片 | 挑戰 A。裝不起來時，AI 可以改用 uv 安裝 PyMuPDF 轉圖 |
-| **uv** | 執行 Python 程式，例如讀出簡報的講者備註 | 挑戰 A |
+| **uv** | 執行 Python 程式，例如讀出簡報的講者備註、呼叫 Gemini TTS | 挑戰 A、補充（Gemini TTS） |
 
 和單元 01 一樣，不用自己查安裝方法，直接請 AI 處理。
 
@@ -55,7 +56,7 @@
 
 - 裝完請**關掉 Antigravity 再重新打開**，剛裝好的工具才找得到。
 - Remotion 套件和算圖用的瀏覽器不用在這裡裝，做專案時會自動裝進專案資料夾。
-- AI 配音（挑戰 A 的選做）另外需要語音服務的 API 金鑰和 Python 套件，本單元不要求。
+- AI 雲端配音（見下方〈[補充：用 Gemini TTS 幫影片配音](#補充用-gemini-tts-幫影片配音選做)〉）另外需要 Google AI Studio 的 API 金鑰與 `uv`，本單元主流程不要求。
 
 > [!WARNING]
 > **Remotion 不是一般的免費開源授權。** 個人、3 人以下的公司、非營利組織可以免費使用，評估是否適用（還沒用在商業用途）時也可以免費試用；4 人以上的公司要購買授權，政府機關、公部門和教育機構需要先取得 Remotion 的書面同意。回到工作上使用前，請先看[授權說明](https://www.remotion.dev/license)和[常見問題](https://www.remotion.dev/docs/license/faq)，也可以在裝好 skill 後問 AI：「我的單位使用 Remotion 需要付費嗎？」
@@ -191,6 +192,69 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 - **預期行為**：AI 用本機的語音把每頁備註轉成聲音檔，再放進影片，每頁停留的時間跟著旁白長短調整。
 - **檢查重點**：完整聽一次，確認每頁的聲音和畫面對得上、句子沒有被切掉，專有名詞和數字唸得正確。
 - **想要更自然的聲音**：Windows「朗讀程式」可以下載「**自然語音**」(Natural voices)，下載後能離線使用。但[官方清單](https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-a-supported-languages-and-voices)沒有列出台灣中文的自然語音，AI 寫的程式也無法直接使用它。雲端語音服務的聲音比較自然，但需要 API 金鑰，也可能產生費用。
+
+## 補充：用 Gemini TTS 幫影片配音（選做）
+
+想要比地端語音更自然的解說聲音，可以安裝 **`gemini-tts` skill**，呼叫 Google 的 **`gemini-3.8-flash-tts`** 模型把文字轉成語音（WAV／MP3），也能直接把配音加到做好的影片上。預設聲音是 **Kira**（`en-us-kira`，女聲、中音、沉穩自信），也支援即時向 API 查詢超過 2,150 個預設聲音。
+
+### 1. 準備 API Key
+
+1. 前往 [Google AI Studio API Keys](https://aistudio.google.com/api-keys) 建立或複製你的 Gemini API key。
+2. 在本單元資料夾 `08-ai-workshop-remotion/` 裡建立 `.env` 檔案，內容寫入：
+
+   ```text
+   GEMINI_API_KEY=你的金鑰
+   ```
+
+   （也可以改用只放金鑰那一行的純文字 `apikey` 檔；兩個檔名都已經寫進本單元的 `.gitignore`。）
+
+> [!WARNING]
+> API 金鑰不要直接貼在 AI 對話框裡、不要寫死在程式碼中，也絕對不要 commit 或上傳到 GitHub。
+
+### 2. 安裝 `gemini-tts` skill
+
+在 Antigravity 開啟終端機（確認目前位置是 `08-ai-workshop-remotion`），執行：
+
+```bash
+npx skills add gemini960114/skills --skill gemini-tts -a claude-code -a antigravity --copy -y
+```
+
+- **Antigravity**：裝好後**重新開啟一個新對話**，skill 才會生效；之後直接用中文說即可，例如「用 gemini-tts 把這段唸出來」。
+- **Claude Code**：裝好後可直接輸入 `/gemini-tts` 加上要做的事，也可以直接用說的。
+- **第一次使用時**，順便告訴 AI：「API key 在這個資料夾的 `.env`」（若用純文字檔就說 `apikey`）。
+
+### 3. 怎麼用：直接用說的就好
+
+不需要自己背指令，照想做的事直接說：
+
+| 想做什麼 | 這樣說 |
+| --- | --- |
+| 文字轉語音（預設 Kira） | `用 gemini-tts 把這段唸出來：大家好，歡迎收看` |
+| 指定聲音 | `用 ja-jp-training-1 唸：こんにちは` |
+| 指定語氣 | `用活潑一點的口氣唸這段` |
+| 唸整個文字檔 | `把 script.txt 做成 output/narration.mp3` |
+| 查聲音清單（不耗 TTS 額度） | `列出日文女聲` ／ `列出低音的英文男聲` |
+| 試聽比較 | `試聽 kore、puck、en-us-kira，用同一句話` |
+| 加到現有影片 | `幫 output/pmi.mp4 加這段解說，原聲壓低，存成 output/pmi-voice.mp4` |
+
+也可以直接接著 Step 4 的成果試試看：
+
+```text
+請用 gemini-tts 幫 output/pmi.mp4 加上繁體中文解說旁白，另存成 output/pmi-voice.mp4，不要覆蓋原片：
+- API key 在這個資料夾的 .env。
+- 先依影片長度幫我草擬一段簡短解說稿，我確認後再呼叫 TTS 產生配音。
+- 聲音用預設 Kira，語氣用「沉穩自信的主持人口吻，親切、不誇張」。
+```
+
+### 4. 注意事項與其他 skill 選擇
+
+- **每日次數上限**：每產生一個聲音檔就呼叫一次 TTS，有每日額度限制；遇到每日上限（429 錯誤）就停止，不要一直重試。**查詢聲音清單不會消耗 TTS 次數。**
+- **語氣與一致性**：`gemini-tts` 會把語氣指示放在 `speech_metadata.style`（不會被唸出來）；整篇稿子一次產生，音色和語速才一致。
+- **產生後務必聽一次**：確認人名、數字、多音字沒有唸錯；英文縮寫在稿子裡可直接寫成唸法（例如 `G P U`）。輸出請一律另存新檔，不要覆蓋原片。
+- **需要別種影片或語言時**：
+  - 單純文字轉語音、或幫現有影片加解說 → **`gemini-tts`**
+  - 從簡報／PDF／錄影做含動畫場景與 `.srt` 字幕的完整解說影片 → **`explainer-video`**
+  - 台語配音 → **`taigi-tts`**
 
 ---
 

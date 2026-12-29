@@ -10,3 +10,8 @@ output/
 
 # 挑戰 A 學員自行複製的簡報
 example/pmi.pptx
+
+# Gemini TTS API 金鑰（絕對不要 commit）
+.env
+.env.*
+apikey

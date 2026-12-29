@@ -17,6 +17,7 @@ Earlier units produced web pages, Excel workbooks, and slides. This unit goes on
 | **Step 4** | [Turn the CSV into a data animation](#step-4-turn-the-csv-into-a-data-animation) | 18 min |
 | **Challenge A** | [Turn slides into a video (optional)](#challenge-a-turn-slides-into-a-video-optional) | 20 min |
 | **Challenge B** | [Narrate with local Windows voices (optional)](#challenge-b-narrate-with-local-windows-voices-optional) | 10 min |
+| **Supplement** | [Narrate videos with Gemini TTS (optional)](#supplement-narrate-videos-with-gemini-tts-optional) | 10 min |
 
 > [!IMPORTANT]
 > Use Antigravity's **Open Folder** to open the `08-ai-workshop-remotion` folder. Do not open the outer `ai-workshop-antigravity` folder.
@@ -33,11 +34,11 @@ Earlier units produced web pages, Excel workbooks, and slides. This unit goes on
 | **Node.js 20.19 or later** (with npm) | Runs Remotion and installs skills | Required |
 | **Remotion packages** (`remotion`, `@remotion/cli`, and others) | Animation, preview, and export | **No need to install yourself**: in Step 2 the AI installs them with npm inside `video/` |
 | **Rendering browser** (Chrome Headless Shell) | Draws every frame | **No need to install yourself**: downloaded automatically the first time you export |
-| **ffmpeg** (with ffprobe) | Checks video length and size, joins videos, converts files | Recommended. Remotion does not need it to export MP4 |
+| **ffmpeg** (with ffprobe) | Checks video length and size, joins videos, converts files | Recommended; required for the Gemini TTS supplement (MP3 encoding and mixing audio into video). Remotion does not need it to export MP4 |
 | **Chinese font** (Noto Sans TC) | Chinese text on screen | Recommended if you use Chinese text. Otherwise ask the AI to load it with `@remotion/google-fonts` |
 | **LibreOffice** | Converts slides to PDF | Challenge A |
 | **Poppler** (`pdftoppm`) | Turns each PDF page into an image | Challenge A. If it will not install, the AI can use uv to install PyMuPDF instead |
-| **uv** | Runs Python programs, such as reading the speaker notes from slides | Challenge A |
+| **uv** | Runs Python programs, such as reading speaker notes from slides and calling Gemini TTS | Challenge A, Supplement (Gemini TTS) |
 
 As in Unit 01, you do not need to look up how to install them. Just ask the AI.
 
@@ -55,7 +56,7 @@ In this unit I will make videos with Remotion. Please install the tools I am mis
 
 - When the installs finish, **close Antigravity and open it again** so it can find the new tools.
 - You do not install the Remotion packages or the rendering browser here; they go into the project folder automatically when you make a project.
-- AI voice-over (optional in Challenge A) also needs an API key for a speech service and Python packages; this unit does not require it.
+- Cloud AI voice-over (see [Supplement: Narrate Videos with Gemini TTS](#supplement-narrate-videos-with-gemini-tts-optional) below) also needs a Google AI Studio API key and `uv`; the main workflow does not require it.
 
 > [!WARNING]
 > **Remotion does not use a typical free open-source license.** Individuals, companies of up to 3 people, and non-profit organizations can use it for free, and you can also try it for free while evaluating whether it fits (before using it commercially). Companies with 4 or more people need to buy a license, and government bodies, public-sector organizations, and educational institutions need written permission from Remotion first. Before using it at work, read the [license](https://www.remotion.dev/license) and the [license FAQ](https://www.remotion.dev/docs/license/faq). After installing the skill, you can also ask the AI: "Does my organization need to pay to use Remotion?"
@@ -191,6 +192,69 @@ Use the local voices built into this Windows computer (for example Zira or David
 - **Expected Behavior**: The AI turns each page's notes into an audio file with a local voice, adds it to the video, and adjusts how long each page stays to match the narration.
 - **What to Check**: Listen to the whole video once. The voice on each page must match the picture, no sentence may be cut off, and names and numbers must be read correctly.
 - **For a more natural voice**: Windows Narrator can download "**Natural voices**", which work offline once downloaded. However, a program written by the AI cannot use them directly. Cloud speech services sound more natural too, but need an API key and may cost money.
+
+## Supplement: Narrate Videos with Gemini TTS (Optional)
+
+If you want a more natural narration voice than local OS voices, install the **`gemini-tts` skill** to call Google's **`gemini-3.8-flash-tts`** model for text-to-speech (WAV/MP3) and mix narration onto existing videos. The default voice is **Kira** (`en-us-kira`, female, medium pitch, calm and confident), and the skill can query 2,150+ available voices live from the API.
+
+### 1. Get an API Key
+
+1. Create or copy a Gemini API key at [Google AI Studio API Keys](https://aistudio.google.com/api-keys).
+2. Create a `.env` file inside `08-ai-workshop-remotion/` containing:
+
+   ```text
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+   (Alternatively, create a plain-text `apikey` file containing only the key; both filenames are git-ignored in this unit.)
+
+> [!WARNING]
+> Never paste your API key into the chat, hard-code it in source files, or commit it to GitHub.
+
+### 2. Install the `gemini-tts` Skill
+
+Open a terminal inside `08-ai-workshop-remotion` and run:
+
+```bash
+npx skills add gemini960114/skills --skill gemini-tts -a claude-code -a antigravity --copy -y
+```
+
+- **Antigravity**: After installing, **start a new conversation** so the skill loads, then describe what you want in plain language (for example, "Use gemini-tts to read this aloud").
+- **Claude Code**: Type `/gemini-tts` followed by your request, or just ask in plain language.
+- **On first use**, tell the AI: `My API key is in .env in this folder` (or `apikey` if you used a single-line key file).
+
+### 3. How to Use It: Just Ask
+
+No need to memorize CLI commands—ask naturally:
+
+| Goal | What to Say |
+| --- | --- |
+| Text to speech (default: Kira) | `Use gemini-tts to read this aloud: Hello everyone, welcome!` |
+| Choose a specific voice | `Read this with ja-jp-training-1: こんにちは` |
+| Set speaking style | `Read this in a lively, upbeat tone` |
+| Read a whole script file | `Turn script.txt into output/narration.mp3` |
+| Browse voices (uses no TTS quota) | `List Japanese female voices` / `List low-pitched English male voices` |
+| Compare audition clips | `Generate audition clips of kore, puck, and en-us-kira with the same sentence` |
+| Add narration to a video | `Add this narration to output/pmi.mp4, duck the original audio, and save as output/pmi-voice.mp4` |
+
+You can also narrate the video you exported in Step 4:
+
+```text
+Use gemini-tts to add a narration track to output/pmi.mp4 and save it as output/pmi-voice.mp4 without overwriting the original:
+- My API key is in .env in this folder.
+- Draft a short script sized to the video length first, and generate TTS only after I approve it.
+- Use the default Kira voice with a calm, confident presenter style.
+```
+
+### 4. Notes & Choosing the Right Skill
+
+- **Daily quota**: Each generated audio file uses one TTS API call, which has a daily limit. Stop retrying on a daily-quota 429 error. **Listing available voices does not consume TTS quota.**
+- **Style & consistency**: `gemini-tts` places style directions in `speech_metadata.style` so they are not spoken aloud. Generate the entire script in one call to keep voice timbre and pace consistent.
+- **Always listen once**: Verify names, numbers, and pronunciation; spell tricky acronyms phonetically in the script (e.g., `G P U`). Always save outputs under a new filename instead of overwriting the original video.
+- **When to use another skill**:
+  - Standalone text-to-speech or adding narration to an existing video → **`gemini-tts`**
+  - Full animated explainer videos with scenes and `.srt` subtitles from slides/PDFs/recordings → **`explainer-video`**
+  - Taiwanese Hokkien speech → **`taigi-tts`**
 
 ---
 
