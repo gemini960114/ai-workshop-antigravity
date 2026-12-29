@@ -172,15 +172,12 @@ When it is done, do not open a preview. Render it straight to output/pmi.mp4 in 
 Copy `output/pmi.pptx` from Unit 03 (or your own slides) into this folder as `example/slides.pptx`, then say:
 
 ```text
-/plan Use Remotion to turn example/slides.pptx into a video:
-1. Convert the slides to PDF with LibreOffice, then turn each page into an image.
-2. Show each page for 6 seconds, with a crossfade between pages.
-3. Use each slide's speaker notes as captions at the bottom of the picture.
+/plan Use Remotion to turn example/slides.pptx into an explainer video in the style of 3M Post-it notes: put the key points of each slide on sticky notes, stick them onto the screen one at a time, and explain them with on-screen text.
 Show me the plan first and start only after I approve it. Export the result as output/slides.mp4.
 ```
 
-- **Expected Behavior**: The AI shows a plan first. After you approve, it converts the slides to PDF with LibreOffice, turns each page into an image, reads the speaker notes, and builds a captioned video.
-- **What to Check**: Click-to-appear animations in the slides are lost when pages become images; only the final state remains. This is expected. If you want cards to appear one by one, ask the AI to rebuild that page's animation in Remotion.
+- **Expected Behavior**: The AI shows a plan first: which key points it will take from each slide, how the sticky notes are laid out, and how long each page stays. After you approve, it reads the slide content and speaker notes and builds an explainer video in the sticky-note style.
+- **What to Check**: The key points on the notes are the AI's summary, so compare them with the original slides: the text and numbers must be correct and nothing important missing. If there is too much to read, ask the AI to "keep only one point on each note".
 - **Narration**: Reading the speaker notes aloud with an AI voice needs an API key for a speech service and may cost money, so this unit does not require it.
 
 ## Challenge B: Save It as Your Own Skill (Optional)

@@ -172,15 +172,12 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 把單元 03 做的 `output/pmi.pptx`（或你自己的簡報）複製到本資料夾的 `example/slides.pptx`，再說：
 
 ```text
-/plan 請用 Remotion 把 example/slides.pptx 做成影片：
-1. 用 LibreOffice 把簡報轉成 PDF，再把每一頁轉成圖片。
-2. 每頁停 6 秒，換頁用淡入淡出。
-3. 把每頁的講者備註當成畫面下方的字幕。
+/plan 請用 Remotion 把 example/slides.pptx 做成一支解說影片，採用 3M Post-it 便利貼風格：把每頁的重點整理在便利貼上，一張一張貼上畫面，搭配文字解說。
 先給我看計畫，我同意後再做。最後輸出成 output/slides.mp4。
 ```
 
-- **預期行為**：AI 先交計畫；你同意後，它用 LibreOffice 轉 PDF、把每頁轉成圖片、讀出講者備註，再做成有字幕的影片。
-- **檢查重點**：簡報裡「按一下才出現」的動畫，轉成圖片後只剩最後的畫面，這是正常的。想要卡片逐一出現，可以請 AI 改用 Remotion 重新做出那一頁的動畫。
+- **預期行為**：AI 先交計畫，說明每一頁要整理哪些重點、便利貼怎麼排、每頁停多久；你同意後，它讀出簡報內容和講者備註，做成便利貼風格的解說影片。
+- **檢查重點**：便利貼上的重點是 AI 整理的，請對照原簡報，確認文字和數字沒有錯、重要內容沒有漏掉。字太多看不完時，請 AI「每張便利貼只留一個重點」。
 - **配音**：用 AI 語音朗讀講者備註，需要另外申請語音服務的 API 金鑰，也可能產生費用，本單元不要求。
 
 ## 挑戰 B：存成自己的 skill（選做）

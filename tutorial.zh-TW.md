@@ -501,10 +501,7 @@ npx skills add remotion-dev/skills@remotion-best-practices -a antigravity -a cla
 **挑戰 A（選做）：把簡報做成影片**（先把簡報複製成 `example/slides.pptx`）
 
 ```text
-/plan 請用 Remotion 把 example/slides.pptx 做成影片：
-1. 用 LibreOffice 把簡報轉成 PDF，再把每一頁轉成圖片。
-2. 每頁停 6 秒，換頁用淡入淡出。
-3. 把每頁的講者備註當成畫面下方的字幕。
+/plan 請用 Remotion 把 example/slides.pptx 做成一支解說影片，採用 3M Post-it 便利貼風格：把每頁的重點整理在便利貼上，一張一張貼上畫面，搭配文字解說。
 先給我看計畫，我同意後再做。最後輸出成 output/slides.mp4。
 ```
 

@@ -501,10 +501,7 @@ When it is done, do not open a preview. Render it straight to output/pmi.mp4 in 
 **Challenge A (Optional): Turn Slides into a Video** (first copy your slides to `example/slides.pptx`)
 
 ```text
-/plan Use Remotion to turn example/slides.pptx into a video:
-1. Convert the slides to PDF with LibreOffice, then turn each page into an image.
-2. Show each page for 6 seconds, with a crossfade between pages.
-3. Use each slide's speaker notes as captions at the bottom of the picture.
+/plan Use Remotion to turn example/slides.pptx into an explainer video in the style of 3M Post-it notes: put the key points of each slide on sticky notes, stick them onto the screen one at a time, and explain them with on-screen text.
 Show me the plan first and start only after I approve it. Export the result as output/slides.mp4.
 ```
 
